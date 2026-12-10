@@ -1,0 +1,532 @@
+{"id": "verb.001", "address": 51971, "raw_hex": "6a944488", "source": "ヒガシ", "translation": "东", "encoded": true}
+{"id": "verb.002", "address": 51976, "raw_hex": "607660", "source": "ミナミ", "translation": "南", "encoded": true}
+{"id": "verb.003", "address": 51980, "raw_hex": "7488", "source": "ニシ", "translation": "西", "encoded": true}
+{"id": "verb.004", "address": 51983, "raw_hex": "9280", "source": "キタ", "translation": "北", "encoded": true}
+{"id": "verb.005", "address": 51986, "raw_hex": "604e", "source": "ミル", "translation": "看", "encoded": true}
+{"id": "verb.006", "address": 51989, "raw_hex": "9290", "source": "キク", "translation": "听", "encoded": true}
+{"id": "verb.007", "address": 51992, "raw_hex": "9e8e4e", "source": "アケル", "translation": "打开", "encoded": true}
+{"id": "verb.008", "address": 51996, "raw_hex": "6a5290", "source": "ヒラク", "translation": "展开", "encoded": true}
+{"id": "verb.009", "address": 52000, "raw_hex": "885c4e", "source": "シメル", "translation": "关上", "encoded": true}
+{"id": "verb.010", "address": 52004, "raw_hex": "7888444e", "source": "トジル", "translation": "关闭", "encoded": true}
+{"id": "verb.011", "address": 52009, "raw_hex": "948e4e", "source": "カケル", "translation": "上锁", "encoded": true}
+{"id": "verb.012", "address": 52013, "raw_hex": "784e", "source": "トル", "translation": "拿", "encoded": true}
+{"id": "verb.013", "address": 52016, "raw_hex": "5a7c", "source": "モツ", "translation": "持有", "encoded": true}
+{"id": "verb.014", "address": 52019, "raw_hex": "6a4a9a", "source": "ヒロウ", "translation": "拾取", "encoded": true}
+{"id": "verb.015", "address": 52023, "raw_hex": "9690", "source": "オク", "translation": "放下", "encoded": true}
+{"id": "verb.016", "address": 52026, "raw_hex": "867a4e", "source": "ステル", "translation": "丢弃", "encoded": true}
+{"id": "verb.017", "address": 52030, "raw_hex": "9a8c449486", "source": "ウゴカス", "translation": "移动", "encoded": true}
+{"id": "verb.018", "address": 52036, "raw_hex": "5a7e9e8e444e", "source": "モチアゲル", "translation": "举起", "encoded": true}
+{"id": "verb.019", "address": 52043, "raw_hex": "78449486", "source": "ドカス", "translation": "挪开", "encoded": true}
+{"id": "verb.020", "address": 52048, "raw_hex": "78448e4e", "source": "ドケル", "translation": "移开", "encoded": true}
+{"id": "verb.021", "address": 52053, "raw_hex": "545e", "source": "ヨム", "translation": "阅读", "encoded": true}
+{"id": "verb.022", "address": 52056, "raw_hex": "924e", "source": "キル", "translation": "穿上", "encoded": true}
+{"id": "verb.023", "address": 52059, "raw_hex": "809686", "source": "タオス", "translation": "打倒", "encoded": true}
+{"id": "verb.024", "address": 52063, "raw_hex": "9250809686", "source": "キリタオス", "translation": "砍倒", "encoded": true}
+{"id": "verb.025", "address": 52069, "raw_hex": "944e", "source": "カル", "translation": "收割", "encoded": true}
+{"id": "verb.026", "address": 52072, "raw_hex": "9450784e", "source": "カリトル", "translation": "割取", "encoded": true}
+{"id": "verb.027", "address": 52077, "raw_hex": "8066444e", "source": "タベル", "translation": "吃", "encoded": true}
+{"id": "verb.028", "address": 52082, "raw_hex": "909a", "source": "クウ", "translation": "吃掉", "encoded": true}
+{"id": "verb.029", "address": 52085, "raw_hex": "9e8844489a", "source": "アジワウ", "translation": "品尝", "encoded": true}
+{"id": "verb.030", "address": 52091, "raw_hex": "6e5e", "source": "ノム", "translation": "喝", "encoded": true}
+{"id": "verb.031", "address": 52094, "raw_hex": "949a", "source": "カウ", "translation": "买", "encoded": true}
+{"id": "verb.032", "address": 52097, "raw_hex": "8c4886", "source": "コワス", "translation": "打碎", "encoded": true}
+{"id": "verb.033", "address": 52101, "raw_hex": "6c949c864e", "source": "ハカイスル", "translation": "破坏", "encoded": true}
+{"id": "verb.034", "address": 52107, "raw_hex": "9e8e444e", "source": "アゲル", "translation": "给予", "encoded": true}
+{"id": "verb.035", "address": 52112, "raw_hex": "584e", "source": "ヤル", "translation": "给", "encoded": true}
+{"id": "verb.036", "address": 52115, "raw_hex": "9e80984e", "source": "アタエル", "translation": "交给", "encoded": true}
+{"id": "verb.037", "address": 52120, "raw_hex": "96549044", "source": "オヨグ", "translation": "游泳", "encoded": true}
+{"id": "verb.038", "address": 52125, "raw_hex": "7c904e", "source": "ツクル", "translation": "制作", "encoded": true}
+{"id": "verb.039", "address": 52129, "raw_hex": "8c8852984e", "source": "コシラエル", "translation": "做成", "encoded": true}
+{"id": "verb.040", "address": 52135, "raw_hex": "765c4e", "source": "ナメル", "translation": "舔", "encoded": true}
+{"id": "verb.041", "address": 52139, "raw_hex": "84a06844", "source": "セーブ", "translation": "保存", "encoded": true}
+{"id": "verb.042", "address": 52144, "raw_hex": "4aa07844", "source": "ロード", "translation": "读取", "encoded": true}
+{"id": "verb.043", "address": 52149, "raw_hex": "6e64444e", "source": "ノボル", "translation": "攀爬", "encoded": true}
+{"id": "verb.044", "address": 52154, "raw_hex": "9a98", "source": "ウエ", "translation": "上", "encoded": true}
+{"id": "verb.045", "address": 52157, "raw_hex": "9e94444e", "source": "アガル", "translation": "上去", "encoded": true}
+{"id": "verb.046", "address": 52162, "raw_hex": "96504e", "source": "オリル", "translation": "下来", "encoded": true}
+{"id": "verb.047", "address": 52166, "raw_hex": "8880", "source": "シタ", "translation": "下", "encoded": true}
+{"id": "verb.048", "address": 52169, "raw_hex": "6e4e", "source": "ノル", "translation": "乘坐", "encoded": true}
+{"id": "verb.049", "address": 52172, "raw_hex": "6c9c4e", "source": "ハイル", "translation": "进入", "encoded": true}
+{"id": "verb.050", "address": 52176, "raw_hex": "7a444e", "source": "デル", "translation": "出去", "encoded": true}
+{"id": "verb.051", "address": 52180, "raw_hex": "5a7e5a6e", "source": "モチモノ", "translation": "物品", "encoded": true}
+{"id": "verb.052", "address": 52185, "raw_hex": "8c9a8e4492864e", "source": "コウゲキスル", "translation": "攻击", "encoded": true}
+{"id": "verb.053", "address": 52193, "raw_hex": "585c4e", "source": "ヤメル", "translation": "停止", "encoded": true}
+{"id": "verb.054", "address": 52197, "raw_hex": "58a27c8e4e", "source": "ヤッツケル", "translation": "击败", "encoded": true}
+{"id": "verb.055", "address": 52203, "raw_hex": "8c4a86", "source": "コロス", "translation": "杀死", "encoded": true}
+{"id": "verb.056", "address": 52207, "raw_hex": "644e", "source": "ホル", "translation": "挖", "encoded": true}
+{"id": "verb.057", "address": 52210, "raw_hex": "969a", "source": "オウ", "translation": "追赶", "encoded": true}
+{"id": "verb.058", "address": 52213, "raw_hex": "7852984e", "source": "トラエル", "translation": "捕获", "encoded": true}
+{"id": "verb.059", "address": 52218, "raw_hex": "7c9462984e", "source": "ツカマエル", "translation": "抓住", "encoded": true}
+{"id": "verb.060", "address": 52224, "raw_hex": "969c6c529a", "source": "オイハラウ", "translation": "赶走", "encoded": true}
+{"id": "verb.061", "address": 52230, "raw_hex": "885266444e", "source": "シラベル", "translation": "调查", "encoded": true}
+{"id": "verb.062", "address": 52236, "raw_hex": "8a90444e", "source": "サグル", "translation": "探查", "encoded": true}
+{"id": "verb.063", "address": 52241, "raw_hex": "7c949a", "source": "ツカウ", "translation": "使用", "encoded": true}
+{"id": "verb.064", "address": 52245, "raw_hex": "6ea290864e", "source": "ノックスル", "translation": "敲门", "encoded": true}
+{"id": "verb.065", "address": 52251, "raw_hex": "6e7c90864e", "source": "ノツクスル", "translation": "叩门", "encoded": true}
+{"id": "verb.066", "address": 52257, "raw_hex": "808090", "source": "タタク", "translation": "敲", "encoded": true}
+{"id": "verb.067", "address": 52261, "raw_hex": "9c6e4e", "source": "イノル", "translation": "祈祷", "encoded": true}
+{"id": "verb.068", "address": 52265, "raw_hex": "9694445e", "source": "オガム", "translation": "拜佛", "encoded": true}
+{"id": "verb.069", "address": 52270, "raw_hex": "8e86444e", "source": "ケズル", "translation": "削", "encoded": true}
+{"id": "verb.070", "address": 52275, "raw_hex": "9250784e", "source": "キリトル", "translation": "切下", "encoded": true}
+{"id": "verb.071", "address": 52280, "raw_hex": "6c7686", "source": "ハナス", "translation": "交谈", "encoded": true}
+{"id": "verb.072", "address": 52284, "raw_hex": "6c7688948e4e", "source": "ハナシカケル", "translation": "搭话", "encoded": true}
+{"id": "verb.073", "address": 52291, "raw_hex": "8a8e6844", "source": "サケブ", "translation": "呼喊", "encoded": true}
+{"id": "verb.074", "address": 52296, "raw_hex": "7844764e", "source": "ドナル", "translation": "大喊", "encoded": true}
+{"id": "verb.075", "address": 52301, "raw_hex": "9686", "source": "オス", "translation": "按", "encoded": true}
+{"id": "verb.076", "address": 52304, "raw_hex": "546844", "source": "ヨブ", "translation": "呼叫", "encoded": true}
+{"id": "verb.077", "address": 52308, "raw_hex": "8a944486", "source": "サガス", "translation": "搜索", "encoded": true}
+{"id": "verb.078", "address": 52313, "raw_hex": "7c90", "source": "ツク", "translation": "刺", "encoded": true}
+{"id": "verb.079", "address": 52316, "raw_hex": "6a704e", "source": "ヒネル", "translation": "拧", "encoded": true}
+{"id": "verb.080", "address": 52320, "raw_hex": "864e", "source": "スル", "translation": "做", "encoded": true}
+{"id": "verb.081", "address": 52323, "raw_hex": "72865e", "source": "ヌスム", "translation": "偷", "encoded": true}
+{"id": "verb.082", "address": 52327, "raw_hex": "729044", "source": "ヌグ", "translation": "脱下", "encoded": true}
+{"id": "verb.083", "address": 52331, "raw_hex": "8e864450784e", "source": "ケズリトル", "translation": "削取", "encoded": true}
+{"id": "verb.084", "address": 52338, "raw_hex": "9c4a", "source": "イロ", "translation": "颜色", "encoded": true}
+{"id": "noun.001", "address": 52342, "raw_hex": "809c5e628846", "source": "タイムマシン", "translation": "时光机", "encoded": true}
+{"id": "noun.002", "address": 52349, "raw_hex": "628846", "source": "マシン", "translation": "机器", "encoded": true}
+{"id": "noun.003", "address": 52353, "raw_hex": "78449e", "source": "ドア", "translation": "门", "encoded": true}
+{"id": "noun.004", "address": 52357, "raw_hex": "786a4452", "source": "トビラ", "translation": "房门", "encoded": true}
+{"id": "noun.005", "address": 52362, "raw_hex": "9c5090447e", "source": "イリグチ", "translation": "入口", "encoded": true}
+{"id": "noun.006", "address": 52368, "raw_hex": "7c9098", "source": "ツクエ", "translation": "桌子", "encoded": true}
+{"id": "noun.007", "address": 52372, "raw_hex": "6a92804488", "source": "ヒキダシ", "translation": "抽屉", "encoded": true}
+{"id": "noun.008", "address": 52378, "raw_hex": "8a9c68", "source": "サイフ", "translation": "钱包", "encoded": true}
+{"id": "noun.009", "address": 52382, "raw_hex": "9494449058906a46", "source": "カガクヤクヒン", "translation": "化学药品", "encoded": true}
+{"id": "noun.010", "address": 52391, "raw_hex": "58906a46", "source": "ヤクヒン", "translation": "药品", "encoded": true}
+{"id": "noun.011", "address": 52396, "raw_hex": "78449a9044", "source": "ドウグ", "translation": "工具", "encoded": true}
+{"id": "noun.012", "address": 52402, "raw_hex": "929044", "source": "キグ", "translation": "器具", "encoded": true}
+{"id": "noun.013", "address": 52406, "raw_hex": "8076", "source": "タナ", "translation": "架子", "encoded": true}
+{"id": "noun.014", "address": 52409, "raw_hex": "9a7ea69a8446", "source": "ウチュウセン", "translation": "宇宙飞船", "encoded": true}
+{"id": "noun.015", "address": 52416, "raw_hex": "4a8ea278", "source": "ロケット", "translation": "火箭", "encoded": true}
+{"id": "noun.016", "address": 52421, "raw_hex": "9a7e569a8446", "source": "ウチユウセン", "translation": "宇宙飞船", "encoded": true}
+{"id": "noun.017", "address": 52428, "raw_hex": "4a8e7c78", "source": "ロケツト", "translation": "火箭", "encoded": true}
+{"id": "noun.018", "address": 52433, "raw_hex": "7850", "source": "トリ", "translation": "鸟", "encoded": true}
+{"id": "noun.019", "address": 52436, "raw_hex": "6c78", "source": "ハト", "translation": "鸽子", "encoded": true}
+{"id": "noun.020", "address": 52439, "raw_hex": "949244", "source": "カギ", "translation": "钥匙", "encoded": true}
+{"id": "noun.021", "address": 52443, "raw_hex": "6644467e", "source": "ベンチ", "translation": "长椅", "encoded": true}
+{"id": "noun.022", "address": 52448, "raw_hex": "86766c44", "source": "スナバ", "translation": "沙坑", "encoded": true}
+{"id": "noun.023", "address": 52453, "raw_hex": "88a866444e", "source": "シャベル", "translation": "铲子", "encoded": true}
+{"id": "noun.024", "address": 52459, "raw_hex": "885866444e", "source": "シヤベル", "translation": "铲子", "encoded": true}
+{"id": "noun.025", "address": 52465, "raw_hex": "868ca26842", "source": "スコップ", "translation": "铁锹", "encoded": true}
+{"id": "noun.026", "address": 52471, "raw_hex": "868c7c6842", "source": "スコツプ", "translation": "铁锹", "encoded": true}
+{"id": "noun.027", "address": 52477, "raw_hex": "608644", "source": "ミズ", "translation": "水", "encoded": true}
+{"id": "noun.028", "address": 52481, "raw_hex": "869c78449a", "source": "スイドウ", "translation": "自来水", "encoded": true}
+{"id": "noun.029", "address": 52487, "raw_hex": "8844a890447e", "source": "ジャグチ", "translation": "水龙头", "encoded": true}
+{"id": "noun.030", "address": 52494, "raw_hex": "88445890447e", "source": "ジヤグチ", "translation": "水龙头", "encoded": true}
+{"id": "noun.031", "address": 52501, "raw_hex": "6446", "source": "ホン", "translation": "书", "encoded": true}
+{"id": "noun.032", "address": 52504, "raw_hex": "6446804476", "source": "ホンダナ", "translation": "书架", "encoded": true}
+{"id": "noun.033", "address": 52510, "raw_hex": "8c9a6c4446", "source": "コウバン", "translation": "派出所", "encoded": true}
+{"id": "noun.034", "address": 52516, "raw_hex": "8e9c9446", "source": "ケイカン", "translation": "警员", "encoded": true}
+{"id": "noun.035", "address": 52521, "raw_hex": "8e9c8a7c9446", "source": "ケイサツカン", "translation": "警察", "encoded": true}
+{"id": "noun.036", "address": 52528, "raw_hex": "966248508a46", "source": "オマワリサン", "translation": "巡警", "encoded": true}
+{"id": "noun.037", "address": 52535, "raw_hex": "7a469c46", "source": "テンイン", "translation": "店员", "encoded": true}
+{"id": "noun.038", "address": 52540, "raw_hex": "6c466c44a09444a0", "source": "ハンバーガー", "translation": "汉堡", "encoded": true}
+{"id": "noun.039", "address": 52549, "raw_hex": "6e605a6e", "source": "ノミモノ", "translation": "饮料", "encoded": true}
+{"id": "noun.040", "address": 52554, "raw_hex": "8844a6a086", "source": "ジュース", "translation": "果汁", "encoded": true}
+{"id": "noun.041", "address": 52560, "raw_hex": "884456a086", "source": "ジユース", "translation": "果汁", "encoded": true}
+{"id": "noun.042", "address": 52566, "raw_hex": "8ca06aa0", "source": "コーヒー", "translation": "咖啡", "encoded": true}
+{"id": "noun.043", "address": 52571, "raw_hex": "569a6a44469a8e", "source": "ユウビンウケ", "translation": "信箱", "encoded": true}
+{"id": "noun.044", "address": 52579, "raw_hex": "64428678", "source": "ポスト", "translation": "邮筒", "encoded": true}
+{"id": "noun.045", "address": 52584, "raw_hex": "88a6884446", "source": "シュジン", "translation": "主人", "encoded": true}
+{"id": "noun.046", "address": 52590, "raw_hex": "8856884446", "source": "シユジン", "translation": "主人", "encoded": true}
+{"id": "noun.047", "address": 52596, "raw_hex": "94466c4446", "source": "カンバン", "translation": "招牌", "encoded": true}
+{"id": "noun.048", "address": 52602, "raw_hex": "807a688044", "source": "タテフダ", "translation": "告示牌", "encoded": true}
+{"id": "noun.049", "address": 52608, "raw_hex": "949c804446", "source": "カイダン", "translation": "楼梯", "encoded": true}
+{"id": "noun.050", "address": 52614, "raw_hex": "529c684e", "source": "ライフル", "translation": "步枪", "encoded": true}
+{"id": "noun.051", "address": 52619, "raw_hex": "8844a69a", "source": "ジュウ", "translation": "枪", "encoded": true}
+{"id": "noun.052", "address": 52624, "raw_hex": "8844569a", "source": "ジユウ", "translation": "枪", "encoded": true}
+{"id": "noun.053", "address": 52629, "raw_hex": "7aa264429a", "source": "テッポウ", "translation": "火枪", "encoded": true}
+{"id": "noun.054", "address": 52635, "raw_hex": "7a7c64429a", "source": "テツポウ", "translation": "火枪", "encoded": true}
+{"id": "noun.055", "address": 52641, "raw_hex": "627844", "source": "マド", "translation": "窗户", "encoded": true}
+{"id": "noun.056", "address": 52645, "raw_hex": "969470", "source": "オカネ", "translation": "钱", "encoded": true}
+{"id": "noun.057", "address": 52649, "raw_hex": "9470", "source": "カネ", "translation": "金钱", "encoded": true}
+{"id": "noun.058", "address": 52652, "raw_hex": "968a7c", "source": "オサツ", "translation": "钞票", "encoded": true}
+{"id": "noun.059", "address": 52656, "raw_hex": "8a7c", "source": "サツ", "translation": "纸钞", "encoded": true}
+{"id": "noun.060", "address": 52659, "raw_hex": "9444864c468844", "source": "ガスレンジ", "translation": "煤气灶", "encoded": true}
+{"id": "noun.061", "address": 52667, "raw_hex": "92a86a4470a278", "source": "キャビネット", "translation": "橱柜", "encoded": true}
+{"id": "noun.062", "address": 52675, "raw_hex": "92586a44707c78", "source": "キヤビネツト", "translation": "橱柜", "encoded": true}
+{"id": "noun.063", "address": 52683, "raw_hex": "8a789a", "source": "サトウ", "translation": "糖", "encoded": true}
+{"id": "noun.064", "address": 52687, "raw_hex": "8a789a7c6444", "source": "サトウツボ", "translation": "糖罐", "encoded": true}
+{"id": "noun.065", "address": 52694, "raw_hex": "769c68", "source": "ナイフ", "translation": "小刀", "encoded": true}
+{"id": "noun.066", "address": 52698, "raw_hex": "9a60", "source": "ウミ", "translation": "海", "encoded": true}
+{"id": "noun.067", "address": 52701, "raw_hex": "6444a078", "source": "ボート", "translation": "小艇", "encoded": true}
+{"id": "noun.068", "address": 52706, "raw_hex": "6870", "source": "フネ", "translation": "船", "encoded": true}
+{"id": "noun.069", "address": 52709, "raw_hex": "969678948e44", "source": "オオトカゲ", "translation": "巨蜥", "encoded": true}
+{"id": "noun.070", "address": 52716, "raw_hex": "78948e44", "source": "トカゲ", "translation": "蜥蜴", "encoded": true}
+{"id": "noun.071", "address": 52721, "raw_hex": "8676", "source": "スナ", "translation": "沙", "encoded": true}
+{"id": "noun.072", "address": 52724, "raw_hex": "8a6c4490", "source": "サバク", "translation": "沙漠", "encoded": true}
+{"id": "noun.073", "address": 52729, "raw_hex": "608244", "source": "ミゾ", "translation": "沟", "encoded": true}
+{"id": "noun.074", "address": 52733, "raw_hex": "6c444666429c", "source": "バンペイ", "translation": "卫兵", "encoded": true}
+{"id": "noun.075", "address": 52740, "raw_hex": "669c809c", "source": "ヘイタイ", "translation": "士兵", "encoded": true}
+{"id": "noun.076", "address": 52745, "raw_hex": "92a69a7a4446", "source": "キュウデン", "translation": "宫殿", "encoded": true}
+{"id": "noun.077", "address": 52752, "raw_hex": "92569a7a4446", "source": "キユウデン", "translation": "宫殿", "encoded": true}
+{"id": "noun.078", "address": 52759, "raw_hex": "969a", "source": "オウ", "translation": "国王", "encoded": true}
+{"id": "noun.079", "address": 52762, "raw_hex": "969a8a62", "source": "オウサマ", "translation": "王", "encoded": true}
+{"id": "noun.080", "address": 52767, "raw_hex": "948a4446", "source": "カザン", "translation": "火山", "encoded": true}
+{"id": "noun.081", "address": 52772, "raw_hex": "5862", "source": "ヤマ", "translation": "山", "encoded": true}
+{"id": "noun.082", "address": 52775, "raw_hex": "9448", "source": "カワ", "translation": "河", "encoded": true}
+{"id": "noun.083", "address": 52778, "raw_hex": "94707c9278449a", "source": "カネツキドウ", "translation": "钟楼", "encoded": true}
+{"id": "noun.084", "address": 52786, "raw_hex": "8a9c5a46", "source": "サイモン", "translation": "西门", "encoded": true}
+{"id": "noun.085", "address": 52791, "raw_hex": "76465a46", "source": "ナンモン", "translation": "南门", "encoded": true}
+{"id": "noun.086", "address": 52796, "raw_hex": "644678449a", "source": "ホンドウ", "translation": "正殿", "encoded": true}
+{"id": "noun.087", "address": 52802, "raw_hex": "68447c82449a", "source": "ブツゾウ", "translation": "佛像", "encoded": true}
+{"id": "noun.088", "address": 52809, "raw_hex": "4a9a8290", "source": "ロウソク", "translation": "蜡烛", "encoded": true}
+{"id": "noun.089", "address": 52814, "raw_hex": "8a9c8446", "source": "サイセン", "translation": "香火钱", "encoded": true}
+{"id": "noun.090", "address": 52819, "raw_hex": "968a9c8446", "source": "オサイセン", "translation": "供奉钱", "encoded": true}
+{"id": "noun.091", "address": 52825, "raw_hex": "684480", "source": "ブタ", "translation": "猪", "encoded": true}
+{"id": "noun.092", "address": 52829, "raw_hex": "6c448e5a6e", "source": "バケモノ", "translation": "妖怪", "encoded": true}
+{"id": "noun.093", "address": 52835, "raw_hex": "829a", "source": "ソウ", "translation": "僧", "encoded": true}
+{"id": "noun.094", "address": 52838, "raw_hex": "829a50a4", "source": "ソウリョ", "translation": "僧侣", "encoded": true}
+{"id": "noun.095", "address": 52843, "raw_hex": "829a5054", "source": "ソウリヨ", "translation": "僧侣", "encoded": true}
+{"id": "noun.096", "address": 52848, "raw_hex": "64449a8a46", "source": "ボウサン", "translation": "和尚", "encoded": true}
+{"id": "noun.097", "address": 52854, "raw_hex": "9e76", "source": "アナ", "translation": "洞", "encoded": true}
+{"id": "noun.098", "address": 52857, "raw_hex": "985c524e7844", "source": "エメラルド", "translation": "绿宝石", "encoded": true}
+{"id": "noun.099", "address": 52864, "raw_hex": "884a", "source": "シロ", "translation": "城堡", "encoded": true}
+{"id": "noun.100", "address": 52867, "raw_hex": "92", "source": "キ", "translation": "树", "encoded": true}
+{"id": "noun.101", "address": 52869, "raw_hex": "949c68447c", "source": "カイブツ", "translation": "怪物", "encoded": true}
+{"id": "noun.102", "address": 52875, "raw_hex": "549a849c", "source": "ヨウセイ", "translation": "妖精", "encoded": true}
+{"id": "noun.103", "address": 52880, "raw_hex": "8686445246", "source": "スズラン", "translation": "铃兰", "encoded": true}
+{"id": "noun.104", "address": 52886, "raw_hex": "62649a6e6446", "source": "マホウノホン", "translation": "魔法书", "encoded": true}
+{"id": "noun.105", "address": 52893, "raw_hex": "984c6644a080a0", "source": "エレベーター", "translation": "电梯", "encoded": true}
+{"id": "noun.106", "address": 52901, "raw_hex": "64448046", "source": "ボタン", "translation": "按钮", "encoded": true}
+{"id": "noun.107", "address": 52906, "raw_hex": "4aa06842", "source": "ロープ", "translation": "绳子", "encoded": true}
+{"id": "noun.108", "address": 52911, "raw_hex": "88a8a280a0", "source": "シャッター", "translation": "卷帘门", "encoded": true}
+{"id": "noun.109", "address": 52917, "raw_hex": "88587c80a0", "source": "シヤツター", "translation": "卷帘门", "encoded": true}
+{"id": "noun.110", "address": 52923, "raw_hex": "8c9c46", "source": "コイン", "translation": "硬币", "encoded": true}
+{"id": "noun.111", "address": 52927, "raw_hex": "8c9a94", "source": "コウカ", "translation": "钱币", "encoded": true}
+{"id": "noun.112", "address": 52931, "raw_hex": "708c8844a85288", "source": "ネコジャラシ", "translation": "猫尾草", "encoded": true}
+{"id": "noun.113", "address": 52939, "raw_hex": "708c8844585288", "source": "ネコジヤラシ", "translation": "猫尾草", "encoded": true}
+{"id": "noun.114", "address": 52947, "raw_hex": "925a6e", "source": "キモノ", "translation": "和服", "encoded": true}
+{"id": "noun.115", "address": 52951, "raw_hex": "6c9650", "source": "ハオリ", "translation": "羽织", "encoded": true}
+{"id": "noun.116", "address": 52955, "raw_hex": "884478449a6c466c449c92", "source": "ジドウハンバイキ", "translation": "自动售货机", "encoded": true}
+{"id": "noun.117", "address": 52967, "raw_hex": "6c466c449c92", "source": "ハンバイキ", "translation": "售货机", "encoded": true}
+{"id": "noun.118", "address": 52974, "raw_hex": "6a44a04e", "source": "ビール", "translation": "啤酒", "encoded": true}
+{"id": "noun.119", "address": 52979, "raw_hex": "9086449c4c", "source": "クズイレ", "translation": "废物箱", "encoded": true}
+{"id": "noun.120", "address": 52985, "raw_hex": "8c44606c448c", "source": "ゴミバコ", "translation": "垃圾桶", "encoded": true}
+{"id": "noun.121", "address": 52992, "raw_hex": "869c7a4446", "source": "スイデン", "translation": "水田", "encoded": true}
+{"id": "noun.122", "address": 52998, "raw_hex": "80466444", "source": "タンボ", "translation": "稻田", "encoded": true}
+{"id": "noun.123", "address": 53003, "raw_hex": "9c70", "source": "イネ", "translation": "稻子", "encoded": true}
+{"id": "noun.124", "address": 53006, "raw_hex": "94a26c42", "source": "カッパ", "translation": "河童", "encoded": true}
+{"id": "noun.125", "address": 53011, "raw_hex": "947c6c42", "source": "カツパ", "translation": "河童", "encoded": true}
+{"id": "noun.126", "address": 53016, "raw_hex": "84925a50", "source": "セキモリ", "translation": "守关人", "encoded": true}
+{"id": "noun.127", "address": 53021, "raw_hex": "8a5e529c", "source": "サムライ", "translation": "武士", "encoded": true}
+{"id": "noun.128", "address": 53026, "raw_hex": "9e8894444e", "source": "アシガル", "translation": "足轻", "encoded": true}
+{"id": "noun.129", "address": 53032, "raw_hex": "9c98", "source": "イエ", "translation": "房子", "encoded": true}
+{"id": "noun.130", "address": 53035, "raw_hex": "8844a49a5a46", "source": "ジョウモン", "translation": "城门", "encoded": true}
+{"id": "noun.131", "address": 53042, "raw_hex": "5a46", "source": "モン", "translation": "大门", "encoded": true}
+{"id": "noun.132", "address": 53045, "raw_hex": "8c5c", "source": "コメ", "translation": "米", "encoded": true}
+{"id": "noun.133", "address": 53048, "raw_hex": "8c5c80444852", "source": "コメダワラ", "translation": "米包", "encoded": true}
+{"id": "noun.134", "address": 53055, "raw_hex": "804852", "source": "タワラ", "translation": "草包", "encoded": true}
+{"id": "noun.135", "address": 53059, "raw_hex": "948076", "source": "カタナ", "translation": "刀", "encoded": true}
+{"id": "noun.136", "address": 53063, "raw_hex": "684492", "source": "ブキ", "translation": "武器", "encoded": true}
+{"id": "noun.137", "address": 53067, "raw_hex": "8066445a6e", "source": "タベモノ", "translation": "食物", "encoded": true}
+{"id": "noun.138", "address": 53073, "raw_hex": "88a49050a49a", "source": "ショクリョウ", "translation": "粮食", "encoded": true}
+{"id": "noun.139", "address": 53080, "raw_hex": "88549050549a", "source": "シヨクリヨウ", "translation": "粮食", "encoded": true}
+{"id": "noun.140", "address": 53087, "raw_hex": "6c76", "source": "ハナ", "translation": "花", "encoded": true}
+{"id": "noun.141", "address": 53090, "raw_hex": "9c8e6c4476", "source": "イケバナ", "translation": "插花", "encoded": true}
+{"id": "noun.142", "address": 53096, "raw_hex": "7a444678444a98509e46", "source": "デンドロエリアン", "translation": "登德罗埃利安", "encoded": true}
+{"id": "noun.143", "address": 53107, "raw_hex": "786e8a62", "source": "トノサマ", "translation": "领主", "encoded": true}
+{"id": "noun.144", "address": 53112, "raw_hex": "", "source": "", "translation": "", "encoded": true}
+{"id": "noun.145", "address": 53113, "raw_hex": "88ac4e80a0", "source": "シェルター", "translation": "避难所", "encoded": true}
+{"id": "noun.146", "address": 53119, "raw_hex": "88984e80a0", "source": "シエルター", "translation": "避难所", "encoded": true}
+{"id": "noun.147", "address": 53125, "raw_hex": "6c94", "source": "ハカ", "translation": "坟墓", "encoded": true}
+{"id": "noun.148", "address": 53128, "raw_hex": "966c94", "source": "オハカ", "translation": "墓", "encoded": true}
+{"id": "noun.149", "address": 53132, "raw_hex": "8844a69a884494", "source": "ジュウジカ", "translation": "十字架", "encoded": true}
+{"id": "noun.150", "address": 53140, "raw_hex": "8844569a884494", "source": "ジユウジカ", "translation": "十字架", "encoded": true}
+{"id": "noun.151", "address": 53148, "raw_hex": "969a8c4446", "source": "オウゴン", "translation": "黄金", "encoded": true}
+{"id": "noun.152", "address": 53154, "raw_hex": "9246", "source": "キン", "translation": "金", "encoded": true}
+{"id": "noun.153", "address": 53157, "raw_hex": "6c949c88", "source": "ハカイシ", "translation": "墓碑", "encoded": true}
+{"id": "noun.154", "address": 53162, "raw_hex": "8c4492684450", "source": "ゴキブリ", "translation": "蟑螂", "encoded": true}
+{"id": "noun.155", "address": 53169, "raw_hex": "9c48", "source": "イワ", "translation": "岩石", "encoded": true}
+{"id": "noun.156", "address": 53172, "raw_hex": "4a6444a278", "source": "ロボット", "translation": "机器人", "encoded": true}
+{"id": "noun.157", "address": 53178, "raw_hex": "4a64447c78", "source": "ロボツト", "translation": "机器人", "encoded": true}
+{"id": "noun.158", "address": 53184, "raw_hex": "9e78444a", "source": "アドロ", "translation": "阿德罗", "encoded": true}
+{"id": "noun.159", "address": 53189, "raw_hex": "9c784446", "source": "イドン", "translation": "伊顿", "encoded": true}
+{"id": "noun.160", "address": 53194, "raw_hex": "88a49a7446", "source": "ショウニン", "translation": "商人", "encoded": true}
+{"id": "noun.161", "address": 53200, "raw_hex": "88549a7446", "source": "シヨウニン", "translation": "商人", "encoded": true}
+{"id": "noun.162", "address": 53206, "raw_hex": "88669c", "source": "シヘイ", "translation": "纸币", "encoded": true}
+{"id": "noun.163", "address": 53210, "raw_hex": "64788e", "source": "ホトケ", "translation": "佛", "encoded": true}
+{"id": "noun.164", "address": 53214, "raw_hex": "64788e8a62", "source": "ホトケサマ", "translation": "佛祖", "encoded": true}
+{"id": "noun.165", "address": 53220, "raw_hex": "78926ec16a607c", "source": "トキノ ヒミツ", "translation": "时之秘密", "encoded": true}
+{"id": "noun.166", "address": 53228, "raw_hex": "78926e6a607c", "source": "トキノヒミツ", "translation": "时之秘密", "encoded": true}
+{"id": "noun.167", "address": 53235, "raw_hex": "8844468c9a789a6046", "source": "ジンコウトウミン", "translation": "人工冬眠", "encoded": true}
+{"id": "noun.168", "address": 53245, "raw_hex": "82527868449460944460", "source": "ソラトブカミガミ", "translation": "飞天诸神", "encoded": true}
+{"id": "noun.169", "address": 53256, "raw_hex": "82527868446870", "source": "ソラトブフネ", "translation": "飞船", "encoded": true}
+{"id": "noun.170", "address": 53264, "raw_hex": "9e949c8c445a466e9460", "source": "アカイゴモンノカミ", "translation": "赤井五门守", "encoded": true}
+{"id": "noun.171", "address": 53275, "raw_hex": "6c7682446e", "source": "ハナゾノ", "translation": "花园", "encoded": true}
+{"id": "noun.172", "address": 53281, "raw_hex": "824c", "source": "ソレ", "translation": "那个", "encoded": true}
+{"id": "noun.173", "address": 53284, "raw_hex": "9a7ea69a884446", "source": "ウチュウジン", "translation": "外星人", "encoded": true}
+{"id": "noun.174", "address": 53292, "raw_hex": "9a7e569a884446", "source": "ウチユウジン", "translation": "外星人", "encoded": true}
+{"id": "noun.175", "address": 53300, "raw_hex": "9468466c4490804446", "source": "カフンバクダン", "translation": "花粉炸弹", "encoded": true}
+{"id": "noun.176", "address": 53310, "raw_hex": "6c4490804446", "source": "バクダン", "translation": "炸弹", "encoded": true}
+{"id": "noun.177", "address": 53317, "raw_hex": "4aa29076466c44a0", "source": "ロックナンバー", "translation": "解锁密码", "encoded": true}
+{"id": "noun.178", "address": 53326, "raw_hex": "4a7c9076466c44a0", "source": "ロツクナンバー", "translation": "解锁密码", "encoded": true}
+{"id": "noun.179", "address": 53335, "raw_hex": "76466c44a04aa290", "source": "ナンバーロック", "translation": "数字锁", "encoded": true}
+{"id": "noun.180", "address": 53344, "raw_hex": "76466c44a04a7c90", "source": "ナンバーロツク", "translation": "数字锁", "encoded": true}
+{"id": "noun.181", "address": 53353, "raw_hex": "9e467a44866e88a49080449c", "source": "アンデスノショクダイ", "translation": "安第斯烛台", "encoded": true}
+{"id": "noun.182", "address": 53366, "raw_hex": "9e467a44866e88549080449c", "source": "アンデスノシヨクダイ", "translation": "安第斯烛台", "encoded": true}
+{"id": "textA.001", "address": 53380, "raw_hex": "948a44469444c1684694c1887a9c4e", "source": "カザンガ フンカ シテイル", "translation": "火山正在喷发。", "encoded": true}
+{"id": "textA.002", "address": 53396, "raw_hex": "9a7e54844ec17660a9884a9cc18676a5a5a5849c5c9c6ec19c6844926cc1628044c1928c98769ca5c1669c48c1789c986c44c18c4c647844c1669c4876c1884480449c6cc1649474c1769c80444a9a", "source": "ウチヨセル ナミ,シロイ スナ...セイメイノ イブキハ マダ キコエナイ. ヘイワ トイエバ コレホド ヘイワナ ジダイハ ホカニ ナイダロウ", "translation": "海浪拍岸，白沙绵延……这里尚无生命的气息。若论和平，没有哪个时代比这里更宁静了。", "encoded": true}
+{"id": "textA.003", "address": 53476, "raw_hex": "68505e9078c1bc9e467a44866ec188a49080449cbac178c1546c444c4ec192a480449c76c15a549a9444c158626ec188a85c4674c160984e", "source": "フリムクト 「アンデスノ ショクダイ」 ト ヨバレル キョダイナ モヨウガ ヤマノ シャメンニ ミエル", "translation": "回头望去，山坡上有一幅巨大的图案，人们称它为“安第斯烛台”。", "encoded": true}
+{"id": "textA.004", "address": 53533, "raw_hex": "80746266c17c7c4490c1607e8044", "source": "タニマヘ ツヅク ミチダ", "translation": "这是通向山谷的道路。", "encoded": true}
+{"id": "textA.005", "address": 53548, "raw_hex": "96969276c16082449444c19e4e", "source": "オオキナ ミゾガ アル", "translation": "这里有一道大沟。", "encoded": true}
+{"id": "textA.006", "address": 53562, "raw_hex": "9c887c4490506ec19c989444c17652467a449c4e", "source": "イシヅクリノ イエガ ナランデイル", "translation": "石造房屋排列在道路旁。", "encoded": true}
+{"id": "textA.007", "address": 53583, "raw_hex": "50a49a94444874c1804664449444c16a4a9444a27a9c4e", "source": "リョウガワニ タンボガ ヒロガッテイル", "translation": "两边是一望无际的稻田。", "encoded": true}
+{"id": "textA.008", "address": 53607, "raw_hex": "8c8c6cc1849288a48044", "source": "ココハ セキショダ", "translation": "这里是关卡。", "encoded": true}
+{"id": "textA.009", "address": 53618, "raw_hex": "8c8c6cc18844a49a94627ec152889c", "source": "ココハ ジョウカマチ ラシイ", "translation": "这里似乎是城下町。", "encoded": true}
+{"id": "textA.010", "address": 53634, "raw_hex": "884a6ec15a4684444674c19c4e", "source": "シロノ モンゼンニ イル", "translation": "你站在城门前。", "encoded": true}
+{"id": "textA.011", "address": 53648, "raw_hex": "96969276c1929444c180908a46c16c987a9c4e", "source": "オオキナ キガ タクサン ハエテイル", "translation": "这里长着许多大树。", "encoded": true}
+{"id": "textA.012", "address": 53668, "raw_hex": "789a92a49ac19e926c6c44526ec16a444e6ec196908844a49a74c19c4e", "source": "トウキョウ アキハバラノ ビルノ オクジョウニ イル", "translation": "你在东京秋叶原一幢大楼的屋顶上。", "encoded": true}
+{"id": "textA.013", "address": 53698, "raw_hex": "629c8c4688a4a268429444c19e4ea5c188a8a280a09444c196507a9c4e", "source": "マイコンショップガ アル. シャッターガ オリテイル", "translation": "这里有一家微型电脑商店，卷帘门已经落下。", "encoded": true}
+{"id": "textA.014", "address": 53728, "raw_hex": "6ca288a8c18844a6466a446ec17a449280c19a7ea69a84469444c160984e", "source": "ハッシャ ジュンビノ デキタ ウチュウセンガ ミエル", "translation": "一艘准备发射的宇宙飞船出现在眼前。", "encoded": true}
+{"id": "textA.015", "address": 53759, "raw_hex": "8c8c6cc19a7ea69a84466ec18ca2906a42a2788044", "source": "ココハ ウチュウセンノ コックピットダ", "translation": "这里是宇宙飞船的驾驶舱。", "encoded": true}
+{"id": "textA.016", "address": 53781, "raw_hex": "8c8c6cc1809c5e628846c1bc5c808768aa7846bac16ec176948044", "source": "ココハ タイムマシン 「メタ=フォトン」 ノ ナカダ", "translation": "你在时光机“元光子号”内部。", "encoded": true}
+{"id": "textA.017", "address": 53809, "raw_hex": "849c4c92c19d8f9f931c74c1489444c17e92a69a4c4664429a6cc16844464c7c88a9c18444465c46c194908446829a9444c1968ca280a5c1826e805cc17e8844a49a6cc19e4c6c7a7aa9826e78929452c16a786a44786cc17e946ec188ac4e80a074c186467a449c4e", "source": "セイレキ 2917 ワガ チキュウレンポウハ ブンレツシ, ゼンメン カクセンソウガ オコッタ. ソノタメ チジョウハ アレハテテ,ソノトキカラ ヒトビトハ チカノ シェルターニ スンデイル", "translation": "公元2917年，地球联邦分裂，全面核战争爆发。地表因此荒废，人类从此住进地下避难所。", "encoded": true}
+{"id": "textA.018", "address": 53915, "raw_hex": "8c9a94449444c17694444c7a9c4ea5c16894907ac17694444c6e6c589cc194488044", "source": "コウガガ ナガレテイル. フカクテ ナガレノハヤイ カワダ", "translation": "黄河奔流而过。这条河很深，水流湍急。", "encoded": true}
+{"id": "textA.019", "address": 53950, "raw_hex": "94489444c17694444c7a9c4ea5c1564e589476c17694444c8044", "source": "カワガ ナガレテイル. ユルヤカナ ナガレダ", "translation": "河水缓缓流淌。", "encoded": true}
+{"id": "textA.020", "address": 53977, "raw_hex": "8c8c6cc194908446829a7a44c188468044c16a786a44786ec16c946c448044a5c1969a8c44466ec18844a69a8844949444c19e4e", "source": "ココハ カクセンソウデ シンダ ヒトビトノ ハカバダ. オウゴンノ ジュウジカガ アル", "translation": "这里埋葬着核战争的死者。有一座黄金十字架。", "encoded": true}
+{"id": "textA.021", "address": 54030, "raw_hex": "7e9478449a9444c19c487a44c1688a94444c7a9c4e", "source": "チカドウガ イワデ フサガレテイル", "translation": "地下通道被岩石堵住了。", "encoded": true}
+{"id": "textA.022", "address": 54052, "raw_hex": "8c8c6cc18844468c9a789a6046c1844680a06ec17a4490447e8044", "source": "ココハ ジンコウトウミン センターノ デグチダ", "translation": "这里是人工冬眠中心的出口。", "encoded": true}
+{"id": "textA.023", "address": 54080, "raw_hex": "6844806ec16c448e5a6e9444c19c4e", "source": "ブタノ バケモノガ イル", "translation": "这里有一只猪妖。", "encoded": true}
+{"id": "textA.024", "address": 54096, "raw_hex": "6c70b45aa280c1549a849c9444c19c4e", "source": "ハネヲモッタ ヨウセイガ イル", "translation": "这里有一位长着翅膀的妖精。", "encoded": true}
+{"id": "textA.025", "address": 54113, "raw_hex": "8c44926844509444c19a98884474887a9c4e", "source": "ゴキブリガ ウエジニシテイル", "translation": "一只蟑螂饿死在这里。", "encoded": true}
+{"id": "textA.026", "address": 54132, "raw_hex": "8c8c6cc17a526ec15a468444468044", "source": "ココハ テラノ モンゼンダ", "translation": "你在寺庙门前。", "encoded": true}
+{"id": "textA.027", "address": 54148, "raw_hex": "9a60664474c19c4e", "source": "ウミベニ イル", "translation": "你站在海边。", "encoded": true}
+{"id": "textA.028", "address": 54157, "raw_hex": "8c8c6cc188ac4e80a06ec176948044", "source": "ココハ シェルターノ ナカダ", "translation": "这里是避难所内部。", "encoded": true}
+{"id": "textA.029", "address": 54173, "raw_hex": "8c8c6cc19678889e766ec1548c8044a5c192b47c8e4c6c44c15a9ac1967e769c80444a9a", "source": "ココハ オトシアナノ ヨコダ. キヲツケレバ モウ オチナイダロウ", "translation": "你站在陷阱旁。小心一点，应该不会再掉下去了。", "encoded": true}
+{"id": "textA.030", "address": 54210, "raw_hex": "8c8c6cc19a606ec19a988044", "source": "ココハ ウミノ ウエダ", "translation": "你在海面上。", "encoded": true}
+{"id": "textA.031", "address": 54223, "raw_hex": "8844468c9a789a6046c1844680a06ec16298749c4ea5c18844468c9a789a60466ec18e4692a69a6cc19da1849c929452c16a829474c1968c76484c7a9c80", "source": "ジンコウトウミン センターノ マエニイル. ジンコウトウミンノ ケンキュウハ 20セイキカラ ヒソカニ オコナワレテイタ", "translation": "你站在人工冬眠中心前。这项研究从20世纪起就已秘密开展。", "encoded": true}
+{"id": "textB.001", "address": 54287, "raw_hex": "824c6cc17a4492769c", "source": "ソレハ デキナイ", "translation": "做不到。", "encoded": true}
+{"id": "textB.002", "address": 54297, "raw_hex": "824c6cc15e508044", "source": "ソレハ ムリダ", "translation": "那不可能。", "encoded": true}
+{"id": "textB.003", "address": 54306, "raw_hex": "8c624678446cc1927e4678c174a69a50a490887a904c", "source": "コマンドハ キチント ニュウリョクシテクレ", "translation": "请正确输入指令。", "encoded": true}
+{"id": "textB.004", "address": 54329, "raw_hex": "6288445c74c158a27a904c", "source": "マジメニ ヤッテクレ", "translation": "请认真一点。", "encoded": true}
+{"id": "textB.005", "address": 54341, "raw_hex": "7674946ec1627e94449c7a446c769c9483", "source": "ナニカノ マチガイデハナイカ?", "translation": "是不是弄错了？", "encoded": true}
+{"id": "textB.006", "address": 54359, "raw_hex": "607a6ec17896506ec15a6e8044", "source": "ミテノ トオリノ モノダ", "translation": "就是你看到的样子。", "encoded": true}
+{"id": "textB.007", "address": 54373, "raw_hex": "9444c1928c984e", "source": "ガ キコエル", "translation": "的声音传来。", "encoded": true}
+{"id": "textB.008", "address": 54381, "raw_hex": "88968a9c", "source": "シオサイ", "translation": "海潮", "encoded": true}
+{"id": "textB.009", "address": 54386, "raw_hex": "88447650", "source": "ジナリ", "translation": "地鸣", "encoded": true}
+{"id": "textB.010", "address": 54391, "raw_hex": "9484449678", "source": "カゼオト", "translation": "风声", "encoded": true}
+{"id": "textB.011", "address": 54397, "raw_hex": "76745ac1928c98769c", "source": "ナニモ キコエナイ", "translation": "什么也听不到。", "encoded": true}
+{"id": "textB.012", "address": 54407, "raw_hex": "9492449444c19494a27a9c4e", "source": "カギガ カカッテイル", "translation": "锁着呢。", "encoded": true}
+{"id": "textB.013", "address": 54420, "raw_hex": "9444c17a447a9280", "source": "ガ デテキタ", "translation": "出现了。", "encoded": true}
+{"id": "textB.014", "address": 54429, "raw_hex": "6cc1948090c1788a448a4c7a9c4e", "source": "ハ カタク トザサレテイル", "translation": "紧紧关闭着。", "encoded": true}
+{"id": "textB.015", "address": 54444, "raw_hex": "7a7a44c19e8e4ec18c786cc17a4492769c", "source": "テデ アケル コトハ デキナイ", "translation": "光靠手打不开。", "encoded": true}
+{"id": "textB.016", "address": 54462, "raw_hex": "68649a884674a69a7a44c1809c648a4c7a", "source": "フホウシンニュウデ タイホサレテ", "translation": "因非法入侵被捕，", "encoded": true}
+{"id": "textB.017", "address": 54480, "raw_hex": "965a808692447ac15a7a769c", "source": "オモタスギテ モテナイ", "translation": "太重了，拿不动。", "encoded": true}
+{"id": "textB.018", "address": 54493, "raw_hex": "6a4490785ac188769c", "source": "ビクトモ シナイ", "translation": "纹丝不动。", "encoded": true}
+{"id": "textB.019", "address": 54503, "raw_hex": "6cc15a7e804488924688c17a449e4e", "source": "ハ モチダシキンシ デアル", "translation": "禁止带走。", "encoded": true}
+{"id": "textB.020", "address": 54519, "raw_hex": "64788e6ec16c447e9444c19e80a280bf", "source": "ホトケノ バチガ アタッタ!", "translation": "遭到佛祖的惩罚了！", "encoded": true}
+{"id": "textB.021", "address": 54536, "raw_hex": "549c88a4bf", "source": "ヨイショ!", "translation": "嘿哟！", "encoded": true}
+{"id": "textB.022", "address": 54542, "raw_hex": "c7c78862a280", "source": "\u001d\u001dシマッタ", "translation": "完了。", "encoded": true}
+{"id": "textB.023", "address": 54549, "raw_hex": "684490684490684490684490a5a5a59664444c7a", "source": "ブクブクブクブク...オボレテ", "translation": "咕噜咕噜……你溺水，", "encoded": true}
+{"id": "textB.024", "address": 54570, "raw_hex": "78448646bfc19e7674c1967e7a", "source": "ドスン! アナニ オチテ", "translation": "咚！掉进洞里，", "encoded": true}
+{"id": "textB.025", "address": 54584, "raw_hex": "78448646bfc160824474c1967e7a", "source": "ドスン! ミゾニ オチテ", "translation": "咚！掉进沟里，", "encoded": true}
+{"id": "textB.026", "address": 54599, "raw_hex": "8c4c9c8844a49ac186865e78c1607e74c16254a27ac188629a80444a9a", "source": "コレイジョウ ススムト ミチニ マヨッテ シマウダロウ", "translation": "再往前走恐怕会迷路。", "encoded": true}
+{"id": "textB.027", "address": 54629, "raw_hex": "9444684450bfc1969678948e4474c190484c7a", "source": "ガブリ! オオトカゲニ クワレテ", "translation": "咔嚓！被巨蜥吞掉，", "encoded": true}
+{"id": "textB.028", "address": 54649, "raw_hex": "6c448e5a6e74c158524c7a", "source": "バケモノニ ヤラレテ", "translation": "被妖怪打败，", "encoded": true}
+{"id": "textB.029", "address": 54661, "raw_hex": "94a26c4274c18c4a8a4c7a", "source": "カッパニ コロサレテ", "translation": "被河童杀死，", "encoded": true}
+{"id": "textB.030", "address": 54673, "raw_hex": "949c68447c74c18c4a8a4c7a", "source": "カイブツニ コロサレテ", "translation": "被怪物杀死，", "encoded": true}
+{"id": "textB.031", "address": 54686, "raw_hex": "78448646bfc19678889e7674c1967e7a8862a280a5c1889488a98e94446cc1769c549a8044", "source": "ドスン! オトシアナニ オチテシマッタ. シカシ,ケガハ ナイヨウダ", "translation": "咚！你掉进了陷阱。不过似乎没有受伤。", "encoded": true}
+{"id": "textB.032", "address": 54724, "raw_hex": "8a44684446bfc1645074c1967e7a", "source": "ザブン! ホリニ オチテ", "translation": "扑通！掉进护城河，", "encoded": true}
+{"id": "textB.033", "address": 54739, "raw_hex": "8c447c46bfc19c7abf", "source": "ゴツン! イテ!", "translation": "咚！好疼！", "encoded": true}
+{"id": "textB.034", "address": 54749, "raw_hex": "786a44965088448a7cb4c1887a", "source": "トビオリジサツヲ シテ", "translation": "你跳下去自杀，", "encoded": true}
+{"id": "textB.035", "address": 54763, "raw_hex": "8246768c78c19c48864474c15aa27a9c806298a5c17674946ec1589074c1807c945ac1884c769c9452", "source": "ソンナコト イワズニ モッテイタマエ. ナニカノ ヤクニ タツカモ シレナイカラ", "translation": "别这么说，还是带着吧。说不定会派上用场。", "encoded": true}
+{"id": "textB.036", "address": 54805, "raw_hex": "78506cc1748e447ac18862a280a5c178506ec19c80c1788c4a74c17888a494466ec19492449444c1967e7a9c4e", "source": "トリハ ニゲテ シマッタ. トリノ イタ トコロニ トショカンノ カギガ オチテイル", "translation": "鸟飞走了。它原先停留的地方掉着一把图书馆钥匙。", "encoded": true}
+{"id": "textB.037", "address": 54851, "raw_hex": "824c6cc18c6e6c449e9cc19c606e769cc18c788044", "source": "ソレハ コノバアイ イミノナイ コトダ", "translation": "现在这么做没有意义。", "encoded": true}
+{"id": "textB.038", "address": 54873, "raw_hex": "8c6e64466cc15e86449488907ac1545c829a74769c", "source": "コノホンハ ムズカシクテ ヨメソウニナイ", "translation": "这本书太难了，看来读不懂。", "encoded": true}
+{"id": "textB.039", "address": 54895, "raw_hex": "9faf9a7ea69a8446c1c19daf9a7ea69a884446c1c19baf8e44a05ec1c199af884488a4c1c1c1c1c178444cb4c1545eb19fa799af", "source": "1)ウチュウセン  2)ウチュウジン  3)ゲーム  4)ジショ     ドレヲ ヨム(1-4)", "translation": "1)宇宙飞船 2)外星人 3)游戏 4)词典  阅读哪本？(1-4)", "encoded": true}
+{"id": "textB.040", "address": 54948, "raw_hex": "4b5d7759575d6547b4c196846c44c15a7874c15a78444e", "source": "[RETURN]ヲ オセバ モトニ モドル", "translation": "按回车返回。", "encoded": true}
+{"id": "textB.041", "address": 54972, "raw_hex": "9268447cc16c82467a44c1809c648a4c7a", "source": "キブツ ハソンデ タイホサレテ", "translation": "因损坏财物被捕，", "encoded": true}
+{"id": "textB.042", "address": 54990, "raw_hex": "78449a90449444c1769c", "source": "ドウグガ ナイ", "translation": "没有工具。", "encoded": true}
+{"id": "textB.043", "address": 55001, "raw_hex": "628044c19450784e746cc16c588692444e", "source": "マダ カリトルニハ ハヤスギル", "translation": "现在收割还太早。", "encoded": true}
+{"id": "textB.044", "address": 55019, "raw_hex": "824c6cc16446929483c1b14fc1231dc165af", "source": "ソレハ ホンキカ? (Y or N)", "translation": "你当真要这么做吗？(Y/N)", "encoded": true}
+{"id": "textB.045", "address": 55038, "raw_hex": "9c80808080a5c1967694b4c18c48887a", "source": "イタタタタ. オナカヲ コワシテ", "translation": "哎哟哎哟！吃坏了肚子，", "encoded": true}
+{"id": "textB.046", "address": 55055, "raw_hex": "8c4c6cc19a629cbf", "source": "コレハ ウマイ!", "translation": "真好吃！", "encoded": true}
+{"id": "textB.047", "address": 55064, "raw_hex": "92a49a6cc1786a446284467098", "source": "キョウハ トビマセンネエ", "translation": "今天没有飞机起飞呢。", "encoded": true}
+{"id": "textB.048", "address": 55078, "raw_hex": "9694709444c1769c", "source": "オカネガ ナイ", "translation": "没有钱。", "encoded": true}
+{"id": "textB.049", "address": 55087, "raw_hex": "76747a44c1886c529a6e94", "source": "ナニデ シハラウノカ", "translation": "用什么支付？", "encoded": true}
+{"id": "textB.050", "address": 55099, "raw_hex": "9faf9e78444ab17c549cafc1c1c19daf9c784446b19e806294449c9cafc1c1c178447e526ec14a6444a27883b19fc1231dc19daf", "source": "1)アドロ(ツヨイ)   2)イドン(アタマガイイ)   ドチラノ ロボット?(1 or 2)", "translation": "1)阿德罗(力气大) 2)伊顿(聪明)  买哪个机器人？(1/2)", "encoded": true}
+{"id": "textB.051", "address": 55152, "raw_hex": "8246765a6e7a446cc19aa27a904c829a74769c", "source": "ソンナモノデハ ウッテクレソウニナイ", "translation": "这种东西恐怕换不来商品。", "encoded": true}
+{"id": "textB.052", "address": 55172, "raw_hex": "968a9c844678887ac17674b4c19e8e444e6e9483", "source": "オサイセントシテ ナニヲ アゲルノカ?", "translation": "拿什么作为香火钱？", "encoded": true}
+{"id": "textB.053", "address": 55193, "raw_hex": "824c6cc1968a9c8446746cc17652769c", "source": "ソレハ オサイセンニハ ナラナイ", "translation": "那不能当香火钱。", "encoded": true}
+{"id": "textB.054", "address": 55210, "raw_hex": "824676c15a6e746cc1605e925ac188769c", "source": "ソンナ モノニハ ミムキモ シナイ", "translation": "对方根本看不上那种东西。", "encoded": true}
+{"id": "textB.055", "address": 55228, "raw_hex": "58906a4658c18844a28e4678449a90449444c1769c", "source": "ヤクヒンヤ ジッケンドウグガ ナイ", "translation": "没有药品和实验工具。", "encoded": true}
+{"id": "textB.056", "address": 55250, "raw_hex": "8e444680449c6ec17e889258c192448844a67c80448e7a446cc15e508044a5c180868e9444c19c4e", "source": "ゲンダイノ チシキヤ ギジュツダケデハ ムリダ. タスケガ イル", "translation": "只靠现代的知识与技术还做不到，需要帮手。", "encoded": true}
+{"id": "textB.057", "address": 55291, "raw_hex": "9e78444a6ec186446e9a7a446cc15e508044", "source": "アドロノ ズノウデハ ムリダ", "translation": "阿德罗的头脑应付不了。", "encoded": true}
+{"id": "textB.058", "address": 55310, "raw_hex": "3e404040c17b63677d7f59c14040403a", "source": "矜珥 COMBAT 珥璢", "translation": "--- 战斗 ---", "encoded": true}
+{"id": "textB.059", "address": 55327, "raw_hex": "9e9c7a8d", "source": "アイテ:", "translation": "敌方：", "encoded": true}
+{"id": "textB.060", "address": 55332, "raw_hex": "6094808d", "source": "ミカタ:", "translation": "我方：", "encoded": true}
+{"id": "textB.061", "address": 55337, "raw_hex": "6844928d", "source": "ブキ:", "translation": "武器：", "encoded": true}
+{"id": "textB.062", "address": 55342, "raw_hex": "9e7680", "source": "アナタ", "translation": "你", "encoded": true}
+{"id": "textB.063", "address": 55346, "raw_hex": "b4c18c9a8e4492887a9c4e", "source": "ヲ コウゲキシテイル", "translation": "正在攻击", "encoded": true}
+{"id": "textB.064", "address": 55358, "raw_hex": "9444c1", "source": "ガ ", "translation": "：", "encoded": true}
+{"id": "textB.065", "address": 55362, "raw_hex": "a7a7a7c17fc1716f59bf", "source": "--- A HIT!", "translation": "--- 命中！", "encoded": true}
+{"id": "textB.066", "address": 55373, "raw_hex": "a7a7a7c17fc1676f5b5bbf", "source": "--- A MISS!", "translation": "--- 未命中！", "encoded": true}
+{"id": "textB.067", "address": 55385, "raw_hex": "8080949cb4c17c7c448e4e9483b14fc1231dc165af", "source": "タタカイヲ ツヅケルカ?(Y or N)", "translation": "继续战斗吗？(Y/N)", "encoded": true}
+{"id": "textB.068", "address": 55407, "raw_hex": "6cc180968a4c7ac18862a280a5c18a44467046bf", "source": "ハ タオサレテ シマッタ. ザンネン!", "translation": "被打倒了。真遗憾！", "encoded": true}
+{"id": "textB.069", "address": 55428, "raw_hex": "608c4478bfc1", "source": "ミゴト! ", "translation": "漂亮！", "encoded": true}
+{"id": "textB.070", "address": 55435, "raw_hex": "b4c180968880", "source": "ヲ タオシタ", "translation": "被击败了。", "encoded": true}
+{"id": "textB.071", "address": 55442, "raw_hex": "76745ac17a447a8c769c", "source": "ナニモ デテコナイ", "translation": "什么也没有出现。", "encoded": true}
+{"id": "textB.072", "address": 55453, "raw_hex": "88445c469444c19480907ac1644c769c", "source": "ジメンガ カタクテ ホレナイ", "translation": "地面太硬，挖不动。", "encoded": true}
+{"id": "textB.073", "address": 55470, "raw_hex": "5aa27a9c769c5a6e6cc17c9498769c", "source": "モッテイナイモノハ ツカエナイ", "translation": "没带着的东西无法使用。", "encoded": true}
+{"id": "textB.074", "address": 55486, "raw_hex": "9678889e769452c17a44524c80a5c1808694a280", "source": "オトシアナカラ デラレタ. タスカッタ", "translation": "你爬出了陷阱，得救了。", "encoded": true}
+{"id": "textB.075", "address": 55507, "raw_hex": "76466ec1664688445ac1769c", "source": "ナンノ ヘンジモ ナイ", "translation": "没有任何回应。", "encoded": true}
+{"id": "textB.076", "address": 55520, "raw_hex": "64788e8a626ec1967c8e448044a5c18c4c6cc19e9c8c786c448044", "source": "ホトケサマノ オツゲダ. コレハ アイコトバダ", "translation": "这是佛祖的启示，也是暗号。", "encoded": true}
+{"id": "textB.077", "address": 55548, "raw_hex": "969a8c44466ec1948e529444c17a74c16c9ca280", "source": "オウゴンノ カケラガ テニ ハイッタ", "translation": "你得到了一块黄金。", "encoded": true}
+{"id": "textB.078", "address": 55569, "raw_hex": "6086449444c17a4480", "source": "ミズガ デタ", "translation": "水流出来了。", "encoded": true}
+{"id": "textB.079", "address": 55579, "raw_hex": "6086449444c17862a280", "source": "ミズガ トマッタ", "translation": "水停了。", "encoded": true}
+{"id": "textB.080", "address": 55590, "raw_hex": "78446ec16444804683b199a997a995a993a95daf", "source": "ドノ ボタン?(4,5,6,7,R)", "translation": "按哪个按钮？(4/5/6/7/R)", "encoded": true}
+{"id": "textB.081", "address": 55611, "raw_hex": "9faf9e88449ec1649a5c46c1c19daf54a04aa26c42a99e5c5094c1649a5c46", "source": "1)アジア ホウメン  2)ヨーロッパ,アメリカ ホウメン", "translation": "1)亚洲 2)欧洲、美洲", "encoded": true}
+{"id": "textB.082", "address": 55643, "raw_hex": "9c928a926c83b19fc1231dc19daf", "source": "イキサキハ?(1 or 2)", "translation": "目的地？(1/2)", "encoded": true}
+{"id": "textB.083", "address": 55658, "raw_hex": "9faf9796901c6298c19daf97a1a1a793a1a11c8c444ac19baf9f9597a11c80449c", "source": "1)5オクエ 2)500-700゙ロ 3)1650゙イ", "translation": "1)五亿年前 2)500-700年 3)1650年代", "encoded": true}
+{"id": "textB.084", "address": 55692, "raw_hex": "99af9f8f91a11c80449cc197af9d97979d1cc195af9ba1a19f1c", "source": "4)1980゙イ 5)2552� 6)3001�", "translation": "4)1980年代 5)2552年 6)3001年", "encoded": true}
+{"id": "textB.085", "address": 55719, "raw_hex": "78446ec1884480449c83b19fa795af", "source": "ドノ ジダイ?(1-6)", "translation": "前往哪个时代？(1-6)", "encoded": true}
+{"id": "textB.086", "address": 55735, "raw_hex": "636b83", "source": "OK?", "translation": "确认？", "encoded": true}
+{"id": "textB.087", "address": 55739, "raw_hex": "693719b31bc17323bf", "source": "Let's Go!", "translation": "出发！", "encoded": true}
+{"id": "textB.088", "address": 55749, "raw_hex": "71371d37c16fc13f27c1bf", "source": "Here I am !", "translation": "到了！", "encoded": true}
+{"id": "textB.089", "address": 55761, "raw_hex": "9e76806cc18844468c9a789a60467a44c1705ea27a9c4e", "source": "アナタハ ジンコウトウミンデ ネムッテイル", "translation": "你正在人工冬眠中沉睡。", "encoded": true}
+{"id": "textB.090", "address": 55785, "raw_hex": "5c8a445c54bfc19d97979d1c8044", "source": "メザメヨ! 2552゙", "translation": "醒来吧！现在是2552年。", "encoded": true}
+{"id": "textB.091", "address": 55800, "raw_hex": "9da1a1a11c", "source": "2000�", "translation": "2000年", "encoded": true}
+{"id": "textB.092", "address": 55806, "raw_hex": "9d9da1a1", "source": "2200", "translation": "2200年", "encoded": true}
+{"id": "textB.093", "address": 55811, "raw_hex": "9d99a1a1", "source": "2400", "translation": "2400年", "encoded": true}
+{"id": "textB.094", "address": 55816, "raw_hex": "9d97a1a1", "source": "2500", "translation": "2500年", "encoded": true}
+{"id": "textB.095", "address": 55821, "raw_hex": "9d97979d", "source": "2552", "translation": "2552年", "encoded": true}
+{"id": "textB.096", "address": 55826, "raw_hex": "867a4474c180444c949444c16c9ca27a9c4e", "source": "スデニ ダレカガ ハイッテイル", "translation": "里面已经有人了。", "encoded": true}
+{"id": "textB.097", "address": 55845, "raw_hex": "4aa29076466c44a06c83", "source": "ロックナンバーハ?", "translation": "解锁密码是什么？", "encoded": true}
+{"id": "textB.098", "address": 55856, "raw_hex": "76466ec16c466e9a5ac1769c", "source": "ナンノ ハンノウモ ナイ", "translation": "毫无反应。", "encoded": true}
+{"id": "textB.099", "address": 55869, "raw_hex": "827e52666cc186865c769c", "source": "ソチラヘハ ススメナイ", "translation": "不能往那边走。", "encoded": true}
+{"id": "textB.100", "address": 55881, "raw_hex": "9e4e9c7ac148804e8c786cc17a4492769c", "source": "アルイテ ワタルコトハ デキナイ", "translation": "无法步行渡过去。", "encoded": true}
+{"id": "textB.101", "address": 55899, "raw_hex": "76745ac1928c98769c", "source": "ナニモ キコエナイ", "translation": "什么也听不到。", "encoded": true}
+{"id": "textB.102", "address": 55909, "raw_hex": "6086446cc17a447a9c769c", "source": "ミズハ デテイナイ", "translation": "水没有流出来。", "encoded": true}
+{"id": "textB.103", "address": 55921, "raw_hex": "786a44529444c19e9c80", "source": "トビラガ アイタ", "translation": "门打开了。", "encoded": true}
+{"id": "textB.104", "address": 55932, "raw_hex": "9a968c448c4ac19e4c6c44c16086448c448c4aa5c16c449c88a69a74c1849c8c9a8880", "source": "ウオゴコロ アレバ ミズゴコロ. バイシュウニ セイコウシタ", "translation": "投桃报李，贿赂成功了。", "encoded": true}
+{"id": "textB.105", "address": 55968, "raw_hex": "8a449c50a49a9444c1769c", "source": "ザイリョウガ ナイ", "translation": "没有材料。", "encoded": true}
+{"id": "textB.106", "address": 55980, "raw_hex": "926ec17aa266424674c19c4e", "source": "キノ テッペンニ イル", "translation": "你在树顶上。", "encoded": true}
+{"id": "textB.107", "address": 55993, "raw_hex": "767474c183", "source": "ナニニ ?", "translation": "对什么？", "encoded": true}
+{"id": "textB.108", "address": 55999, "raw_hex": "8c8c4ac1588a8892c16a7854a9c19ca28c905ac16c5890c1bc68b25286ba6ec16a786a4478b4c180868e4e6e8044", "source": "ココロ ヤサシキ ヒトヨ, イッコクモ ハヤク 「ファラス」ノ ヒトビトヲ タスケルノダ", "translation": "善良的人啊，快去救“法拉斯”星的人们吧！", "encoded": true}
+{"id": "textB.109", "address": 56046, "raw_hex": "949290986c44c194709444c1764e7650c17ea49a9e468844", "source": "カキクエバ カネガ ナルナリ チョウアンジ", "translation": "吃柿闻钟响，钟声出长安。", "encoded": true}
+{"id": "textC.001", "address": 56072, "raw_hex": "4880886cc1", "source": "ワタシハ ", "translation": "我是", "encoded": true}
+{"id": "textC.002", "address": 56078, "raw_hex": "64788e74c17c94984ec1829a50a48044a5766298b4c18e44468844a49a8a4682449a78c19c9a", "source": "ホトケニ ツカエル ソウリョダ.ナマエヲ ゲンジョウサンゾウト イウ", "translation": "侍奉佛祖的僧人，法号玄奘三藏。", "encoded": true}
+{"id": "textC.003", "address": 56117, "raw_hex": "8c6e9e8050b4c1968a5c4ec1969a8044", "source": "コノアタリヲ オサメル オウダ", "translation": "统治这一带的国王。", "encoded": true}
+{"id": "textC.004", "address": 56134, "raw_hex": "606c506ec1669c809c8044", "source": "ミハリノ ヘイタイダ", "translation": "负责守卫的士兵。", "encoded": true}
+{"id": "textC.005", "address": 56146, "raw_hex": "84a288a8a98c6ec1849288a46ec184925a507a44c18c448a444e", "source": "セッシャ,コノ セキショノ セキモリデ ゴザル", "translation": "在下是这座关卡的守关人。", "encoded": true}
+{"id": "textC.006", "address": 56173, "raw_hex": "546cc18c6ec1884a6ec19e4e8844a99e949c8c445a466e9460c17a449e4e", "source": "ヨハ コノ シロノ アルジ,アカイゴモンノカミ デアル", "translation": "本城之主，赤井五门守。", "encoded": true}
+{"id": "textC.007", "address": 56204, "raw_hex": "86864452466ec1549a849c7a4486", "source": "スズランノ ヨウセイデス", "translation": "铃兰妖精。", "encoded": true}
+{"id": "textC.008", "address": 56219, "raw_hex": "8c6ec18e44a05e6ec18a9088a8a9c1708c8844a85288c1789c9ac15a6e7a4486a5c1544a8890bf", "source": "コノ ゲームノ サクシャ, ネコジャラシ トイウ モノデス. ヨロシク!", "translation": "这款游戏的作者，名叫猫尾草。请多关照！", "encoded": true}
+{"id": "textC.009", "address": 56259, "raw_hex": "8e9c8a7c9446c17a4486", "source": "ケイサツカン デス", "translation": "警察。", "encoded": true}
+{"id": "textC.010", "address": 56270, "raw_hex": "8c6ec160846ec17a469c467a4486", "source": "コノ ミセノ テンインデス", "translation": "这家店的店员。", "encoded": true}
+{"id": "textC.011", "address": 56285, "raw_hex": "8c6ec19c986ec188a6884446c17a4486", "source": "コノ イエノ シュジン デス", "translation": "这栋房子的主人。", "encoded": true}
+{"id": "textC.012", "address": 56302, "raw_hex": "9a7ea69a84466ec192448844a67c88a8c17a4486", "source": "ウチュウセンノ ギジュツシャ デス", "translation": "宇宙飞船技术员。", "encoded": true}
+{"id": "textC.013", "address": 56323, "raw_hex": "6c9cc18c46747e6c", "source": "ハイ コンニチハ", "translation": "你好。", "encoded": true}
+{"id": "textC.014", "address": 56332, "raw_hex": "5490c1629ca28076", "source": "ヨク マイッタナ", "translation": "来得好。", "encoded": true}
+{"id": "textC.015", "address": 56341, "raw_hex": "589ec1549a8c82a5c196627e887a62888054", "source": "ヤア ヨウコソ. オマチシテマシタヨ", "translation": "欢迎，我一直在等你。", "encoded": true}
+{"id": "textC.016", "address": 56360, "raw_hex": "9c52a288a89c6284", "source": "イラッシャイマセ", "translation": "欢迎光临。", "encoded": true}
+{"id": "textC.017", "address": 56369, "raw_hex": "6c9cc18a549a7652", "source": "ハイ サヨウナラ", "translation": "再见。", "encoded": true}
+{"id": "textC.018", "address": 56378, "raw_hex": "8a526c448844a8", "source": "サラバジャ", "translation": "告辞。", "encoded": true}
+{"id": "textC.019", "address": 56386, "raw_hex": "9e509444789a8c448a449c628880a5c16280c1968c889080448a9c", "source": "アリガトウゴザイマシタ. マタ オコシクダサイ", "translation": "谢谢惠顾，欢迎再来。", "encoded": true}
+{"id": "textC.020", "address": 56414, "raw_hex": "8c8c6cc1", "source": "ココハ ", "translation": "这里是", "encoded": true}
+{"id": "textC.021", "address": 56419, "raw_hex": "789a6ec160588cc17ea49a9e466ec16c86444c8844a8", "source": "トウノ ミヤコ チョウアンノ ハズレジャ", "translation": "唐朝都城长安的郊外。", "encoded": true}
+{"id": "textC.022", "address": 56442, "raw_hex": "8c8c6cc14880886ec15894808044", "source": "ココハ ワタシノ ヤカタダ", "translation": "这里是我的宅邸。", "encoded": true}
+{"id": "textC.023", "address": 56457, "raw_hex": "7686946ec18a6c44908044", "source": "ナスカノ サバクダ", "translation": "纳斯卡沙漠。", "encoded": true}
+{"id": "textC.024", "address": 56469, "raw_hex": "9fa162468c44906ec180449c60a49ac19e949c8c445a466e9460c18a626ec18c448844a49a947a44c18c448a444e", "source": "10マンゴクノ ダイミョウ アカイゴモンノカミ サマノ ゴジョウカデ ゴザル", "translation": "十万石大名赤井五门守大人的城下町。", "encoded": true}
+{"id": "textC.025", "address": 56516, "raw_hex": "546ec1884a6ec17a4688a694908844a8", "source": "ヨノ シロノ テンシュカクジャ", "translation": "我的城堡天守阁。", "encoded": true}
+{"id": "textC.026", "address": 56533, "raw_hex": "5a506ec176947a4486", "source": "モリノ ナカデス", "translation": "森林里。", "encoded": true}
+{"id": "textC.027", "address": 56543, "raw_hex": "4880886ec1884a8044", "source": "ワタシノ シロダ", "translation": "我的城堡。", "encoded": true}
+{"id": "textC.028", "address": 56553, "raw_hex": "629c8c46c188a49a70466ec15ca294a99e926c6c445274c19e4ec16a444e6ec176947a448654", "source": "マイコン ショウネンノ メッカ,アキハバラニ アル ビルノ ナカデスヨ", "translation": "电脑少年们的圣地——秋叶原的一幢大楼里。", "encoded": true}
+{"id": "textC.029", "address": 56592, "raw_hex": "74a6a054a0906ec18c9a94449c6ec18844a69a80907ec17a4486", "source": "ニューヨークノ コウガイノ ジュウタクチ デス", "translation": "纽约郊外的住宅区。", "encoded": true}
+{"id": "textC.030", "address": 56619, "raw_hex": "488088807e6ec19e944e9cc188a4906c44c17a4486", "source": "ワタシタチノ アカルイ ショクバ デス", "translation": "我们明亮的工作场所。", "encoded": true}
+{"id": "textC.031", "address": 56641, "raw_hex": "4880886ec19c987a4486", "source": "ワタシノ イエデス", "translation": "我的家。", "encoded": true}
+{"id": "textC.032", "address": 56652, "raw_hex": "74969c7a44c148944e7a4488a4a5c1789c4c6ec1769474c19262a27a628654", "source": "ニオイデ ワカルデショ. トイレノ ナカニ キマッテマスヨ", "translation": "闻味道就知道了吧？当然是在厕所里。", "encoded": true}
+{"id": "textC.033", "address": 56684, "raw_hex": "849c549a6ec162649a6e6446c1b4c18a94448874c19c90c1788c4a8844a8", "source": "セイヨウノ マホウノホン ヲ サガシニ イク トコロジャ", "translation": "我正要去寻找西方的魔法书。", "encoded": true}
+{"id": "textC.034", "address": 56715, "raw_hex": "825278684494609444606ec1805c74c18a6c449074c198b4c19494847ac1964ea5c18a6c44906ec16082446cc1826ec1986ec19c7e68448044a5c1bc9e467a44866e88a49080449cba5ac1484c529444c19894449c806e8044", "source": "ソラトブカミガミノ タメニ サバクニ エヲ カカセテ オル. サバクノ ミゾハ ソノ エノ イチブダ. 「アンデスノショクダイ」モ ワレラガ エガイタノダ", "translation": "我命人在沙漠里为飞天诸神绘画。那些沟就是图案的一部分。“安第斯烛台”也是我们画的。", "encoded": true}
+{"id": "textC.035", "address": 56805, "raw_hex": "6054bfc1484c484c6cc1825278684494609444606ec1805c6ec1888c4478b4c1887a9c4e6e8044", "source": "ミヨ! ワレワレハ ソラトブカミガミノ タメノ シゴトヲ シテイルノダ", "translation": "看啊！我们正在为飞天诸神工作。", "encoded": true}
+{"id": "textC.036", "address": 56845, "raw_hex": "8c8c74c180a27a9c4e6e9444c184a288a86ec17c785c7a448c448a444e", "source": "ココニ タッテイルノガ セッシャノ ツトメデゴザル", "translation": "站在这里守卫，就是在下的职责。", "encoded": true}
+{"id": "textC.037", "address": 56875, "raw_hex": "546cc16a627a449e4e", "source": "ヨハ ヒマデアル", "translation": "我闲得很。", "encoded": true}
+{"id": "textC.038", "address": 56885, "raw_hex": "7674b4c1887a9c4e6e7a445ac19e50628446", "source": "ナニヲ シテイルノデモ アリマセン", "translation": "我没在做什么。", "encoded": true}
+{"id": "textC.039", "address": 56904, "raw_hex": "82768078c16c7688b4c1887a9c4e6e8044", "source": "ソナタト ハナシヲ シテイルノダ", "translation": "我正在和你说话。", "encoded": true}
+{"id": "textC.040", "address": 56922, "raw_hex": "9e76809444c1904e6eb4c162a27ac19c80467a448654", "source": "アナタガ クルノヲ マッテ イタンデスヨ", "translation": "我一直在等你来。", "encoded": true}
+{"id": "textC.041", "address": 56945, "raw_hex": "92465e7ea69a7a4486", "source": "キンムチュウデス", "translation": "正在执勤。", "encoded": true}
+{"id": "textC.042", "address": 56955, "raw_hex": "92a49a6cc1888c44789444c1588660766e7a44c1907c4a9c7a44c19c4e467a448654", "source": "キョウハ シゴトガ ヤスミナノデ クツロイデ イルンデスヨ", "translation": "今天休息，我正放松呢。", "encoded": true}
+{"id": "textC.043", "address": 56990, "raw_hex": "789c4c6ec176947a44c1864e8c786cc19262a27a4e8844a8769c7a448694", "source": "トイレノ ナカデ スルコトハ キマッテルジャナイデスカ", "translation": "在厕所里还能做什么？", "encoded": true}
+{"id": "textC.044", "address": 57021, "raw_hex": "", "source": "", "translation": "", "encoded": true}
+{"id": "textC.045", "address": 57022, "raw_hex": "", "source": "", "translation": "", "encoded": true}
+{"id": "textC.046", "address": 57023, "raw_hex": "9e8e444e488e746cc19c92628446", "source": "アゲルワケニハ イキマセン", "translation": "这个不能给你。", "encoded": true}
+{"id": "textC.047", "address": 57038, "raw_hex": "", "source": "", "translation": "", "encoded": true}
+{"id": "textC.048", "address": 57039, "raw_hex": "9f78444ec19c808044926286a5c19e509444789a8c448a449c6286a5c178449a8244c1965a7e9080448a9c", "source": "1ドル イタダキマス. アリガトウゴザイマス. ドウゾ オモチクダサイ", "translation": "收你一美元。谢谢，请拿好。", "encoded": true}
+{"id": "textC.049", "address": 57083, "raw_hex": "", "source": "", "translation": "", "encoded": true}
+{"id": "textC.050", "address": 57084, "raw_hex": "b4c1826e649a74c17c944886a5c15aa27a56909444549c", "source": "ヲ ソノホウニ ツカワス. モッテユクガヨイ", "translation": "就赏给你了，拿去吧。", "encoded": true}
+{"id": "textC.051", "address": 57108, "raw_hex": "8c6ec1948076", "source": "コノ カタナ", "translation": "这把刀", "encoded": true}
+{"id": "textC.052", "address": 57115, "raw_hex": "8c5cc19ca26a42a49a", "source": "コメ イッピョウ", "translation": "一包米", "encoded": true}
+{"id": "textC.053", "address": 57125, "raw_hex": "8c4c9444c176466c4446c178529c6ec1bc7a444678444a98509e46ba6ec16c768844a8a5c15aa27a56909444549c8244", "source": "コレガ ナンバン トライノ 「デンドロエリアン」ノ ハナジャ. モッテユクガヨイゾ", "translation": "这就是从海外传来的“登德罗埃利安”花。拿去吧。", "encoded": true}
+{"id": "textC.054", "address": 57174, "raw_hex": "824c6cc17a4492769c", "source": "ソレハ デキナイ", "translation": "那不行。", "encoded": true}
+{"id": "textC.055", "address": 57184, "raw_hex": "824c6cc17a4492769cc1829a8044468044", "source": "ソレハ デキナイ ソウダンダ", "translation": "这件事没得商量。", "encoded": true}
+{"id": "textC.056", "address": 57202, "raw_hex": "824c6cc17a4492628446", "source": "ソレハ デキマセン", "translation": "做不到。", "encoded": true}
+{"id": "textC.057", "address": 57213, "raw_hex": "7c9a8c9a7a9444806ec1769cc15a6eb4c1789686488e746cc19c94467a448c448a444e", "source": "ツウコウテガタノ ナイ モノヲ トオスワケニハ イカンデゴザル", "translation": "没有通行证，在下不能放你过去。", "encoded": true}
+{"id": "textC.058", "address": 57249, "raw_hex": "8c52bfc1826ec1529c684e6cc172864680445a6e804476bfc1809c64864ebf", "source": "コラ! ソノ ライフルハ ヌスンダモノダナ! タイホスル!", "translation": "喂！那支步枪是偷来的吧！逮捕你！", "encoded": true}
+{"id": "textC.059", "address": 57281, "raw_hex": "9662986cc176745a6e8044", "source": "オマエハ ナニモノダ", "translation": "你是什么人？", "encoded": true}
+{"id": "textC.060", "address": 57293, "raw_hex": "9a827c92b4c1884a74c19c4c4e488e746cc1569472", "source": "ウソツキヲ シロニ イレルワケニハ ユカヌ", "translation": "我不能让骗子进城。", "encoded": true}
+{"id": "textC.061", "address": 57315, "raw_hex": "5488bfc16c9c4c", "source": "ヨシ! ハイレ", "translation": "好，进去吧。", "encoded": true}
+{"id": "textC.062", "address": 57323, "raw_hex": "786e74c1965c78449650c188808e4c6c44c1927e46788880c1607650b4c1887a629c4c", "source": "トノニ オメドオリ シタケレバ キチントシタ ミナリヲ シテマイレ", "translation": "想拜见领主，就先穿得体面些再来。", "encoded": true}
+{"id": "textC.063", "address": 57359, "raw_hex": "589ec19c52a288a89c", "source": "ヤア イラッシャイ", "translation": "欢迎。", "encoded": true}
+{"id": "textC.064", "address": 57369, "raw_hex": "9c52a288a89c6284", "source": "イラッシャイマセ", "translation": "欢迎光临。", "encoded": true}
+{"id": "textC.065", "address": 57378, "raw_hex": "6c9ca27a6286", "source": "ハイッテマス", "translation": "里面有人。", "encoded": true}
+{"id": "textC.066", "address": 57385, "raw_hex": "4880886cc19c62c19c829444889c6e7a4486", "source": "ワタシハ イマ イソガシイノデス", "translation": "我现在正忙着呢。", "encoded": true}
+{"id": "textC.067", "address": 57404, "raw_hex": "9696bfc1824c6cc14880889444c18a9444885a785c7a9c80c15a6e8044a5c1964c9c74c162548e6ec18844a65a46b4c1968898549aa5c1bc7a444678444a98509e46bac1789c9a6e8044a5c18c4c6cc154a04aa26c4274c18a9c7a9c4ec1929c4a9cc16c766ec17662988044a5c18c4cb4c17876984e78c19e90629444c1887278c19c484c7a9c4e", "source": "オオ! ソレハ ワタシガ サガシモトメテイタ モノダ. オレイニ マヨケノ ジュモンヲ オシエヨウ. 「デンドロエリアン」 トイウノダ. コレハ ヨーロッパニ サイテイル キイロイ ハナノ ナマエダ. コレヲ トナエルト アクマガ シヌト イワレテイル", "translation": "噢！那正是我一直寻找的东西。作为答谢，我教你驱魔咒：“登德罗埃利安”。这是欧洲一种黄色花朵的名字，据说念出它就能杀死恶魔。", "encoded": true}
+{"id": "textC.068", "address": 57541, "raw_hex": "9c58a984a2949080449444c192a49a609444769c", "source": "イヤ,セッカクダガ キョウミガナイ", "translation": "谢谢，不过我不感兴趣。", "encoded": true}
+{"id": "textC.069", "address": 57562, "raw_hex": "8246765a6ec19c50628446", "source": "ソンナモノ イリマセン", "translation": "我不需要那种东西。", "encoded": true}
+{"id": "textC.070", "address": 57574, "raw_hex": "629ebfc19e509444789aa5c194485074c162649a6e6446b4c19e8e446288a49a", "source": "マア! アリガトウ. カワリニ マホウノホンヲ アゲマショウ", "translation": "哎呀，谢谢！我把魔法书送给你吧。", "encoded": true}
+{"id": "textC.071", "address": 57607, "raw_hex": "8c4c9c8844a49a6cc1489452769c", "source": "コレイジョウハ ワカラナイ", "translation": "我就知道这些。", "encoded": true}
+{"id": "textC.072", "address": 57622, "raw_hex": "8c4c9c8844a49a6cc18850628446", "source": "コレイジョウハ シリマセン", "translation": "更多的我就不知道了。", "encoded": true}
+{"id": "textC.073", "address": 57637, "raw_hex": "9e7680884488467a44c194469444987ac19080448a9c54", "source": "アナタジシンデ カンガエテ クダサイヨ", "translation": "请你自己想一想。", "encoded": true}
+{"id": "textC.074", "address": 57661, "raw_hex": "9a7ea69a84466ec14aa2906ec16c44468c449a6cc1", "source": "ウチュウセンノ ロックノ バンゴウハ ", "translation": "宇宙飞船的解锁密码是", "encoded": true}
+{"id": "textC.075", "address": 57683, "raw_hex": "7a448654", "source": "デスヨ", "translation": "。", "encoded": true}
+{"id": "textC.076", "address": 57688, "raw_hex": "5490c148945062888070a5c18c8c6cc18844468c9a789a60466ec16a607cc18e4692a69a8844a47a448654a5c19e76806cc18844468c9a789a6046b4c188809c6e7a44869483", "source": "ヨク ワカリマシタネ. ココハ ジンコウトウミンノ ヒミツ ケンキュウジョデスヨ. アナタハ ジンコウトウミンヲ シタイノデスカ?", "translation": "你竟然发现了！这里是人工冬眠的秘密研究所。你想接受人工冬眠吗？", "encoded": true}
+{"id": "textC.077", "address": 57759, "raw_hex": "8844468c9a789a6046786cc17490809cb4c14c9c789a887ac176466a44a8901c5ac1849c5c9cb4c19c8844864ec1649a649a7a4486", "source": "ジンコウトウミントハ ニクタイヲ レイトウシテ ナンビャク セイメイヲ イジスル ホウホウデス", "translation": "人工冬眠是将身体冷冻，以维持数百年生命的方法。", "encoded": true}
+{"id": "textC.078", "address": 57813, "raw_hex": "82529452c158a27a904ec19c80449c76c194608a62807e8044", "source": "ソラカラ ヤッテクル イダイナ カミサマタチダ", "translation": "他们是从天空降临的伟大神明。", "encoded": true}
+{"id": "textC.079", "address": 57839, "raw_hex": "825278684494609444606cc18252786844687074c16ea27ac158a27a904e6e8044a5c1484c484c6cc19460944460b4c1965e9498864ec1805c74c18a6c449074c198b4c1949c7ac19c4e6e8044", "source": "ソラトブカミガミハ ソラトブフネニ ノッテ ヤッテクルノダ. ワレワレハ カミガミヲ オムカエスル タメニ サバクニ エヲ カイテ イルノダ", "translation": "飞天诸神乘着飞船而来。我们在沙漠绘画，正是为了迎接他们。", "encoded": true}
+{"id": "textC.080", "address": 57917, "raw_hex": "825278684494609444606cc18c8c745ac158a27a92808c7894449e4ea5c1884a6ec16c7682446e74c1825278684468709444c196507a92806e8044a5c1889488c194609444606cc168709452c1965080788046a9c176844494c188467a44c18862484c806e8044", "source": "ソラトブカミガミハ ココニモ ヤッテキタコトガアル. シロノ ハナゾノニ ソラトブフネガ オリテキタノダ. シカシ カミガミハ フネカラ オリタトタン, ナゼカ シンデ シマワレタノダ", "translation": "飞天诸神也曾来过这里。他们的飞船降落在城堡花园，可是神明们刚一下船，不知为什么就全死了。", "encoded": true}
+{"id": "textC.081", "address": 58021, "raw_hex": "826e8c4ac16c7682446e746cc1929c4a9cc16c769444c18a9c7a9c7aa99e8050746cc1929c4a9cc19468469444c18e5e506ec1549a74c180804454a27a9c80", "source": "ソノコロ ハナゾノニハ キイロイ ハナガ サイテイテ,アタリニハ キイロイ カフンガ ケムリノ ヨウニ タダヨッテイタ", "translation": "那时花园开满黄花，黄色花粉像烟雾一样四处飘散。", "encoded": true}
+{"id": "textC.082", "address": 58085, "raw_hex": "8a9ebfc1826e6c76b4c17c94a27ac19468466c4490804446b4c17c90506288a49aa5c17c905094806cc16444909444c188a27a9c6286a5c17a445ac1824c746cc180908a466ec158906a4658c178449a90449444c19c506286", "source": "サア! ソノハナヲ ツカッテ カフンバクダンヲ ツクリマショウ. ツクリカタハ ボクガ シッテイマス. デモ ソレニハ タクサンノ ヤクヒンヤ ドウグガ イリマス", "translation": "来吧！用那种花制作花粉炸弹。我知道做法，不过需要许多药品和工具。", "encoded": true}
+{"id": "textC.083", "address": 58175, "raw_hex": "9468466c44908044469444c17a4492628880", "source": "カフンバクダンガ デキマシタ", "translation": "花粉炸弹做好了。", "encoded": true}
+{"id": "textC.084", "address": 58194, "raw_hex": "6444906cc196548e44769c6e7a44c18c8c7a44c162a27a9c6286", "source": "ボクハ オヨゲナイノデ ココデ マッテイマス", "translation": "我不会游泳，就在这里等你。", "encoded": true}
+{"id": "textC.085", "address": 58221, "raw_hex": "4880886cc14a6444a278b4c19a4ec188a49a7446c17a4486", "source": "ワタシハ ロボットヲ ウル ショウニン デス", "translation": "我是卖机器人的商人。", "encoded": true}
+{"id": "textC.086", "address": 58246, "raw_hex": "6c529444c166a27ac1806252769c6e7a4486", "source": "ハラガ ヘッテ タマラナイノデス", "translation": "我肚子饿得受不了了。", "encoded": true}
+{"id": "textC.087", "address": 58265, "raw_hex": "7e946ec188ac4e80a06ec176947a4486", "source": "チカノ シェルターノ ナカデス", "translation": "地下避难所里面。", "encoded": true}
+{"id": "textC.088", "address": 58282, "raw_hex": "9e509444789a8c448a449c6286a5c188807844505ac18862869452c1628078449a8244", "source": "アリガトウゴザイマス. シタドリモ シマスカラ マタドウゾ", "translation": "谢谢惠顾。我们也接受以旧换新，欢迎再来。", "encoded": true}
+{"id": "textC.089", "address": 58318, "raw_hex": "9e9c8c786c44c16c83", "source": "アイコトバ ハ?", "translation": "暗号是什么？", "encoded": true}
+{"id": "textC.090", "address": 58328, "raw_hex": "944c6cc1bc", "source": "カレハ 「", "translation": "他说：“", "encoded": true}
+{"id": "textC.091", "address": 58334, "raw_hex": "ba78c19ca27a9c4e", "source": "」ト イッテイル", "translation": "”", "encoded": true}
+{"id": "textC.092", "address": 58343, "raw_hex": "946e8844a46cc1bc", "source": "カノジョハ 「", "translation": "她说：“", "encoded": true}
+{"id": "textC.093", "address": 58352, "raw_hex": "bc", "source": "「", "translation": "“", "encoded": true}
+{"id": "textC.094", "address": 58354, "raw_hex": "ba789c9ac18c989444c1928c984e", "source": "」トイウ コエガ キコエル", "translation": "”的声音传来。", "encoded": true}
+{"id": "textC.095", "address": 58369, "raw_hex": "4f23171dc153231d391b87", "source": "Your Words=", "translation": "你的话：", "encoded": true}
+{"id": "textC.096", "address": 58381, "raw_hex": "8c4c6cc19e509444789abfc15494a28052c18c6ec1925a6eb4c15aa27a9ca27a5ac19c9c7a448654", "source": "コレハ アリガトウ! ヨカッタラ コノ キモノヲ モッテイッテモ イイデスヨ", "translation": "真是太感谢了！你愿意的话，就把这件和服拿走吧。", "encoded": true}
+{"id": "textC.097", "address": 58422, "raw_hex": "826e6c766cc19468466c44908044466ec18e444650a49a74c1764e54", "source": "ソノハナハ カフンバクダンノ ゲンリョウニ ナルヨ", "translation": "那种花可以用来制造花粉炸弹。", "encoded": true}
+{"id": "textC.098", "address": 58451, "raw_hex": "6ea08c5c4678bf", "source": "ノーコメント!", "translation": "无可奉告！", "encoded": true}
+{"id": "textC.099", "address": 58459, "raw_hex": "6ea08c5c46787a448c448a444e", "source": "ノーコメントデゴザル", "translation": "在下无可奉告。", "encoded": true}
+{"id": "textC.100", "address": 58473, "raw_hex": "6ea08c5c46788844a8", "source": "ノーコメントジャ", "translation": "无可奉告。", "encoded": true}
+{"id": "textC.101", "address": 58483, "raw_hex": "5a6e5a7e7a44c19262986e9c9cc1786e8a627a44c18c448a444e", "source": "モノモチデ キマエノイイ トノサマデ ゴザル", "translation": "领主大人富有而且慷慨。", "encoded": true}
+{"id": "textC.102", "address": 58510, "raw_hex": "824676c18c786c446cc1929c808c789444c1769c", "source": "ソンナ コトバハ キイタコトガ ナイ", "translation": "我没听说过这个词。", "encoded": true}
+{"id": "plain.98a8", "address": 39080, "raw_hex": "436f6d6d616e64202d2d2d", "source": "Command ---", "translation": "指令：", "encoded": false}
+{"id": "plain.98b4", "address": 39092, "raw_hex": "596f757220576f7264732d", "source": "Your Words-", "translation": "对话：", "encoded": false}
+{"id": "plain.99e2", "address": 39394, "raw_hex": "bfc9d6b3c520c6adb3d8aeb8ca20b3b9c2b9d7dac5b22e", "source": "ソノヨウナ ニュウリョクハ ウケツケラレナイ.", "translation": "无法接受这种输入。", "encoded": false}
+{"id": "plain.9a93", "address": 39571, "raw_hex": "b6de20b1d92e20", "source": "ガ アル. ", "translation": "在这里。", "encoded": false}
+{"id": "plain.9a9b", "address": 39579, "raw_hex": "2e20", "source": ". ", "translation": "。", "encoded": false}
+{"id": "plain.a571", "address": 42353, "raw_hex": "5075736820616e79206b657920746f207374617274", "source": "Push any key to start", "translation": "按任意键开始", "encoded": false}
+{"id": "plain.a587", "address": 42375, "raw_hex": "5450206572726f72212054727920616761696e2c706c656173652e", "source": "TP error! Try again,please.", "translation": "磁带读取出错，请重试。", "encoded": false}
+{"id": "plain.a6a7", "address": 42663, "raw_hex": "5075736820616e79206b6579", "source": "Push any key", "translation": "按任意键", "encoded": false}
+{"id": "plain.a6d6", "address": 42710, "raw_hex": "cfbcddca20babcaeb3bcc3b2d9", "source": "マシンハ コショウシテイル", "translation": "时光机发生故障。", "encoded": false}
+{"id": "plain.a858", "address": 43096, "raw_hex": "b1c5c0ca20cbc2d6b3c520bfb3cbdea620d3afc3b2c5b2c9c62c20c4cbdec0afc3bccfafc02e20b5bfd7b820b6ddc0ddc620d4d7dac3bccfb3c0dedbb32e", "source": "アナタハ ヒツヨウナ ソウビヲ モッテイナイノニ, トビタッテシマッタ. オソラク カンタンニ ヤラレテシマウダロウ.", "translation": "你没带齐必要的装备就出发了，恐怕很快就会被击败。", "encoded": false}
+{"id": "plain.a897", "address": 43159, "raw_hex": "b5d2c3dec4b320212120b1c5c0ca20bdcddec3c920c5bfdea620c4b2c320c0dec5b0b8a620b9deb7cabdd9c0d2c620c4cbdec0afc02e20badac3de20dcb8beb220cca7d7bd20ca20bdb8dcdad9c3de20b1dbb32e20", "source": "オメデトウ !! アナタハ スベテノ ナゾヲ トイテ ダナークヲ ゲキハスルタメニ トビタッタ. コレデ ワクセイ ファラス ハ スクワレルデ アロウ. ", "translation": "恭喜！你解开了所有谜题，动身前去击败达纳克人。法拉斯星的人们终于有救了！", "encoded": false}
+{"id": "plain.a8ed", "address": 43245, "raw_hex": "c920c5ca20dab7bcc620c9bad9c620c1b6deb2c5b22e", "source": "ノ ナハ レキシニ ノコルニ チガイナイ.", "translation": "的名字必将载入史册。", "encoded": false}
+{"id": "plain.a943", "address": 43331, "raw_hex": "a2badeb8dbb3bbcfc3debcc0a3202d2d2d2d2d424f4e4420534f46540a0da2b7d0c6ca20cfb9c021a3202d2d2d2d2d2d2dc8babcdeacd7bc", "source": "「ゴクロウサマデシタ」 -----BOND SOFT\n\r「キミニハ マケタ!」 -------ネコジャラシ", "translation": "“辛苦了！”——BOND SOFT\r\n“你赢了！”——猫尾草", "encoded": false}
+{"id": "plain.a97c", "address": 43388, "raw_hex": "dbafb8c5ddcadeb0a620cfc1b6deb4c0c9c3de20dbb9afc4ca20bcdecadeb8bdd92e", "source": "ロックナンバーヲ マチガエタノデ ロケットハ ジバクスル.", "translation": "密码错误，火箭即将自毁。", "encoded": false}
+{"id": "plain.a9de", "address": 43486, "raw_hex": "0a0db5d43f20cfbcddc920d6b3bdb6de20b5b6bcb2210a0d", "source": "\n\rオヤ? マシンノ ヨウスガ オカシイ!\n\r", "translation": "\r\n咦？时光机好像出了问题！\r\n", "encoded": false}
+{"id": "plain.a9f7", "address": 43511, "raw_hex": "532e4f2e532020cfbcddb6de20badcdac02121", "source": "S.O.S  マシンガ コワレタ!!", "translation": "求救！时光机坏了！", "encoded": false}
+{"id": "plain.aa5c", "address": 43612, "raw_hex": "0d0ab7b0a620b5bdc420bdc0b0c4c620d3c4ded8cfbd", "source": "\r\nキーヲ オスト スタートニ モドリマス", "translation": "\r\n按任意键回到起点。", "encoded": false}
+{"id": "plain.aaa1", "address": 43681, "raw_hex": "b1c5c0c920c5cfb4ca3f2836d3bcdecfc3de29", "source": "アナタノ ナマエハ?(6モジマデ)", "translation": "你的名字？(最多6个字符)", "encoded": false}
+{"id": "plain.abee", "address": 44014, "raw_hex": "0d0a507573682027524553455427", "source": "\r\nPush 'RESET'", "translation": "\r\n请复位", "encoded": false}
+{"id": "plain.ad91", "address": 44433, "raw_hex": "4f4b2e20", "source": "OK. ", "translation": "好的。", "encoded": false}
+{"id": "plain.adc2", "address": 44482, "raw_hex": "b6de20c5b22e", "source": "ガ ナイ.", "translation": "不在这里。", "encoded": false}
+{"id": "plain.c68a", "address": 50826, "raw_hex": "b1c5c0ca20c4d7b4d7da20dbb3badeb8c620c2c5b6dedac3bccfafc02e", "source": "アナタハ トラエラレ ロウゴクニ ツナガレテシマッタ.", "translation": "你被抓住，关进了牢房。", "encoded": false}
+{"id": "plain.c708", "address": 50952, "raw_hex": "20c0b2b7adb3d8aeb83a", "source": " タイキュウリョク:", "translation": " 耐久力：", "encoded": false}
+{"id": "plain.c701", "address": 50945, "raw_hex": "202020b1c5c0c920c0b2b7adb3d8aeb83a", "source": "   アナタノ タイキュウリョク:", "translation": " 你的耐久力：", "encoded": false}

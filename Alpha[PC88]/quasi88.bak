@@ -1,0 +1,65 @@
+# The following settings are written by QUASI88 ver 0.7.4              # AUTO
+-v2                                                                    # AUTO
+-8mhz                                                                  # AUTO
+-sd                                                                    # AUTO
+-dipsw 14618                                                           # AUTO
+-baudrate 1200                                                         # AUTO
+-extram 0                                                              # AUTO
+-nojisho                                                               # AUTO
+-nomouse                                                               # AUTO
+-analog                                                                # AUTO
+-24k                                                                   # AUTO
+-nopcg                                                                 # AUTO
+-pcg_level 0                                                           # AUTO
+-noserialmouse                                                         # AUTO
+-cpu 0                                                                 # AUTO
+-fdc_nowait                                                            # AUTO
+-clock 7.987200                                                        # AUTO
+-speed 100                                                             # AUTO
+-wait                                                                  # AUTO
+-cmt_intr                                                              # AUTO
+-cmt_speed 0                                                           # AUTO
+-nohsbasic                                                             # AUTO
+-mem_nowait                                                            # AUTO
+-noexchange                                                            # AUTO
+-frameskip 1                                                           # AUTO
+-autoskip                                                              # AUTO
+-full                                                                  # AUTO
+-window                                                                # AUTO
+-aspect 0.000000                                                       # AUTO
+-interp                                                                # AUTO
+-noskipline                                                            # AUTO
+-auto_mouse                                                            # AUTO
+-ungrab_mouse                                                          # AUTO
+-status                                                                # AUTO
+-statusimage                                                           # AUTO
+-tool                                                                  # AUTO
+-tenkey                                                                # AUTO
+-nonumlock                                                             # AUTO
+-nocursor                                                              # AUTO
+-nomousekey                                                            # AUTO
+-nojoykey                                                              # AUTO
+-romaji 1                                                              # AUTO
+-mousespeed 100                                                        # AUTO
+-bmp                                                                   # AUTO
+-noswapdrv                                                             # AUTO
+-light                                                                 # AUTO
+-pausemsg                                                              # AUTO
+-sleep                                                                 # AUTO
+-nosaveconfig                                                          # AUTO
+-sound                                                                 # AUTO
+-audio                                                                 # AUTO
+-nofmgen                                                               # AUTO
+-fmvol 100                                                             # AUTO
+-psgvol 20                                                             # AUTO
+-beepvol 60                                                            # AUTO
+-pcgvol 60                                                             # AUTO
+-rhythmvol 100                                                         # AUTO
+-adpcmvol 100                                                          # AUTO
+-fmgenvol 100                                                          # AUTO
+-samplevol 50                                                          # AUTO
+-samplefreq 44100                                                      # AUTO
+-nosamples                                                             # AUTO
+-sdlbufsize 2048                                                       # AUTO
+-noclose                                                               # AUTO
+# ------------------------------                                       # AUTO

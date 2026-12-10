@@ -1,0 +1,8 @@
+-v1s
+-romdir ROM
+-tapeload TIME_SECRET_CN_v1.0.t88
+-cmt_intr
+-cmt_nowait
+-nowait
+-window
+-nosaveconfig
