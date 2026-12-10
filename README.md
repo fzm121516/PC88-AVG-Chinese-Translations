@@ -20,6 +20,7 @@
 
 | 年份 | 游戏 | 厂商 | 简介 |
 | --- | --- | --- | --- |
+| 1983 | [港口镇连续杀人事件（Portopia）](1983/Portopia%5BPC88%5D/) | Enix | 扮演刑警，与搭档调查神户发生的命案，通过询问、搜查和分析线索揭开事件真相。[资料](https://www.gamepres.org/catalog/?id=8811001980008) |
 | 1984 | [时之秘密（Time Secret）](1984/Time_Secret%5BPC88%5D/) | Bond Soft | 穿越地球的不同时代，寻找外星入侵者的弱点；以时空旅行和谜题探索为主，并融入回合制战斗。[资料](https://www.gamepres.org/pc88/library/1984/1984_1.html) |
 | 1984 | [四次元少女莉迪亚](1984/Yojigen_Shoujo_Lydia%5BPC88%5D/) | Champion Soft | 从调查百慕大之谜出发，进入未知的四次元空间展开科幻冒险，原作还附有用于观看立体画面的 3D 眼镜。[资料](https://gamepres.org/pc88/library/1984/1984_2.htm) |
 | 1984 | [Zarth（扎斯）](1984/Zarth%5BPC88%5D/) | Enix | 以终极武器系统“奥利恩”引发大战后的地球为舞台，跟随扎斯与同伴探索废墟、追查线索，前往月球阻止世界再次毁灭。[资料](https://www.8-bits.info/gamelist/PC88/info/info_kkqGsuZiAW3I97Ns.php) |

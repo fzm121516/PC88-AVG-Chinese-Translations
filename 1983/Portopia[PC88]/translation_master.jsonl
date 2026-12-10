@@ -1,0 +1,430 @@
+{"id": "PORT:380:4", "file": "PORT", "line": 380, "raw_hex": "cedfb0c4a5cbdfb120daddbfdeb820bbc2bcdedd20bcdeb9dd2120202020", "source": "ポート・ピア レンゾク サツジン ジケン!    ", "translation": "港口镇连续杀人事件", "status": "draft"}
+{"id": "PORT:430:10", "file": "PORT", "line": 430, "raw_hex": "20cedebd21212020cedeb8b6de20b1c5c0c920ccdeb620c9", "source": " ボス!!  ボクガ アナタノ ブカ ノ", "translation": "长官！我是您的部下", "status": "draft", "prototype_text": " 长官!我是您的部下"}
+{"id": "PORT:440:4", "file": "PORT", "line": 440, "raw_hex": "20cfc920d4bdcbba20c3debda1", "source": " マノ ヤスヒコ デス。", "translation": "真野康彦。", "status": "draft", "prototype_text": " 真野康彦."}
+{"id": "PORT:440:22", "file": "PORT", "line": 440, "raw_hex": "20d4bd20c420d6ddc3deb8c0debbb2a1", "source": " ヤス ト ヨンデクダサイ。", "translation": "请叫我阿安。", "status": "draft", "prototype_text": " 请叫我阿安."}
+{"id": "PORT:450:4", "file": "PORT", "line": 450, "raw_hex": "20c3deca20d3ddc0deb2c92020", "source": " デハ モンダイノ  ", "translation": "接下来，", "status": "draft"}
+{"id": "PORT:450:22", "file": "PORT", "line": 450, "raw_hex": "20bcdeb9dd20c920bec2d2b2a620bccfbda1", "source": " ジケン ノ セツメイヲ シマス。", "translation": "我来说明案情。", "status": "draft"}
+{"id": "PORT:460:7", "file": "PORT", "line": 460, "raw_hex": "20badbbbdac0c9ca20", "source": " コロサレタノハ ", "translation": "遇害的是", "status": "draft"}
+{"id": "PORT:460:25", "file": "PORT", "line": 460, "raw_hex": "d4cfb6dc20bab3bfdeb3a1", "source": "ヤマカワ コウゾウ。", "translation": "山川耕造", "status": "draft"}
+{"id": "PORT:460:45", "file": "PORT", "line": 460, "raw_hex": "20bbd7b7ddc920bcacc1aeb3c3debcc0a1", "source": " サラキンノ シャチョウデシタ。", "translation": "。他是一家放贷公司的社长。", "status": "draft"}
+{"id": "PORT:470:12", "file": "PORT", "line": 470, "raw_hex": "20c0deb2c120caafb9ddbcacca20bab3bfdeb3c920cbbcaec9", "source": " ダイチ ハッケンシャハ コウゾウノ ヒショノ", "translation": "第一发现人是耕造的秘书", "status": "draft"}
+{"id": "PORT:480:4", "file": "PORT", "line": 480, "raw_hex": "20bbdcb720ccd0b4a1", "source": " サワキ フミエ。", "translation": "泽木文江。", "status": "draft"}
+{"id": "PORT:480:32", "file": "PORT", "line": 480, "raw_hex": "20bab3bfdeb320b6de20b6b2bcacc620b1d7dcda20c5b2c9c3de", "source": " コウゾウ ガ カイシャニ アラワレ ナイノデ", "translation": "耕造没去公司上班，", "status": "draft"}
+{"id": "PORT:490:4", "file": "PORT", "line": 490, "raw_hex": "20b9bb20d6b3bda620d0c6b7c0d720bcddc3deb2c020c4b2b3bac4c3debda1", "source": " ケサ ヨウスヲ ミニキタラ シンデイタ トイウコトデス。", "translation": "她今早来看看情况，结果发现他已经死了。", "status": "draft"}
+{"id": "PORT:500:4", "file": "PORT", "line": 500, "raw_hex": "20bfc9c4b7c920d6b5bda620ccd0b4ca", "source": " ソノトキノ ヨオスヲ フミエハ", "translation": "文江这样描述", "status": "draft"}
+{"id": "PORT:500:25", "file": "PORT", "line": 500, "raw_hex": "20c2b7dec9d6b3c620cac5bcc3b2cfbda1", "source": " ツギノヨウニ ハナシテイマス。", "translation": "当时的情形。", "status": "draft"}
+{"id": "PORT:520:3", "file": "PORT", "line": 520, "raw_hex": "20dcc0bcb6de20b7c0c4b720bcaebbb220c6ca20b6b7deb6de20", "source": " ワタシガ キタトキ ショサイ ニハ カギガ ", "translation": "我到的时候，书房的门", "status": "draft"}
+{"id": "PORT:530:4", "file": "PORT", "line": 530, "raw_hex": "20b6b6afc320b2cfbcc0a1", "source": " カカッテ イマシタ。", "translation": "锁着。", "status": "draft"}
+{"id": "PORT:530:24", "file": "PORT", "line": 530, "raw_hex": "20c0deb6d720cfddbcaeddc920b6ddd8c6ddc920", "source": " ダカラ マンションノ カンリニンノ ", "translation": "我就请公寓管理员", "status": "draft"}
+{"id": "PORT:530:53", "file": "PORT", "line": 530, "raw_hex": "bad0d4", "source": "コミヤ", "translation": "小宫", "status": "draft"}
+{"id": "PORT:530:65", "file": "PORT", "line": 530, "raw_hex": "bbddc620", "source": "サンニ ", "translation": "先生", "status": "draft"}
+{"id": "PORT:540:4", "file": "PORT", "line": 540, "raw_hex": "20b7c3d3d7b220c4deb1a620c0c0b7b1b9c320d3d7b2cfbcc0a1", "source": " キテモライ ドアヲ タタキアケテ モライマシタ。", "translation": "过来帮我把门撞开。", "status": "draft"}
+{"id": "PORT:550:4", "file": "PORT", "line": 550, "raw_hex": "20c3de20c5b6c620cab2d9c420bcacc1aeb3b6dea5a5a5a5", "source": " デ ナカニ ハイルト シャチョウガ・・・・", "translation": "进屋以后，我看到社长……", "status": "draft"}
+{"id": "PORT:550:41", "file": "PORT", "line": 550, "raw_hex": "20c3ded320ccc420d0d9c420c4deb1c6ca20c5b6b6d7", "source": " デモ フト ミルト ドアニハ ナカカラ", "translation": "不过我一眼瞥见，门的里侧", "status": "draft"}
+{"id": "PORT:560:4", "file": "PORT", "line": 560, "raw_hex": "20b7b220b6de20bbbcbacfdac320b2c0c9c3debda1", "source": " キイ ガ サシコマレテ イタノデス。", "translation": "还插着钥匙。", "status": "draft"}
+{"id": "PORT:570:4", "file": "PORT", "line": 570, "raw_hex": "20bad0d420bbddd320bfc9bac4c620b7bddeb2c0d7bcb8", "source": " コミヤ サンモ ソノコトニ キズイタラシク", "translation": "小宫先生好像也注意到了，", "status": "draft"}
+{"id": "PORT:570:32", "file": "PORT", "line": 570, "raw_hex": "20b1dcc3c320cfc4dea620bcd7cdde20", "source": " アワテテ マドヲ シラベ ", "translation": "赶忙去查看窗户。", "status": "draft"}
+{"id": "PORT:580:8", "file": "PORT", "line": 580, "raw_hex": "20a220bad8ac20d0afbcc2c0deb6d720bcdebbc220c0dec5a7a3", "source": " 「 コリャ ミッシツダカラ ジサツ ダナァ」", "translation": "“这是密室，看来是自杀啊。”", "status": "draft"}
+{"id": "PORT:580:43", "file": "PORT", "line": 580, "raw_hex": "20c420b2b2cfbcc0a1", "source": " ト イイマシタ。", "translation": "他这样说。", "status": "draft"}
+{"id": "PORT:590:4", "file": "PORT", "line": 590, "raw_hex": "20bfbcc320b9b2bbc220c620c3dedddcbccfbcc0a1", "source": " ソシテ ケイサツ ニ デンワシマシタ。", "translation": "我随后打电话报了警。", "status": "draft"}
+{"id": "PORT:610:10", "file": "PORT", "line": 610, "raw_hex": "20bad0d420d320b5c5bcdebac4a620b2afc3b2d9c9c3de", "source": " コミヤ モ オナジコトヲ イッテイルノデ", "translation": "小宫的说法也一样，", "status": "draft"}
+{"id": "PORT:620:4", "file": "PORT", "line": 620, "raw_hex": "20ccd0b420c920b7aeb3bcdec220c620b3bfca20c5b2d6b3c3debda1", "source": " フミエ ノ キョウジツ ニ ウソハ ナイヨウデス。", "translation": "看来文江的证词没有问题。", "status": "draft"}
+{"id": "PORT:630:10", "file": "PORT", "line": 630, "raw_hex": "b2cf20c3b0ccdfa620dbb0c4debcc3b2cfbda1", "source": "イマ テープヲ ロードシテイマス。", "translation": "正在从磁带读取。", "status": "draft"}
+{"id": "PORT:630:34", "file": "PORT", "line": 630, "raw_hex": "bccaded7b820b5cfc1b8c0debbb2a1", "source": "シバラク オマチクダサイ。", "translation": "请稍候。", "status": "draft"}
+{"id": "PORT:690:11", "file": "PORT", "line": 690, "raw_hex": "48495420414e59204b4559", "source": "HIT ANY KEY", "translation": "按任意键", "status": "draft"}
+{"id": "PORT:720:3", "file": "PORT", "line": 720, "raw_hex": "20c3deca20bac920bcdeb9ddc920bcddbfb320caa5a5a5a53f", "source": " デハ コノ ジケンノ シンソウ ハ・・・・?", "translation": "那么，案件的真相究竟是……", "status": "draft"}
+{"id": "PORT:745:12", "file": "PORT", "line": 745, "raw_hex": "2020c3b0ccdf20a620ccdfdab220c6bcc320cfafc3c3c82121", "source": "  テープ ヲ プレイ ニシテ マッテテネ!!", "translation": "请开始播放磁带并等待。", "status": "draft"}
+{"id": "PORT:1300:8", "file": "PORT", "line": 1300, "raw_hex": "bbdcb7ccd0b4", "source": "サワキフミエ", "translation": "泽木文江", "status": "draft"}
+{"id": "PORT:1460:14", "file": "PORT", "line": 1460, "raw_hex": "bcddb9deb7", "source": "シンゲキ", "translation": "新剧", "status": "draft"}
+{"id": "PORT:1460:29", "file": "PORT", "line": 1460, "raw_hex": "202020bcd9cadeb0", "source": "   シルバー", "translation": "银星", "status": "draft"}
+{"id": "PORT:1470:13", "file": "PORT", "line": 1470, "raw_hex": "c7b0c4deafba", "source": "ヌードッコ", "translation": "脱衣舞表演", "status": "draft"}
+{"id": "PORT:1470:27", "file": "PORT", "line": 1470, "raw_hex": "20c0f420b5bab2", "source": " タ\udcf4 オコイ", "translation": "小恋", "status": "draft"}
+{"id": "PORT:1470:39", "file": "PORT", "line": 1470, "raw_hex": "20d0d020d6bcc9", "source": " ミミ ヨシノ", "translation": "吉野美美", "status": "draft"}
+{"id": "PORT:1470:51", "file": "PORT", "line": 1470, "raw_hex": "202020ceb6a5a5", "source": "   ホカ・・", "translation": "等……", "status": "draft"}
+{"id": "PORT:1670:8", "file": "PORT", "line": 1670, "raw_hex": "b2db20c5bc20c3ded320b2b2212120b6ded2dd20c920b6b7b6b420a620cad4b820bcc0b22021", "source": "イロ ナシ デモ イイ!! ガメン ノ カキカエ ヲ ハヤク シタイ !", "translation": "可以关闭色彩来加快画面绘制。", "status": "draft"}
+{"id": "PORT:1670:59", "file": "PORT", "line": 1670, "raw_hex": "2020c420b5d3b220cfbdb63f28204e206f7220592029", "source": "  ト オモイ マスカ?( N or Y )", "translation": "要这么做吗？（N/Y）", "status": "draft"}
+{"id": "PORT:1690:8", "file": "PORT", "line": 1690, "raw_hex": "20c5b52020b9deb0d120c1adb320", "source": " ナオ  ゲーム チュウ ", "translation": "此外，游戏中", "status": "draft"}
+{"id": "PORT:1690:42", "file": "PORT", "line": 1690, "raw_hex": "20c420d2b2dab220bdd9c4", "source": " ト メイレイ スルト", "translation": "输入这条指令，", "status": "draft"}
+{"id": "PORT:1700:2", "file": "PORT", "line": 1700, "raw_hex": "20b2dbb1d820b020b2dbc5bc20c920c1aaddbcde20b6de20c3deb7cfbda1", "source": " イロアリ ー イロナシ ノ チェンジ ガ デキマス。", "translation": "就能切换彩色或黑白显示。", "status": "draft"}
+{"id": "PORT:1720:12", "file": "PORT", "line": 1720, "raw_hex": "cedfb0c4cbdfb120daddbfdeb820bbc2bcdedd20bcdeb9dd202121", "source": "ポートピア レンゾク サツジン ジケン !!", "translation": "港口镇连续杀人事件", "status": "draft"}
+{"id": "PORT:1730:8", "file": "PORT", "line": 1730, "raw_hex": "bac920d3c9b6dec0d820ca20cca8b8bcaedd20c3deb1d8", "source": "コノ モノガタリ ハ フィクション デアリ", "translation": "本故事纯属虚构，", "status": "draft"}
+{"id": "PORT:1730:35", "file": "PORT", "line": 1730, "raw_hex": "c4b3bcdeaeb320bdd920babcdeddd2b220c0deddc0b2d2b220ca2020bdcddec3", "source": "トウジョウ スル コジンメイ ダンタイメイ ハ  スベテ", "translation": "其中出现的人名和机构名", "status": "draft"}
+{"id": "PORT:1730:71", "file": "PORT", "line": 1730, "raw_hex": "b6b8b320c920d3c9c3debda1", "source": "カクウ ノ モノデス。", "translation": "均为虚构。", "status": "draft"}
+{"id": "PORT:1770:3", "file": "PORT", "line": 1770, "raw_hex": "d4bda2babab6de20bcdeb9ddc9b1afc020", "source": "ヤス「ココガ ジケンノアッタ ", "translation": "阿安：“这里就是", "status": "draft"}
+{"id": "PORT:1770:28", "file": "PORT", "line": 1770, "raw_hex": "c3debda1", "source": "デス。", "translation": "。”", "status": "draft"}
+{"id": "PORT:1770:43", "file": "PORT", "line": 1770, "raw_hex": "2020205bb7b7bad020bcdb5d205bb9deddcadec620b2b95d", "source": "   [キキコミ シロ] [ゲンバニ イケ]", "translation": "[打听] [前往案发现场]", "status": "draft"}
+{"id": "PORT:1780:3", "file": "PORT", "line": 1780, "raw_hex": "202020a5a5a5a5a5c4b2b3d6b3c620d2b2dab220bcc3b8c0debbb2a1", "source": "   ・・・・・トイウヨウニ メイレイ シテクダサイ。", "translation": "……请像这样下达指令。", "status": "draft"}
+{"id": "PORT:1790:34", "file": "PORT", "line": 1790, "raw_hex": "d4bd20a220", "source": "ヤス 「 ", "translation": "阿安：“", "status": "draft"}
+{"id": "PORT:1790:48", "file": "PORT", "line": 1790, "raw_hex": "20c3debda120", "source": " デス。 ", "translation": "。”", "status": "draft"}
+{"id": "PORT:1800:26", "file": "PORT", "line": 1800, "raw_hex": "2020b5c4bab6de20b2cfbda1", "source": "  オトコガ イマス。", "translation": "那里有个男人。", "status": "draft"}
+{"id": "PORT:1830:35", "file": "PORT", "line": 1830, "raw_hex": "cedebd3f20", "source": "ボス? ", "translation": "长官？", "status": "draft"}
+{"id": "PORT:2100:3", "file": "PORT", "line": 2100, "raw_hex": "d4bd20a2b1af20b5c4bab6de20cac5bcb6b9c320b7cfbcc0a1", "source": "ヤス 「アッ オトコガ ハナシカケテ キマシタ。", "translation": "阿安：“啊，那人搭话了。”", "status": "draft"}
+{"id": "PORT:2110:3", "file": "PORT", "line": 2110, "raw_hex": "202aa2b2cf20c5ddbcdec3debdb63f2020", "source": " *「イマ ナンジデスカ?  ", "translation": "“现在几点？”", "status": "draft"}
+{"id": "PORT:2120:3", "file": "PORT", "line": 2120, "raw_hex": "202aa2c4deb0d320c4deb0d3a3", "source": " *「ドーモ ドーモ」", "translation": "“哦，谢谢。”", "status": "draft"}
+{"id": "PORT:2130:3", "file": "PORT", "line": 2130, "raw_hex": "d4bd20a220b2afc3bccfb2cfbcc0a5a5a5a5", "source": "ヤス 「 イッテシマイマシタ・・・・", "translation": "阿安：“他走了……”", "status": "draft"}
+{"id": "PORT:2150:8", "file": "PORT", "line": 2150, "raw_hex": "202aa2c3deca20bac920c2c2d0a620b3b9c4afc3b8daa1", "source": " *「デハ コノ ツツミヲ ウケトッテクレ。", "translation": "“那就收下这个包裹。", "status": "draft"}
+{"id": "PORT:2150:35", "file": "PORT", "line": 2150, "raw_hex": "202020c4bcc620d6dbbcb8c5a5a5a5a5a3", "source": "   トシニ ヨロシクナ・・・・」", "translation": "替我向阿俊问好。”", "status": "draft"}
+{"id": "PORT:2230:3", "file": "PORT", "line": 2230, "raw_hex": "d4bd20a2b4af20b2afc3d320b2b2ddc3debdb6a120c3deca20b5bac4cadec6", "source": "ヤス 「エッ イッテモ イインデスカ。 デハ オコトバニ", "translation": "阿安：“咦？我可以去吗？那就", "status": "draft"}
+{"id": "PORT:2230:39", "file": "PORT", "line": 2230, "raw_hex": "20202020b1cfb4c3a5a5a5a5a5a5", "source": "    アマエテ・・・・・・", "translation": "恭敬不如从命了……”", "status": "draft"}
+{"id": "PORT:2250:3", "file": "PORT", "line": 2250, "raw_hex": "d4bd20a2dcb020bdbadeb22121", "source": "ヤス 「ワー スゴイ!!", "translation": "阿安：“哇，太厉害了！”", "status": "draft"}
+{"id": "PORT:2250:32", "file": "PORT", "line": 2250, "raw_hex": "20202020bad8ac20c0cfd7ddaf2121", "source": "    コリャ タマランッ!!", "translation": "“这谁受得了！”", "status": "draft"}
+{"id": "PORT:2260:3", "file": "PORT", "line": 2260, "raw_hex": "d4bd20a2b2d4b020d6b6afc020d6b6afc0a5a5a5a5", "source": "ヤス 「イヤー ヨカッタ ヨカッタ・・・・", "translation": "阿安：“哎呀，真不错……”", "status": "draft"}
+{"id": "PORT:2270:11", "file": "PORT", "line": 2270, "raw_hex": "d4bd20a2cbd4b020b6afc020b6afc02121", "source": "ヤス 「ヒヤー カッタ カッタ!!", "translation": "阿安：“哇，赢了，赢了！”", "status": "draft"}
+{"id": "PORT:2270:32", "file": "PORT", "line": 2270, "raw_hex": "20202020ced720baddc5c620c1aebadab0c4a6a1", "source": "    ホラ コンナニ チョコレートヲ。", "translation": "“瞧，赢了这么多巧克力。”", "status": "draft"}
+{"id": "PORT:2300:3", "file": "PORT", "line": 2300, "raw_hex": "d4bd20a220c0dedac920", "source": "ヤス 「 ダレノ ", "translation": "阿安：“查谁的", "status": "draft"}
+{"id": "PORT:2300:18", "file": "PORT", "line": 2300, "raw_hex": "a63f20", "source": "ヲ? ", "translation": "？”", "status": "draft"}
+{"id": "PORT:2370:5", "file": "PORT", "line": 2370, "raw_hex": "bcd8cfbedda5a5a5a3", "source": "シリマセン・・・」", "translation": "我不知道……”", "status": "draft"}
+{"id": "PORT:2370:29", "file": "PORT", "line": 2370, "raw_hex": "bcd7c8aab0d6aba3", "source": "シラネェーヨォ」", "translation": "我哪知道啊。”", "status": "draft"}
+{"id": "PORT:2380:4", "file": "PORT", "line": 2380, "raw_hex": "bfddc5bac420", "source": "ソンナコト ", "translation": "那种事", "status": "draft"}
+{"id": "PORT:2400:3", "file": "PORT", "line": 2400, "raw_hex": "b1c0bc20b5c5b620cdafc3ddc0deb9c4dec8a5a5a3", "source": "アタシ オナカ ヘッテンダケドネ・・」", "translation": "“我肚子还饿着呢……”", "status": "draft"}
+{"id": "PORT:2410:3", "file": "PORT", "line": 2410, "raw_hex": "3137f420ca20c4b3b7aeb320b6d720babade32bcdec9", "source": "17\udcf4 ハ トウキョウ カラ コゴ2ジノ", "translation": "17日我从东京出发，", "status": "draft"}
+{"id": "PORT:2410:30", "file": "PORT", "line": 2410, "raw_hex": "20202020bcddb6ddbedd20c3de353a3330badb20bab3cddec620c2b2c3", "source": "    シンカンセン デ5:30コロ コウベニ ツイテ", "translation": "坐下午两点的新干线，五点半到神户。", "status": "draft"}
+{"id": "PORT:2420:3", "file": "PORT", "line": 2420, "raw_hex": "2020202038bcdeb8d7b2b6d720c9d0c620b2afc0ddc0dea1", "source": "    8ジクライカラ ノミニ イッタンダ。", "translation": "八点左右出去喝酒了。", "status": "draft"}
+{"id": "PORT:2430:3", "file": "PORT", "line": 2430, "raw_hex": "c4bcd5b7a220bfc9b1b2c0de3f20c2b6dac3c0b6d720cdd4c3de", "source": "トシユキ「 ソノアイダ? ツカレテタカラ ヘヤデ", "translation": "俊之：“中间？坐车累了，", "status": "draft"}
+{"id": "PORT:2430:34", "file": "PORT", "line": 2430, "raw_hex": "202020202020d4bdddc3de20b2c0d6a1", "source": "      ヤスンデ イタヨ。", "translation": "就在房间休息。”", "status": "draft"}
+{"id": "PORT:2440:3", "file": "PORT", "line": 2440, "raw_hex": "3137f420ca20babade36bcde20cfc3de20b5cca8bdc6", "source": "17\udcf4 ハ コゴ6ジ マデ オフィスニ", "translation": "17日我在办公室待到六点。", "status": "draft"}
+{"id": "PORT:2440:30", "file": "PORT", "line": 2440, "raw_hex": "20202020b2cfbcc0a120363a3330b6d7ca20b2c2d3c920c3debbdeb2dd", "source": "    イマシタ。 6:30カラハ イツモノ デザイン", "translation": "六点半照常去上设计课，", "status": "draft"}
+{"id": "PORT:2450:3", "file": "PORT", "line": 2450, "raw_hex": "20202020b6deafbab3c620b2afc320bfdab6de203130bcdecfc3dea1", "source": "    ガッコウニ イッテ ソレガ 10ジマデ。", "translation": "一直上到晚上十点。", "status": "draft"}
+{"id": "PORT:2460:3", "file": "PORT", "line": 2460, "raw_hex": "ccd0b4a220bfc9b1c4ca20b6b4afc320cdd4c3de20c8cfbcc0a1", "source": "フミエ「 ソノアトハ カエッテ ヘヤデ ネマシタ。", "translation": "文江：“之后我回房睡了。”", "status": "draft"}
+{"id": "PORT:2470:3", "file": "PORT", "line": 2470, "raw_hex": "20dcbc20bcdeacc5b2af2121", "source": " ワシ ジャナイッ!!", "translation": "不是我！", "status": "draft"}
+{"id": "PORT:2470:20", "file": "PORT", "line": 2470, "raw_hex": "202020202020dcbcca20d4afc3c5b2af212120", "source": "      ワシハ ヤッテナイッ!! ", "translation": "我没干过！", "status": "draft"}
+{"id": "PORT:2510:19", "file": "PORT", "line": 2510, "raw_hex": "2aa2c0dedac3debdb63f20bfda3fa3", "source": "*「ダレデスカ? ソレ?」", "translation": "“那是谁？”", "status": "draft"}
+{"id": "PORT:2520:10", "file": "PORT", "line": 2520, "raw_hex": "2aa220c5c6b2b3c4d9c9b620d6b8dcb6d8cfbeddc8a1", "source": "*「 ナニイウトルノカ ヨクワカリマセンネ。", "translation": "“我不明白您在说什么。”", "status": "draft"}
+{"id": "PORT:2690:13", "file": "PORT", "line": 2690, "raw_hex": "d4bd20a220cdd420c620b6b7deca20b6b6afc320b2cfbeddc3debcc0a1", "source": "ヤス 「 ヘヤ ニ カギハ カカッテ イマセンデシタ。", "translation": "阿安：“房间没上锁。”", "status": "draft"}
+{"id": "PORT:2700:3", "file": "PORT", "line": 2700, "raw_hex": "d4bd20a220c3b6deb6d8c620c5d9d6b3c520d3c9ca20d0c2b6d8bedda1", "source": "ヤス 「 テガカリニ ナルヨウナ モノハ ミツカリセン。", "translation": "阿安：“没找到可用的线索。”", "status": "draft"}
+{"id": "PORT:2810:3", "file": "PORT", "line": 2810, "raw_hex": "d4bd20a2", "source": "ヤス 「", "translation": "阿安：“", "status": "draft"}
+{"id": "PORT:2820:3", "file": "PORT", "line": 2820, "raw_hex": "bededdb6d320c5b2bca420c4b8c620d2a6cbb8d6b3c5", "source": "ゼンカモ ナイシ、 トクニ メヲヒクヨウナ", "translation": "没有前科，也", "status": "draft"}
+{"id": "PORT:2820:30", "file": "PORT", "line": 2820, "raw_hex": "20202020bcdebcdec2d320c5b2d0c0b220c3debda1", "source": "    ジジツモ ナイミタイ デス。", "translation": "没发现什么可疑的事。", "status": "draft"}
+{"id": "PORT:2830:3", "file": "PORT", "line": 2830, "raw_hex": "bededdb620babf20b1d8cfbeddb6de20b6c5d820b1b8c4deb2", "source": "ゼンカ コソ アリマセンガ カナリ アクドイ", "translation": "虽没有前科，做过的缺德事", "status": "draft"}
+{"id": "PORT:2830:33", "file": "PORT", "line": 2830, "raw_hex": "202020bac4d320d4afc3b7c3cfbdc8a1", "source": "   コトモ ヤッテキテマスネ。", "translation": "倒是不少。", "status": "draft"}
+{"id": "PORT:2840:3", "file": "PORT", "line": 2840, "raw_hex": "b2c1c4de20bcaeb3b6deb2c3de20cadfb8d7dac3b2cfbda1", "source": "イチド ショウガイデ パクラレテイマス。", "translation": "曾因伤人被捕一次。", "status": "draft"}
+{"id": "PORT:2850:3", "file": "PORT", "line": 2850, "raw_hex": "bededdb636cadfdda4c3b6dec0bbb7dec920bcdeaebcadb3c3de", "source": "ゼンカ6パン、テガタサギノ ジョシュウデ", "translation": "有六次票据诈骗前科，", "status": "draft"}
+{"id": "PORT:2850:34", "file": "PORT", "line": 2850, "raw_hex": "202020bab2c2c9c0d220c4b3bbddbcc020b6b2bcacd3", "source": "   コイツノタメ トウサンシタ カイシャモ", "translation": "被他害得倒闭的公司", "status": "draft"}
+{"id": "PORT:2860:3", "file": "PORT", "line": 2860, "raw_hex": "202020b6c5d8c920b6bddec620c9ceded8cfbda1", "source": "   カナリノ カズニ ノボリマス。", "translation": "也为数不少。", "status": "draft"}
+{"id": "PORT:2870:3", "file": "PORT", "line": 2870, "raw_hex": "cfd4b820d0c2cadeb2c920bcdeaeb3bcadb3caddc3debda1", "source": "マヤク ミツバイノ ジョウシュウハンデス。", "translation": "是贩毒惯犯。", "status": "draft"}
+{"id": "PORT:2870:32", "file": "PORT", "line": 2870, "raw_hex": "20202020342c35b6b220b1b9ded7dac3cfbdc8a1", "source": "    4,5カイ アゲラレテマスネ。", "translation": "被抓过四五次。", "status": "draft"}
+{"id": "PORT:2900:3", "file": "PORT", "line": 2900, "raw_hex": "d4bda220bcd7cddec020b9afb620", "source": "ヤス「 シラベタ ケッカ ", "translation": "阿安：“经查，", "status": "draft"}
+{"id": "PORT:2900:26", "file": "PORT", "line": 2900, "raw_hex": "c920b2b3bac4c6", "source": "ノ イウコトニ", "translation": "的说法", "status": "draft"}
+{"id": "PORT:2900:38", "file": "PORT", "line": 2900, "raw_hex": "202020b3bfca20c5b2d6b3c3debda120c0c0de20cbc4d8c3de", "source": "   ウソハ ナイヨウデス。 タダ ヒトリデ", "translation": "基本属实。只是他独自", "status": "draft"}
+{"id": "PORT:2910:12", "file": "PORT", "line": 2910, "raw_hex": "202020cdd4c6b2c020c4b2b3c9ca20b3bfc920d6b3c3debda1", "source": "   ヘヤニイタ トイウノハ ウソノ ヨウデス。", "translation": "待在房里这件事，看来是假的。”", "status": "draft"}
+{"id": "PORT:2920:3", "file": "PORT", "line": 2920, "raw_hex": "202020cdd4c6b2c020bcdeb6ddc6c2b2c3ca20c5ddc4d320b2b4cfbedda1", "source": "   ヘヤニイタ ジカンニツイテハ ナントモ イエマセン。", "translation": "至于什么时候在房里，还说不准。", "status": "draft"}
+{"id": "PORT:2930:3", "file": "PORT", "line": 2930, "raw_hex": "d4bd20a220", "source": "ヤス 「 ", "translation": "阿安：“", "status": "draft"}
+{"id": "PORT:2940:3", "file": "PORT", "line": 2940, "raw_hex": "c4b8c62020b6deb2bcac20c4c920bab3bbb220d320c5b8a4", "source": "トクニ  ガイシャ トノ コウサイ モ ナク、", "translation": "和死者没有什么来往，", "status": "draft"}
+{"id": "PORT:2950:3", "file": "PORT", "line": 2950, "raw_hex": "202020badbbdcfc3dec920c4deb3b7b6de20b1afc0c4ca20b5d3b4cfbedda1", "source": "   コロスマデノ ドウキガ アッタトハ オモエマセン。", "translation": "不像有杀人的动机。", "status": "draft"}
+{"id": "PORT:2960:3", "file": "PORT", "line": 2960, "raw_hex": "bcdebbc2c920c4deb3b7b6de20b1afc0b6c4deb3b6a5a5a5", "source": "ジサツノ ドウキガ アッタカドウカ・・・", "translation": "他有没有自杀的理由……", "status": "draft"}
+{"id": "PORT:2970:3", "file": "PORT", "line": 2970, "raw_hex": "202020b2cfc420c5afc3ca20dcb6d8cfbedda1", "source": "   イマト ナッテハ ワカリマセン。", "translation": "现在已经无从得知。", "status": "draft"}
+{"id": "PORT:2980:3", "file": "PORT", "line": 2980, "raw_hex": "b5bcdeb6de20bcc8cade20cadeb8c0deb2c520b2bbddb6de", "source": "オジガ シネバ バクダイナ イサンガ", "translation": "舅舅死了，大笔遗产", "status": "draft"}
+{"id": "PORT:2980:32", "file": "PORT", "line": 2980, "raw_hex": "202020b6dac920c3c6a120c4deb3b7c4bcc320bcdeadb3ccdeddc3debd", "source": "   カレノ テニ。 ドウキトシテ ジュウブンデス", "translation": "就归他。这动机够充分。", "status": "draft"}
+{"id": "PORT:3000:3", "file": "PORT", "line": 3000, "raw_hex": "d8aeb3bcdd20a620bcdebbc220c620b5b2bacfdac0", "source": "リョウシン ヲ ジサツ ニ オイコマレタ", "translation": "父母被逼自杀，", "status": "draft"}
+{"id": "PORT:3000:29", "file": "PORT", "line": 3000, "raw_hex": "20202020b3d7d0b6de20b1d9b6d320bcdacfbedda5a5a5a5", "source": "    ウラミガ アルカモ シレマセン・・・・", "translation": "她可能怀恨在心……", "status": "draft"}
+{"id": "PORT:3010:3", "file": "PORT", "line": 3010, "raw_hex": "d4bd20a2bcb6bc20cedebd2020b6c9bcdeae20c6ca20b6ddbededdc5", "source": "ヤス 「シカシ ボス  カノジョ ニハ カンゼンナ", "translation": "阿安：“可是长官，她", "status": "draft"}
+{"id": "PORT:3010:36", "file": "PORT", "line": 3010, "raw_hex": "20202020b1d8cadeb2b6de20b1d8cfbda1", "source": "    アリバイガ アリマス。", "translation": "有确凿的不在场证明。”", "status": "draft"}
+{"id": "PORT:3020:3", "file": "PORT", "line": 3020, "raw_hex": "b5d3c3c0deafc020c4deb3b720ca20d0c2b6d8cfbedda1", "source": "オモテダッタ ドウキ ハ ミツカリマセン。", "translation": "没查到明显的动机。", "status": "draft"}
+{"id": "PORT:3040:3", "file": "PORT", "line": 3040, "raw_hex": "b6c2c3a4b6deb2bcacca20b6dcd1d7c920bbb7dec5b6cf", "source": "カツテ、ガイシャハ カワムラノ サギナカマ", "translation": "死者曾是川村的诈骗同伙。", "status": "draft"}
+{"id": "PORT:3050:3", "file": "PORT", "line": 3050, "raw_hex": "202020c3de20bfdaa620c8c0c620d5bdafc3b2c0b6de20b6deb2bcacb6de", "source": "   デ ソレヲ ネタニ ユスッテイタガ ガイシャガ", "translation": "川村用这事勒索死者，却", "status": "draft"}
+{"id": "PORT:3060:3", "file": "PORT", "line": 3060, "raw_hex": "202020bcdeccdedda620badbbfb3c420bcc0c9c3de20badbbcc0a5a5a5a3", "source": "   ジブンヲ コロソウト シタノデ コロシタ・・・」", "translation": "因为对方要杀他而先下手……”", "status": "draft"}
+{"id": "PORT:3070:3", "file": "PORT", "line": 3070, "raw_hex": "d4bda220b6ddb6deb420d7dad920bac4c3debdc8", "source": "ヤス「 カンガエ ラレル コトデスネ", "translation": "阿安：“有这个可能。”", "status": "draft"}
+{"id": "PORT:3080:3", "file": "PORT", "line": 3080, "raw_hex": "b6dacaa420b6deb2bcacc620b6c5d8c920bcacafb7ddb6de", "source": "カレハ、 ガイシャニ カナリノ シャッキンガ", "translation": "他欠死者不少钱。", "status": "draft"}
+{"id": "PORT:3090:3", "file": "PORT", "line": 3090, "raw_hex": "20202020b1d8cfbcc0a120b1d9b2ca20bfdac3dea5a5a5a5a5", "source": "    アリマシタ。 アルイハ ソレデ・・・・・", "translation": "说不定就是为了这个……", "status": "draft"}
+{"id": "PORT:3120:3", "file": "PORT", "line": 3120, "raw_hex": "d4bda220b7aeb3b7c620c2b6dcdac0c9ca20badeb8ccc2b3c920b8c0ded3c9", "source": "ヤス「 キョウキニ ツカワレタノハ ゴクフツウノ クダモノ", "translation": "阿安：“凶器是一把普通的", "status": "draft"}
+{"id": "PORT:3130:3", "file": "PORT", "line": 3130, "raw_hex": "202020c5b2ccc3de20bcc0b2c920c3c920c5b6c620b1d8cfbcc0a1c0c0de", "source": "   ナイフデ シタイノ テノ ナカニ アリマシタ。タダ", "translation": "水果刀，就在死者手里。", "status": "draft"}
+{"id": "PORT:3140:3", "file": "PORT", "line": 3140, "raw_hex": "202020c1c9d8c3de20bcd3ddc920b9ddbcadc2ca20d1d8c3debcaeb3a1", "source": "   チノリデ シモンノ ケンシュツハ ムリデショウ。", "translation": "血沾满了刀，没法提取指纹。”", "status": "draft"}
+{"id": "PORT:3150:3", "file": "PORT", "line": 3150, "raw_hex": "d4bda220bfdaca20bcded0c1c620bcd7cddec320b2b8bcb620b5cfcddda1", "source": "ヤス「 ソレハ ジミチニ シラベテ イクシカ オマヘン。", "translation": "阿安：“这只能慢慢查了。”", "status": "draft"}
+{"id": "PORT:3160:3", "file": "PORT", "line": 3160, "raw_hex": "d4bda220", "source": "ヤス「 ", "translation": "阿安：“", "status": "draft"}
+{"id": "PORT:3160:16", "file": "PORT", "line": 3160, "raw_hex": "c3dec5c6a620bcd7cdded920b620dcb6d8cfcddd", "source": "デナニヲ シラベル カ ワカリマヘン", "translation": "您想查什么？”", "status": "draft"}
+{"id": "PORT:3180:3", "file": "PORT", "line": 3180, "raw_hex": "20202020b9c4de20cfbdde20bfbac620b2b6c5b2c4a5a5a5a5a5a1", "source": "    ケド マズ ソコニ イカナイト・・・・・。", "translation": "不过得先去现场……", "status": "draft"}
+{"id": "PORT:3200:3", "file": "PORT", "line": 3200, "raw_hex": "d4bd20a2", "source": "ヤス 「", "translation": "阿安：“", "status": "draft"}
+{"id": "PORT:3230:3", "file": "PORT", "line": 3230, "raw_hex": "dbb0ddd4cfb7ddc920bcacc1aeb3a1bbb2bcca20b2cfbeddb6de", "source": "ローンヤマキンノ シャチョウ。サイシハ イマセンガ", "translation": "他是山金信贷的社长，没有妻儿，", "status": "draft"}
+{"id": "PORT:3230:34", "file": "PORT", "line": 3230, "raw_hex": "20202020c4bcd5b720c4b2b320b5b220b6de20b2cfbda1", "source": "    トシユキ トイウ オイ ガ イマス。", "translation": "有个外甥叫俊之。", "status": "draft"}
+{"id": "PORT:3260:3", "file": "PORT", "line": 3260, "raw_hex": "3239bbb220d1bcaeb8a1", "source": "29サイ ムショク。", "translation": "29岁，无业。", "status": "draft"}
+{"id": "PORT:3270:3", "file": "PORT", "line": 3270, "raw_hex": "3233bbb2a120c4deb8bcdda1", "source": "23サイ。 ドクシン。", "translation": "23岁，未婚。", "status": "draft"}
+{"id": "PORT:3280:3", "file": "PORT", "line": 3280, "raw_hex": "3630bbb2a1", "source": "60サイ。", "translation": "60岁。", "status": "draft"}
+{"id": "PORT:3290:3", "file": "PORT", "line": 3290, "raw_hex": "3432bbb2a120bab3bfdeb320c4ca20d1b6bc20b6d7c9", "source": "42サイ。 コウゾウ トハ ムカシ カラノ", "translation": "42岁，和耕造", "status": "draft"}
+{"id": "PORT:3290:30", "file": "PORT", "line": 3290, "raw_hex": "202020c2b7b1b2c3debda1", "source": "   ツキアイデス。", "translation": "是多年的老相识。", "status": "draft"}
+{"id": "PORT:3300:3", "file": "PORT", "line": 3300, "raw_hex": "3530bbb2a120bcaeb3c3dd20b9b2b4b2a1", "source": "50サイ。 ショウテン ケイエイ。", "translation": "50岁，开店。", "status": "draft"}
+{"id": "PORT:3320:3", "file": "PORT", "line": 3320, "raw_hex": "c0f420b5bab220c420b2b4cade20d5b3d2b2c520", "source": "タ\udcf4 オコイ ト イエバ ユウメイナ ", "translation": "小恋是很有名的", "status": "draft"}
+{"id": "PORT:3320:28", "file": "PORT", "line": 3320, "raw_hex": "202020bdc4d8afcadfb0c3debda1", "source": "   ストリッパーデス。", "translation": "脱衣舞演员。", "status": "draft"}
+{"id": "PORT:3370:3", "file": "PORT", "line": 3370, "raw_hex": "d4bda220", "source": "ヤス「 ", "translation": "阿安：“", "status": "draft"}
+{"id": "PORT:3370:16", "file": "PORT", "line": 3370, "raw_hex": "20c3debda1", "source": " デス。", "translation": "。”", "status": "draft"}
+{"id": "PORT:3460:12", "file": "PORT", "line": 3460, "raw_hex": "d4bd20a220c5c6a620d0d9c9b6a5a52020d3afc420bacfb6b8", "source": "ヤス 「 ナニヲ ミルノカ・・  モット コマカク", "translation": "阿安：“看什么？请", "status": "draft"}
+{"id": "PORT:3460:41", "file": "PORT", "line": 3460, "raw_hex": "20202020d2b2dab220bcc3b8c0debbb2", "source": "    メイレイ シテクダサイ", "translation": "说得再具体些。”", "status": "draft"}
+{"id": "PORT:3470:3", "file": "PORT", "line": 3470, "raw_hex": "d4bda220bfddc5d3dd20d0c3d320c4deb0c6d320c5d7ddc3debda1", "source": "ヤス「 ソンナモン ミテモ ドーニモ ナランデス。", "translation": "阿安：“看那东西也没用。”", "status": "draft"}
+{"id": "PORT:3500:3", "file": "PORT", "line": 3500, "raw_hex": "d4bda220ccc820b6de20b3badeb7c0debccfbcc0a1", "source": "ヤス「 フネ ガ ウゴキダシマシタ。", "translation": "阿安：“船开了。”", "status": "draft"}
+{"id": "PORT:3510:3", "file": "PORT", "line": 3510, "raw_hex": "20a2cfb2c4de20badebcdeaeb3bedd20b1d8b6dec4b3badebbdeb2cfbda1", "source": " 「マイド ゴジョウセン アリガトウゴザイマス。", "translation": "“欢迎各位乘船。", "status": "draft"}
+{"id": "PORT:3520:3", "file": "PORT", "line": 3520, "raw_hex": "20bac9ccc8ca20b1dcbcdebccfa5bdd3c4b2b720bab3bfb8c3b220c3debda3", "source": " コノフネハ アワジシマ・スモトイキ コウソクテイ デス」", "translation": "本船是开往淡路岛洲本的高速船。”", "status": "draft"}
+{"id": "PORT:3590:3", "file": "PORT", "line": 3590, "raw_hex": "2aa2b1b120bac9cbc4c5d720b6dcd1d720bbddc420c4b7c4deb720c9ddc3de", "source": "*「アア コノヒトナラ カワムラ サント トキドキ ノンデ", "translation": "“啊，这人偶尔和川村来喝酒。", "status": "draft"}
+{"id": "PORT:3590:39", "file": "PORT", "line": 3590, "raw_hex": "20c020cbc4c3debdd6a1", "source": " タ ヒトデスヨ。", "translation": "我见过他。”", "status": "draft"}
+{"id": "PORT:3600:11", "file": "PORT", "line": 3600, "raw_hex": "2aa2b2c2c0deafc0b620ccc0d8c3de20b5b5b9deddb6bcc3c0bac4d3", "source": "*「イツダッタカ フタリデ オオゲンカシテタコトモ", "translation": "“有一次两个人还大吵了一架。", "status": "draft"}
+{"id": "PORT:3600:43", "file": "PORT", "line": 3600, "raw_hex": "2020b1d8cfbcc0c8a3", "source": "  アリマシタネ」", "translation": "我记得这事。”", "status": "draft"}
+{"id": "PORT:3630:3", "file": "PORT", "line": 3630, "raw_hex": "20c3deca20b2d6b2d620d3c9b6dec0d8ca20b4cbdfdbb0b8dea6", "source": " デハ イヨイヨ モノガタリハ エピローグヲ", "translation": "接下来就是尾声。", "status": "draft"}
+{"id": "PORT:3630:40", "file": "PORT", "line": 3630, "raw_hex": "20d1b6b4cfbda120babadb20c920d6b3b2b6de20d6dbbcb9dacade", "source": " ムカエマス。 ココロ ノ ヨウイガ ヨロシケレバ", "translation": "如果您已经准备好了，", "status": "draft"}
+{"id": "PORT:3640:3", "file": "PORT", "line": 3640, "raw_hex": "2052455455524e20a620b5bcc3b8c0debbb2a1", "source": " RETURN ヲ オシテクダサイ。", "translation": "请按回车。", "status": "draft"}
+{"id": "PORT:3680:19", "file": "PORT", "line": 3680, "raw_hex": "d4bd20a2cadfd920c4b2b320bdc5afb8a620d0c2b9cfbcc0a1", "source": "ヤス 「パル トイウ スナックヲ ミツケマシタ。", "translation": "阿安：“找到帕尔酒吧了。”", "status": "draft"}
+{"id": "PORT:3700:21", "file": "PORT", "line": 3700, "raw_hex": "bfbac3de20c5c6a6", "source": "ソコデ ナニヲ", "translation": "您想在那里", "status": "draft"}
+{"id": "PORT:3730:21", "file": "PORT", "line": 3730, "raw_hex": "d4bd20a2cadfc1ddbad420c620b2cfbcc0a1", "source": "ヤス 「パチンコヤ ニ イマシタ。", "translation": "阿安：“他在弹珠店。”", "status": "draft"}
+{"id": "PORT:3750:3", "file": "PORT", "line": 3750, "raw_hex": "d4bd20a2bbb6debd20cfc3ded3c5b820bdb8dec620daddd7b8b6de", "source": "ヤス 「サガス マデモナク スグニ レンラクガ", "translation": "阿安：“不用找，很快就", "status": "draft"}
+{"id": "PORT:3750:35", "file": "PORT", "line": 3750, "raw_hex": "20202020c2b7cfbdb6dea5a5a5a5", "source": "    ツキマスガ・・・・", "translation": "能联系上……”", "status": "draft"}
+{"id": "PORT:3830:12", "file": "PORT", "line": 3830, "raw_hex": "d4bd20a2cfd4b820d0c2cadeb2c920b9deddbab3caddc3de20c0b2cebdd92121", "source": "ヤス 「マヤク ミツバイノ ゲンコウハンデ タイホスル!!", "translation": "阿安：“毒品交易现行犯，逮捕！”", "status": "draft"}
+{"id": "PORT:3840:3", "file": "PORT", "line": 3840, "raw_hex": "202a20a2b9deb0af212120bccfafc0a720afafa3", "source": " * 「ゲーッ!! シマッタァ ッッ」", "translation": "“哎呀！糟了！”", "status": "draft"}
+{"id": "PORT:3860:3", "file": "PORT", "line": 3860, "raw_hex": "d4bd20a2bac920b5c4ba2820d1dbc02029c920b7aeb3bcdec2c620d6d8", "source": "ヤス 「コノ オトコ( ムロタ )ノ キョウジツニ ヨリ", "translation": "阿安：“根据室田的供词，", "status": "draft"}
+{"id": "PORT:3860:37", "file": "PORT", "line": 3860, "raw_hex": "202020c4bcd5b720d320c0b2ce20bbdac0cfbcc0a1", "source": "   トシユキ モ タイホ サレタマシタ。", "translation": "俊之也被逮捕了。”", "status": "draft"}
+{"id": "PORT:3870:9", "file": "PORT", "line": 3870, "raw_hex": "d4bd20a2c4bcd5b7ca203137f42037bcdebadb20d0c5c4c3de20cfd4b8a6", "source": "ヤス 「トシユキハ 17\udcf4 7ジコロ ミナトデ マヤクヲ", "translation": "阿安：“俊之17日七点左右在港口", "status": "draft"}
+{"id": "PORT:3870:43", "file": "PORT", "line": 3870, "raw_hex": "20202020b3b9c4afc3b2c0ddc3debdc8", "source": "    ウケトッテイタンデスネ", "translation": "接收了毒品。", "status": "draft"}
+{"id": "PORT:3880:3", "file": "PORT", "line": 3880, "raw_hex": "20202020c0deb6d720cdd4c620b2c0c420b3bfa620c2b2c0ddc3debda1", "source": "    ダカラ ヘヤニ イタト ウソヲ ツイタンデス。", "translation": "所以才谎称自己待在房间。", "status": "draft"}
+{"id": "PORT:3890:3", "file": "PORT", "line": 3890, "raw_hex": "d4bd20a2bcb6bc20cedebda120badac3de20c4bcd5b720ca20badbbcc9", "source": "ヤス 「シカシ ボス。 コレデ トシユキ ハ コロシノ", "translation": "不过，长官，这样一来，", "status": "draft"}
+{"id": "PORT:3890:37", "file": "PORT", "line": 3890, "raw_hex": "20202020caddc6dd20b6d720cabddedacfbcc0a5a5", "source": "    ハンニン カラ ハズレマシタ・・", "translation": "俊之的杀人嫌疑就排除了。”", "status": "draft"}
+{"id": "PORT:3920:21", "file": "PORT", "line": 3920, "raw_hex": "a220b3bfc5ddb620c2b2c3cfbeddd62121", "source": "「 ウソナンカ ツイテマセンヨ!!", "translation": "“我可没撒谎！”", "status": "draft"}
+{"id": "PORT:3930:3", "file": "PORT", "line": 3930, "raw_hex": "d4bd20a2c520c5bbb9c5b2a5a5a120cedeb8a620bcddbcdec3b8c0debbb2", "source": "ヤス 「ナ ナサケナイ・・。 ボクヲ シンジテクダサイ", "translation": "阿安：“真伤人……您得相信我呀。”", "status": "draft"}
+{"id": "PORT:3940:14", "file": "PORT", "line": 3940, "raw_hex": "a2c5ddcadeddc620b5b6b9c3debdb63f2020", "source": "「ナンバンニ オカケデスカ?  ", "translation": "“您要拨哪个号码？”", "status": "draft"}
+{"id": "PORT:4040:10", "file": "PORT", "line": 4040, "raw_hex": "2aa2cab220d3bcd3bc20bdc5afb820cadfd920c3debdb6dea5a5a5a5", "source": "*「ハイ モシモシ スナック パル デスガ・・・・", "translation": "“喂，这里是帕尔酒吧……”", "status": "draft"}
+{"id": "PORT:4040:43", "file": "PORT", "line": 4040, "raw_hex": "cedebd3f2020", "source": "ボス?  ", "translation": "长官？", "status": "draft"}
+{"id": "PORT:4060:7", "file": "PORT", "line": 4060, "raw_hex": "2aa220b2bfb6debcb2c9c620c5c6b2b3c4d9dd20c3debdb6af2121", "source": "*「 イソガシイノニ ナニイウトルン デスカッ!!", "translation": "“忙着呢，您到底想说什么！”", "status": "draft"}
+{"id": "PORT:4060:39", "file": "PORT", "line": 4060, "raw_hex": "202028b6dec1acdd29", "source": "  (ガチャン)", "translation": "（挂断）", "status": "draft"}
+{"id": "PORT:4070:3", "file": "PORT", "line": 4070, "raw_hex": "2aa220cab2a120b5d0beca20bcddb6b2c120c920cfddc5b620c0debda1", "source": "*「 ハイ。 オミセハ シンカイチ ノ マンナカ ダス。", "translation": "“我们在新开地的中心，", "status": "draft"}
+{"id": "PORT:4070:37", "file": "PORT", "line": 4070, "raw_hex": "202020bbb6debcc0d720bdb8de20dcb6d8cfbdd6a1", "source": "   サガシタラ スグ ワカリマスヨ。", "translation": "到附近找找就能看到。”", "status": "draft"}
+{"id": "PORT:4090:3", "file": "PORT", "line": 4090, "raw_hex": "d4bd20a220cac5bcc1adb320c3debdc8a1", "source": "ヤス 「 ハナシチュウ デスネ。", "translation": "阿安：“占线了。”", "status": "draft"}
+{"id": "PORT:4110:7", "file": "PORT", "line": 4110, "raw_hex": "a2b5b6b9c620c5afc020cadeddbadeb3ca20b9deddbbdeb220bcd6b3bbda", "source": "「オカケニ ナッタ バンゴウハ ゲンザイ シヨウサレ", "translation": "“您拨打的号码", "status": "draft"}
+{"id": "PORT:4110:42", "file": "PORT", "line": 4110, "raw_hex": "c3b2cfbedda1a3", "source": "テイマセン。」", "translation": "目前停用。”", "status": "draft"}
+{"id": "PORT:4130:3", "file": "PORT", "line": 4130, "raw_hex": "20a220bab3cddec920bcb6deb2b7aeb8cadeddca20303738a1", "source": " 「 コウベノ シガイキョクバンハ 078。", "translation": "“神户的区号是078，", "status": "draft"}
+{"id": "PORT:4130:33", "file": "PORT", "line": 4130, "raw_hex": "202020b7aeb3c420ca2030373520c3debda3", "source": "   キョウト ハ 075 デス」", "translation": "京都是075。”", "status": "draft"}
+{"id": "PORT:4140:7", "file": "PORT", "line": 4140, "raw_hex": "20a220bad7b0af20c3deb620b6de20313130cadedd20cfdcbcc3", "source": " 「 コラーッ デカ ガ 110バン マワシテ", "translation": "“喂！你个警察拨110，", "status": "draft"}
+{"id": "PORT:4140:38", "file": "PORT", "line": 4140, "raw_hex": "202020c4dec5b2bdd9ddbcdeacb2af212128b6dec1acdd29", "source": "   ドナイスルンジャイッ!!(ガチャン)", "translation": "这是要干什么！”（挂断）", "status": "draft"}
+{"id": "PORT:4150:13", "file": "PORT", "line": 4150, "raw_hex": "d4bd20a220d4b0b22020b5bad7dac0af202121", "source": "ヤス 「 ヤーイ  オコラレタッ !!", "translation": "阿安：“哎呀，挨骂了！”", "status": "draft"}
+{"id": "PORT:4160:3", "file": "PORT", "line": 4160, "raw_hex": "2aa2cab220c3d7c0ded420d8aeb6dd20c3debdb6dea5a5", "source": "*「ハイ テラダヤ リョカン デスガ・・", "translation": "“您好，这里是寺田屋旅馆。”", "status": "draft"}
+{"id": "PORT:4170:2", "file": "PORT", "line": 4170, "raw_hex": "cedebd3f202020", "source": "ボス?   ", "translation": "长官？", "status": "draft"}
+{"id": "PORT:4180:7", "file": "PORT", "line": 4180, "raw_hex": "2aa2b1b120cbd7c020bbdd3f20c0bcb6c620b3afc4bac620b7cfbcc0a1", "source": "*「アア ヒラタ サン? タシカニ ウットコニ キマシタ。", "translation": "“啊，平田先生？他确实住在这里，", "status": "draft"}
+{"id": "PORT:4180:41", "file": "PORT", "line": 4180, "raw_hex": "2020c5ddc3ded32020b1d0c0deb6ded0c820cd20b2b8d5b3c3a5a5a5a5", "source": "  ナンデモ  アミダガミネ ヘ イクユウテ・・・・", "translation": "说要去阿弥陀峰……”", "status": "draft"}
+{"id": "PORT:4190:10", "file": "PORT", "line": 4190, "raw_hex": "2aa2b4af3f20cfc0de20b6b4afc320b2d4d7cdddc9c4debdb6a5a53f", "source": "*「エッ? マダ カエッテ イヤラヘンノドスカ・・?", "translation": "“什么？他还没回来吗？”", "status": "draft"}
+{"id": "PORT:4200:3", "file": "PORT", "line": 4200, "raw_hex": "2020bbb120c8b4a5a5a5a5a5a3", "source": "  サア ネエ・・・・・」", "translation": "“我也不清楚……”", "status": "draft"}
+{"id": "PORT:4220:3", "file": "PORT", "line": 4220, "raw_hex": "2aa2cab2af20d7b2d7b2b9dd20c3debdb6dea5a5a5a53fa3", "source": "*「ハイッ ライライケン デスガ・・・・?」", "translation": "“您好，这里是来来轩。”", "status": "draft"}
+{"id": "PORT:4230:2", "file": "PORT", "line": 4230, "raw_hex": "d4bd20a220d4b120d4bd20c0deb9c4de", "source": "ヤス 「 ヤア ヤス ダケド", "translation": "阿安：“喂，我是阿安。”", "status": "draft"}
+{"id": "PORT:4240:3", "file": "PORT", "line": 4240, "raw_hex": "2aa220badaca20cfb2c4deaf212120c3dea4badec1adb3d3ddcaa5a5a53fa3", "source": "*「 コレハ マイドッ!! デ、ゴチュウモンハ・・・?」", "translation": "“老主顾啊！这次想点什么？”", "status": "draft"}
+{"id": "PORT:4240:44", "file": "PORT", "line": 4240, "raw_hex": "cedebd3f20", "source": "ボス? ", "translation": "长官？", "status": "draft"}
+{"id": "PORT:4260:3", "file": "PORT", "line": 4260, "raw_hex": "2aa2cdb2af2121", "source": "*「ヘイッ!!", "translation": "“好嘞！", "status": "draft"}
+{"id": "PORT:4260:14", "file": "PORT", "line": 4260, "raw_hex": "20b2afc1aeb3b0a1", "source": " イッチョウー。", "translation": "一份。", "status": "draft"}
+{"id": "PORT:4260:26", "file": "PORT", "line": 4260, "raw_hex": "20202020bdb8de20b5d3c120b2c0bccfbda1a328b6dec1acdd212129", "source": "    スグ オモチ イタシマス。」(ガチャン!!)", "translation": "马上送到。”（挂断）", "status": "draft"}
+{"id": "PORT:4270:19", "file": "PORT", "line": 4270, "raw_hex": "cedebd3f2020", "source": "ボス?  ", "translation": "长官？", "status": "draft"}
+{"id": "PORT:4290:12", "file": "PORT", "line": 4290, "raw_hex": "b5bab2a220b9b2bcdebbdd20d4bbbcb2b6d720b5bcb4c320b1b9ded9dca5a5", "source": "オコイ「 ケイジサン ヤサシイカラ オシエテ アゲルワ・・", "translation": "小恋：“警官对我这么好，我就告诉你吧。", "status": "draft"}
+{"id": "PORT:4300:3", "file": "PORT", "line": 4300, "raw_hex": "20202020badbbbdac020bab3bfdeb3afc320cbc420d1b6bcca20b6dcd1d7", "source": "    コロサレタ コウゾウッテ ヒト ムカシハ カワムラ", "translation": "遇害的耕造以前是川村的", "status": "draft"}
+{"id": "PORT:4300:38", "file": "PORT", "line": 4300, "raw_hex": "20202020c920bbb7dec5b6cf20c0deafc0ddc0deafc3a5a5a5", "source": "    ノ サギナカマ ダッタンダッテ・・・", "translation": "诈骗同伙……", "status": "draft"}
+{"id": "PORT:4310:9", "file": "PORT", "line": 4310, "raw_hex": "b5bab2a220c3dec82020bfdaa6c8c0c620bab3bfdeb3a620d5bdafc3b2c020", "source": "オコイ「 デネ  ソレヲネタニ コウゾウヲ ユスッテイタ ", "translation": "小恋：“后来川村拿这件事", "status": "draft"}
+{"id": "PORT:4320:3", "file": "PORT", "line": 4320, "raw_hex": "20202020d0c0b2c5c9d6c8aab0", "source": "    ミタイナノヨネェー", "translation": "勒索他来着。”", "status": "draft"}
+{"id": "PORT:4320:29", "file": "PORT", "line": 4320, "raw_hex": "b5bab2a2b1af20b1c0bc20bdc3b0bcdeb6deb1d9b6d720b6b4ddc5b8afc1acaf2121", "source": "オコイ「アッ アタシ ステージガアルカラ カエンナクッチャッ!!", "translation": "小恋：“啊，该我上台了，我得走了！”", "status": "draft"}
+{"id": "PORT:4350:26", "file": "PORT", "line": 4350, "raw_hex": "d4bd20a2203f3f3f3fa5a5a5a5", "source": "ヤス 「 ????・・・・", "translation": "阿安：“嗯？……”", "status": "draft"}
+{"id": "PORT:4370:3", "file": "PORT", "line": 4370, "raw_hex": "d4bd20a2c3deca20babac3de20cad8bad0a620cabcded2cfbda1", "source": "ヤス 「デハ ココデ ハリコミヲ ハジメマス。", "translation": "阿安：“那就在这里开始蹲守。”", "status": "draft"}
+{"id": "PORT:4380:3", "file": "PORT", "line": 4380, "raw_hex": "20203330f620b9b2b6a5a5a5a5a1", "source": "  30\udcf6 ケイカ・・・・。", "translation": "半小时过去……", "status": "draft"}
+{"id": "PORT:4400:3", "file": "PORT", "line": 4400, "raw_hex": "d4bd20a2cedebda120c4b8c620d2cedebcb220bcdeddccdec2ca20b1d7dcda", "source": "ヤス 「ボス。 トクニ メボシイ ジンブツハ アラワレ", "translation": "阿安：“长官，没见到", "status": "draft"}
+{"id": "PORT:4400:45", "file": "PORT", "line": 4400, "raw_hex": "20202020cfbeddc3debcc0a1", "source": "    マセンデシタ。", "translation": "可疑人物。”", "status": "draft"}
+{"id": "PORT:4410:3", "file": "PORT", "line": 4410, "raw_hex": "d4bda220b1ce20c420b2b3ceb3b6de20b1ce20d4c420b3c1c920bcddc0de", "source": "ヤス「 アホ ト イウホウガ アホ ヤト ウチノ シンダ", "translation": "阿安：“我奶奶生前常说，", "status": "draft"}
+{"id": "PORT:4420:3", "file": "PORT", "line": 4420, "raw_hex": "20202020b5cadeb1c1acdd20b6de20d6b820b2afc3cfbcc0a1", "source": "    オバアチャン ガ ヨク イッテマシタ。", "translation": "骂别人笨蛋的才是笨蛋。”", "status": "draft"}
+{"id": "PORT:4470:3", "file": "PORT", "line": 4470, "raw_hex": "d4bd20a2", "source": "ヤス 「", "translation": "阿安：“", "status": "draft"}
+{"id": "PORT:4485:3", "file": "PORT", "line": 4485, "raw_hex": "cbd7c020c4b2b320b5c4bab6de20bcdeb9ddc4b3bcdec220b6d7", "source": "ヒラタ トイウ オトコガ ジケントウジツ カラ", "translation": "有个叫平田的人，从案发当天", "status": "draft"}
+{"id": "PORT:4485:34", "file": "PORT", "line": 4485, "raw_hex": "20202020b2c5b8c5afc3b2d9bfb3c3debda1", "source": "    イナクナッテイルソウデス。", "translation": "起就没再露面。", "status": "draft"}
+{"id": "PORT:4500:3", "file": "PORT", "line": 4500, "raw_hex": "bcdeb9ddc920d6d9a420babac3de20c4bcd5b7d7bcb220b5c4baa6", "source": "ジケンノ ヨル、 ココデ トシユキラシイ オトコヲ", "translation": "案发当晚，有人在这儿看见", "status": "draft"}
+{"id": "PORT:4500:35", "file": "PORT", "line": 4500, "raw_hex": "20202020d0b6b9c0c4b2b320cbc4b6deb2cfbcc0a1", "source": "    ミカケタトイウ ヒトガイマシタ。", "translation": "一个像俊之的男人。", "status": "draft"}
+{"id": "PORT:4520:6", "file": "PORT", "line": 4520, "raw_hex": "202aa2b1b120b6dcd1d7bbdd20c8aaa120bbb2b7ddca20d0c5b2b9c4de", "source": " *「アア カワムラサン ネェ。 サイキンハ ミナイケド", "translation": "“啊，川村啊。最近都没见他，", "status": "draft"}
+{"id": "PORT:4520:40", "file": "PORT", "line": 4520, "raw_hex": "202020bcd9cadeb020c920b5bab2", "source": "   シルバー ノ オコイ", "translation": "银星的那位小恋", "status": "draft"}
+{"id": "PORT:4525:3", "file": "PORT", "line": 4525, "raw_hex": "c1acddc420c5b6b6de20d6b6afc0", "source": "チャント ナカガ ヨカッタ", "translation": "好像跟他很熟。”", "status": "draft"}
+{"id": "PORT:4525:22", "file": "PORT", "line": 4525, "raw_hex": "202020d0c0b220c3debdd6a1a3", "source": "   ミタイ デスヨ。」", "translation": "“大概是这样。”", "status": "draft"}
+{"id": "PORT:4530:3", "file": "PORT", "line": 4530, "raw_hex": "c4b8c620c3b6deb6d8c620c5d9d6b3c520cac5bcca", "source": "トクニ テガカリニ ナルヨウナ ハナシハ", "translation": "没问到什么", "status": "draft"}
+{"id": "PORT:4530:29", "file": "PORT", "line": 4530, "raw_hex": "20202020b7b9cfbeddc3debcc0a1", "source": "    キケマセンデシタ。", "translation": "有用的线索。", "status": "draft"}
+{"id": "PORT:4545:6", "file": "PORT", "line": 4545, "raw_hex": "202aa2ccd0b4c1acdd20ca20ceddcf20b6dcb2bfb3c520bac3debcc0a1", "source": " *「フミエチャン ハ ホンマ カワイソウナ コデシタ。", "translation": "“文江那孩子真可怜，", "status": "draft"}
+{"id": "PORT:4545:40", "file": "PORT", "line": 4545, "raw_hex": "202020b5c4b3bbdd20c920b6b2bcacb6de", "source": "   オトウサン ノ カイシャガ", "translation": "她父亲的公司", "status": "draft"}
+{"id": "PORT:4550:3", "file": "PORT", "line": 4550, "raw_hex": "20bbb7dec3de20c4b3bbddbcc3", "source": " サギデ トウサンシテ", "translation": "给人骗得倒闭了，", "status": "draft"}
+{"id": "PORT:4550:21", "file": "PORT", "line": 4550, "raw_hex": "202020d8aeb3bcddca20bcdebbc220bcc3bccfafc0ddc3debdd6aba1", "source": "   リョウシンハ ジサツ シテシマッタンデスヨォ。", "translation": "父母都自杀了。”", "status": "draft"}
+{"id": "PORT:4560:3", "file": "PORT", "line": 4560, "raw_hex": "202aa2bfdac3de20bcddbeb7c620cbb7c4d7dac0ddc3debdb9c4dea5a5a5", "source": " *「ソレデ シンセキニ ヒキトラレタンデスケド・・・", "translation": "“后来是亲戚收养了她，", "status": "draft"}
+{"id": "PORT:4560:38", "file": "PORT", "line": 4560, "raw_hex": "202020c0afc020cbc4d8b2c020c6b2bbdd", "source": "   タッタ ヒトリイタ ニイサン", "translation": "可她唯一的哥哥", "status": "draft"}
+{"id": "PORT:4570:3", "file": "PORT", "line": 4570, "raw_hex": "c4d320cac5dacadec5daa5a5a1", "source": "トモ ハナレバナレ・・。", "translation": "也跟她失散了。”", "status": "draft"}
+{"id": "PORT:4570:30", "file": "PORT", "line": 4570, "raw_hex": "202aa2b4af20bfc920c6b2bbddc3debdb63f20bba720c4debac6b2afc0b6a1", "source": " *「エッ ソノ ニイサンデスカ? サァ ドコニイッタカ。", "translation": "“她哥哥？我也不知他去了哪。”", "status": "draft"}
+{"id": "PORT:4580:7", "file": "PORT", "line": 4580, "raw_hex": "202020bfb3b2b4cade20b6c0c620c1aeb3c1aec920b1bbdeb6de20b1d9", "source": "   ソウイエバ カタニ チョウチョノ アザガ アル", "translation": "“记得那孩子的肩上", "status": "draft"}
+{"id": "PORT:4580:41", "file": "PORT", "line": 4580, "raw_hex": "202020b5c4bac9ba20c3debcc0a5a5a3", "source": "   オトコノコ デシタ・・」", "translation": "有块蝴蝶形的胎记。”", "status": "draft"}
+{"id": "PORT:4610:3", "file": "PORT", "line": 4610, "raw_hex": "d2b2dab2c620d6d820bfb3bb20a620b3c1b7d8cfbda1", "source": "メイレイニ ヨリ ソウサ ヲ ウチキリマス。", "translation": "按您的命令，终止搜查。", "status": "draft"}
+{"id": "PORT:4650:3", "file": "PORT", "line": 4650, "raw_hex": "d4bd20a2cedeb8c6ca20b5ddc5ca20c5b8dedacfbedda1", "source": "ヤス 「ボクニハ オンナハ ナグレマセン。", "translation": "阿安：“我不能打女人。”", "status": "draft"}
+{"id": "PORT:4660:3", "file": "PORT", "line": 4660, "raw_hex": "c4bcd5b7a2b2c0c0c0a5a5a5a120c5c6a620bdd9ddc0ded62121", "source": "トシユキ「イタタタ・・・。 ナニヲ スルンダヨ!!", "translation": "俊之：“疼！你干什么！”", "status": "draft"}
+{"id": "PORT:4660:34", "file": "PORT", "line": 4660, "raw_hex": "202020202020cbc3deb0c5a7a5a5a5a3", "source": "      ヒデーナァ・・・」", "translation": "“太过分了……”", "status": "draft"}
+{"id": "PORT:4670:3", "file": "PORT", "line": 4670, "raw_hex": "bad0d420a2bfdac0deb9c0dea120ceddc4c0dea5a5a5a3", "source": "コミヤ 「ソレダケダ。 ホントダ・・・」", "translation": "小宫：“就这些，真的。”", "status": "draft"}
+{"id": "PORT:4680:3", "file": "PORT", "line": 4680, "raw_hex": "bad0d420a2cbb020d4d2c3b8da2120c4bcd5b7c9bbb2cca620c8bacadecade", "source": "コミヤ 「ヒー ヤメテクレ! トシユキノサイフヲ ネコババ", "translation": "小宫：“别打了！俊之的钱包", "status": "draft"}
+{"id": "PORT:4680:39", "file": "PORT", "line": 4680, "raw_hex": "20202020bcc0c9ca20c0bcb6c620bac9dcbcc0dea3", "source": "    シタノハ タシカニ コノワシダ」", "translation": "确实是我私吞的。”", "status": "draft"}
+{"id": "PORT:4690:9", "file": "PORT", "line": 4690, "raw_hex": "bad0d420a2b1c9f420babade363a3330badbc0deafc0b6a5a5a5", "source": "コミヤ 「アノ\udcf4 コゴ6:30コロダッタカ・・・", "translation": "小宫：“那天大概傍晚六点半……", "status": "draft"}
+{"id": "PORT:4690:42", "file": "PORT", "line": 4690, "raw_hex": "20202020bab3bfdeb3c920b5b2c9", "source": "    コウゾウノ オイノ", "translation": "耕造的外甥，", "status": "draft"}
+{"id": "PORT:4700:3", "file": "PORT", "line": 4700, "raw_hex": "20c4bcd5b720b6de20dcbcc9", "source": " トシユキ ガ ワシノ", "translation": "俊之，从我", "status": "draft"}
+{"id": "PORT:4700:20", "file": "PORT", "line": 4700, "raw_hex": "20202020cdd4c9cfb4a620c4b5afc3b2afc0a3", "source": "    ヘヤノマエヲ トオッテイッタ」", "translation": "房门口走了过去。”", "status": "draft"}
+{"id": "PORT:4710:9", "file": "PORT", "line": 4710, "raw_hex": "bad0d420a2bfc9c4b720bcd8c9cedfb9afc4b6d720bbb2cca620b5c4bcc0", "source": "コミヤ 「ソノトキ シリノポケットカラ サイフヲ オトシタ", "translation": "小宫：“钱包从他后裤兜掉了出来，", "status": "draft"}
+{"id": "PORT:4710:46", "file": "PORT", "line": 4710, "raw_hex": "20202020c9c620b7bddeb6bdde", "source": "    ノニ キズカズ", "translation": "他没发现，", "status": "draft"}
+{"id": "PORT:4720:3", "file": "PORT", "line": 4720, "raw_hex": "20b2afc3bccfafc0c9c3de20c2b220c8ba", "source": " イッテシマッタノデ ツイ ネコ", "translation": "就这么走了，我一时贪心，", "status": "draft"}
+{"id": "PORT:4720:25", "file": "PORT", "line": 4720, "raw_hex": "20202020cadecadea6a5a5a5a5a3", "source": "    ババヲ・・・・」", "translation": "把钱包据为己有……”", "status": "draft"}
+{"id": "PORT:4730:3", "file": "PORT", "line": 4730, "raw_hex": "bad0d420a2b4af3f20c4bcd5b7b6de20b2c2badb20b6b4afc0b63f2020", "source": "コミヤ 「エッ? トシユキガ イツコロ カエッタカ?  ", "translation": "小宫：“什么？俊之几点回来的？", "status": "draft"}
+{"id": "PORT:4730:39", "file": "PORT", "line": 4730, "raw_hex": "20202020bba7a5a520bfc9b1c420dcbcca20bdb8de", "source": "    サァ・・ ソノアト ワシハ スグ", "translation": "我不知道，后来我马上", "status": "draft"}
+{"id": "PORT:4740:3", "file": "PORT", "line": 4740, "raw_hex": "2031bcdeb6ddcec4de", "source": " 1ジカンホド", "translation": "去公共澡堂", "status": "draft"}
+{"id": "PORT:4740:17", "file": "PORT", "line": 4740, "raw_hex": "20202020ccdbd4c620b2afc0b6d7a5a5a5a5a5a3", "source": "    フロヤニ イッタカラ・・・・・」", "translation": "待了大约一小时。”", "status": "draft"}
+{"id": "PORT:4750:9", "file": "PORT", "line": 4750, "raw_hex": "bad0d420a2bfb3c0de20b9b2bcdebbdd2120bbb2ccc620baddc5d2d3b6dea3", "source": "コミヤ 「ソウダ ケイジサン! サイフニ コンナメモガ」", "translation": "小宫：“对了，警官！钱包里有张纸条。”", "status": "draft"}
+{"id": "PORT:4770:14", "file": "PORT", "line": 4770, "raw_hex": "3dd0c5c4", "source": "=ミナト", "translation": "＝港口", "status": "draft"}
+{"id": "PORT:4800:3", "file": "PORT", "line": 4800, "raw_hex": "d4bd20a2", "source": "ヤス 「", "translation": "阿安：“", "status": "draft"}
+{"id": "PORT:4820:16", "file": "PORT", "line": 4820, "raw_hex": "cedebda120b9afb7aeb820c5c6b6de20b2b2c0b2ddc3debdb63f", "source": "ボス。 ケッキョク ナニガ イイタインデスカ?", "translation": "长官，您到底要说什么？", "status": "draft"}
+{"id": "PORT:4830:3", "file": "PORT", "line": 4830, "raw_hex": "cedebda120d3afc420dcb6d9d6b3c620b5c8b6deb2bccfbda1", "source": "ボス。 モット ワカルヨウニ オネガイシマス。", "translation": "长官，麻烦您说清楚些。", "status": "draft"}
+{"id": "PORT:4840:6", "file": "PORT", "line": 4840, "raw_hex": "20c6b2afc3d320bcdeb6ddc920d1c0dec0dec4", "source": " ニイッテモ ジカンノ ムダダト", "translation": "去那里也是浪费时间，", "status": "draft"}
+{"id": "PORT:4840:30", "file": "PORT", "line": 4840, "raw_hex": "20202020b5d3b2cfbdb6dea5a5a5a5", "source": "    オモイマスガ・・・・", "translation": "我是这么想的……", "status": "draft"}
+{"id": "PORT:4850:3", "file": "PORT", "line": 4850, "raw_hex": "c4debac620b2b8c9b620dcb6d8cfcddd", "source": "ドコニ イクノカ ワカリマヘン", "translation": "您想去哪儿？", "status": "draft"}
+{"id": "PORT:4860:5", "file": "PORT", "line": 4860, "raw_hex": "20a620c4deb3bcc0d720b4b4ddc3debdb63f", "source": " ヲ ドウシタラ エエンデスカ?", "translation": "要怎么处理它？", "status": "draft"}
+{"id": "PORT:4870:5", "file": "PORT", "line": 4870, "raw_hex": "20c620c4deb3bcdbc420b2b3ddc3debdb63f", "source": " ニ ドウシロト イウンデスカ?", "translation": "您要我对这个人做什么？", "status": "draft"}
+{"id": "PORT:4880:3", "file": "PORT", "line": 4880, "raw_hex": "dcb9c920dcb6d7dd20bac4a620b2dcddc4b2c320b8c0debbb2a1", "source": "ワケノ ワカラン コトヲ イワントイテ クダサイ。", "translation": "请别说让人听不懂的话。", "status": "draft"}
+{"id": "PORT:4890:3", "file": "PORT", "line": 4890, "raw_hex": "babab6de20", "source": "ココガ ", "translation": "这里就是", "status": "draft"}
+{"id": "PORT:4890:17", "file": "PORT", "line": 4890, "raw_hex": "20c3debdb6dea5a5a5", "source": " デスガ・・・", "translation": "呀……", "status": "draft"}
+{"id": "PORT:4900:12", "file": "PORT", "line": 4900, "raw_hex": "20c4b2b3c9b620dcb6d7ddc3debda1", "source": " トイウノカ ワカランデス。", "translation": "我不知道您指的是什么。", "status": "draft"}
+{"id": "PORT:4910:3", "file": "PORT", "line": 4910, "raw_hex": "c4debac620b1d9c9b620cadebcae20b6de20dcb6d8cfcddda1", "source": "ドコニ アルノカ バショ ガ ワカリマヘン。", "translation": "不知道那个地方在哪里。", "status": "draft"}
+{"id": "PORT:4920:3", "file": "PORT", "line": 4920, "raw_hex": "d4bd20a2", "source": "ヤス 「", "translation": "阿安：“", "status": "draft"}
+{"id": "PORT:4940:3", "file": "PORT", "line": 4940, "raw_hex": "20b1dcbcde20c4b2afc3d320c5b6c5b620cbdbb5cfbdb6dea5a5a5", "source": " アワジ トイッテモ ナカナカ ヒロオマスガ・・・", "translation": "淡路岛地方可大了……", "status": "draft"}
+{"id": "PORT:4950:3", "file": "PORT", "line": 4950, "raw_hex": "20b4af3f20c0dedac3debdb63f20bfddc520cbc4ca20cfc0de", "source": " エッ? ダレデスカ? ソンナ ヒトハ マダ", "translation": "咦？那是谁？", "status": "draft"}
+{"id": "PORT:4960:3", "file": "PORT", "line": 4960, "raw_hex": "2020202020bfb3bb20beddbcdeaeb3c620b3b6ddc3deb2cfbeddd6a1", "source": "     ソウサ センジョウニ ウカンデイマセンヨ。", "translation": "调查还没涉及那个人。", "status": "draft"}
+{"id": "PORT:4970:12", "file": "PORT", "line": 4970, "raw_hex": "bfdaa620", "source": "ソレヲ ", "translation": "请别查", "status": "draft"}
+{"id": "PORT:4970:21", "file": "PORT", "line": 4970, "raw_hex": "c9c0deb9ca20b6ddcddeddbcc3b8c0debbb2", "source": "ノダケハ カンベンシテクダサイ", "translation": "这个了，饶了我吧。", "status": "draft"}
+{"id": "PORT:4980:3", "file": "PORT", "line": 4980, "raw_hex": "bcb6bccedebd2120caddc6ddc920b6dcd1d7b6de20bcddc3de", "source": "シカシボス! ハンニンノ カワムラガ シンデ", "translation": "长官，凶手川村都死了，", "status": "draft"}
+{"id": "PORT:4980:33", "file": "PORT", "line": 4980, "raw_hex": "20202020bcdeb9ddca20d3b320b6b2b9c2bcc0c9c3deca3f", "source": "    ジケンハ モウ カイケツシタノデハ?", "translation": "案子不是已经破了吗？", "status": "draft"}
+{"id": "PORT:4990:3", "file": "PORT", "line": 4990, "raw_hex": "20c4b8c620b6dcafc0c4badbca20b1d8cfcdddb9c4dea5a5a5a5a1", "source": " トクニ カワッタトコロハ アリマヘンケド・・・・。", "translation": "没发现有什么异样……", "status": "draft"}
+{"id": "PORT:5000:3", "file": "PORT", "line": 5000, "raw_hex": "20bfddc5d3c920b1d8cfcdddb9c4dea1", "source": " ソンナモノ アリマヘンケド。", "translation": "没看到那样东西。", "status": "draft"}
+{"id": "PORT:5010:3", "file": "PORT", "line": 5010, "raw_hex": "20c4b3bbdd20c920c1aeb8bade20b9b2b4b2bcac20ca20bcdebbc220bcc3b2cfbda1", "source": " トウサン ノ チョクゴ ケイエイシャ ハ ジサツ シテイマス。", "translation": "公司一倒闭，老板就自杀了。", "status": "draft"}
+{"id": "PORT:5010:41", "file": "PORT", "line": 5010, "raw_hex": "20202020bac4ded3b6de20b2c0bfb0c3debdb6de20b2cfc420c5afc3ca20c4debac6", "source": "    コドモガ イタソーデスガ イマト ナッテハ ドコニ", "translation": "听说他有孩子，现在", "status": "draft"}
+{"id": "PORT:5020:3", "file": "PORT", "line": 5020, "raw_hex": "20202020b2d9c9b620dcb6d8cfcddda1", "source": "    イルノカ ワカリマヘン。", "translation": "不知去了哪里。", "status": "draft"}
+{"id": "PORT:5030:3", "file": "PORT", "line": 5030, "raw_hex": "20cfbdde20ceddc6ddc620b7b2c3d0d9c9b6de20bbb7c3deca3f", "source": " マズ ホンニンニ キイテミルノガ サキデハ?", "translation": "应该先问过本人吧？", "status": "draft"}
+{"id": "PORT:5040:3", "file": "PORT", "line": 5040, "raw_hex": "d4bd20a2", "source": "ヤス 「", "translation": "阿安：“", "status": "draft"}
+{"id": "PORT:5060:3", "file": "PORT", "line": 5060, "raw_hex": "20c5b2ccc3de20b8cbdea620cbc4c2b7a120bccedeb320bdb2c3b2", "source": " ナイフデ クビヲ ヒトツキ。 シボウ スイテイ", "translation": "颈部被刀刺了一下，", "status": "draft"}
+{"id": "PORT:5070:3", "file": "PORT", "line": 5070, "raw_hex": "20202020bcdeb6ddca203137f420badebade37bcdebadbc3debda1", "source": "    ジカンハ 17\udcf4 ゴゴ7ジコロデス。", "translation": "估计死于17日傍晚七点。", "status": "draft"}
+{"id": "PORT:5080:3", "file": "PORT", "line": 5080, "raw_hex": "20b1b7d7b6c620b8cbdec2d8bcdebbc2a120bccedeb320bdb2c3b2", "source": " アキラカニ クビツリジサツ。 シボウ スイテイ", "translation": "显然是上吊自杀。", "status": "draft"}
+{"id": "PORT:5090:3", "file": "PORT", "line": 5090, "raw_hex": "20202020bcdeb6ddca203137f420badebade31bcdebadbc0dedbb3c4a5a5a1", "source": "    ジカンハ 17\udcf4 ゴゴ1ジコロダロウト・・。", "translation": "估计在17日下午一点左右。", "status": "draft"}
+{"id": "PORT:5100:3", "file": "PORT", "line": 5100, "raw_hex": "20d4cad8c5b2ccc3de20b8cbdea6a120cedeb8b6de20d0c2b9c0", "source": " ヤハリナイフデ クビヲ。 ボクガ ミツケタ", "translation": "也是被刀划了脖子。我发现时", "status": "draft"}
+{"id": "PORT:5110:3", "file": "PORT", "line": 5110, "raw_hex": "20202020c4b720bcc0b2ca20cfc0de20b1c0c0b6b820bcbade20b5d6bf", "source": "    トキ シタイハ マダ アタタカク シゴ オヨソ", "translation": "遗体还有温度，死了大概", "status": "draft"}
+{"id": "PORT:5120:3", "file": "PORT", "line": 5120, "raw_hex": "20202020312c32bcdeb6dd20b6c420b5d3dcdacfbda1", "source": "    1,2ジカン カト オモワレマス。", "translation": "一两个小时。", "status": "draft"}
+{"id": "PORT:5130:3", "file": "PORT", "line": 5130, "raw_hex": "d4bd20a2", "source": "ヤス 「", "translation": "阿安：“", "status": "draft"}
+{"id": "PORT:5150:13", "file": "PORT", "line": 5150, "raw_hex": "20bac9b1c0d820c6ca20b2c5b2d6b0c3debda1", "source": " コノアタリ ニハ イナイヨーデス。", "translation": "他好像不在这附近。", "status": "draft"}
+{"id": "PORT:5160:3", "file": "PORT", "line": 5160, "raw_hex": "20c4debac620b2d9c9b620dcb6d8cfbedda1", "source": " ドコニ イルノカ ワカリマセン。", "translation": "不清楚他在哪里。", "status": "draft"}
+{"id": "PORT:5170:3", "file": "PORT", "line": 5170, "raw_hex": "20b4af3f20baddc520c4badbc620d6ccdeb7c3debdb63f", "source": " エッ? コンナ トコロニ ヨブキデスカ?", "translation": "什么？要把人叫到这儿？", "status": "draft"}
+{"id": "PORT:5190:3", "file": "PORT", "line": 5190, "raw_hex": "20b2bfb6debcb8c320badac5b2bfb3c3debda1", "source": " イソガシクテ コレナイソウデス。", "translation": "对方说太忙，来不了。", "status": "draft"}
+{"id": "PORT:5210:3", "file": "PORT", "line": 5210, "raw_hex": "d6ddc3ded320badab2bcdeaeb320c3b6deb6d8c6c5d9", "source": "ヨンデモ コレイジョウ テガカリニナル", "translation": "即使把人叫来，", "status": "draft"}
+{"id": "PORT:5210:30", "file": "PORT", "line": 5210, "raw_hex": "20202020d6b3c5cac5bca620b7b9c5b2c420b5d3b2cfbda1", "source": "    ヨウナハナシヲ キケナイト オモイマス。", "translation": "恐怕也问不出新线索。", "status": "draft"}
+{"id": "PORT:5220:3", "file": "PORT", "line": 5220, "raw_hex": "20bdc3dec620bcddc3deb2cfbda1", "source": " スデニ シンデイマス。", "translation": "那个人已经死了。", "status": "draft"}
+{"id": "PORT:5230:3", "file": "PORT", "line": 5230, "raw_hex": "20cfbdde20d6ddc3debac5b2c420b7b9cfcdddd6a1", "source": " マズ ヨンデコナイト キケマヘンヨ。", "translation": "先把人叫来才能问啊。", "status": "draft"}
+{"id": "PORT:5240:3", "file": "PORT", "line": 5240, "raw_hex": "20c0dedac620b7b2c0d7b4b4c9b620dcb6d8cfcddda1", "source": " ダレニ キイタラエエノカ ワカリマヘン。", "translation": "我不知道该问谁。", "status": "draft"}
+{"id": "PORT:5260:3", "file": "PORT", "line": 5260, "raw_hex": "c0b2cddd20c3debd212120c5ddc420b6dcd1d720b6de", "source": "タイヘン デス!! ナント カワムラ ガ", "translation": "出事了！川村他……", "status": "draft"}
+{"id": "PORT:5260:30", "file": "PORT", "line": 5260, "raw_hex": "20202020bcddc3deb2cfbd212120badaca20b2afc0b2afaf", "source": "    シンデイマス!! コレハ イッタイッッ", "translation": "他死了！这到底是怎么回事？", "status": "draft"}
+{"id": "PORT:5270:3", "file": "PORT", "line": 5270, "raw_hex": "d4bd20a2c0ccdedd20d3b320c6b9ded7dac5b2c420b6ddc8ddbcc0ddc3de", "source": "ヤス 「タブン モウ ニゲラレナイト カンネンシタンデ", "translation": "阿安：“大概是自知逃不掉，", "status": "draft"}
+{"id": "PORT:5270:38", "file": "PORT", "line": 5270, "raw_hex": "20202020bcaeb3a5a5a5", "source": "    ショウ・・・", "translation": "就认命了吧……”", "status": "draft"}
+{"id": "PORT:5300:3", "file": "PORT", "line": 5300, "raw_hex": "d0c3b8c0debbb2212120c5ddc420cbd7c020b6de20", "source": "ミテクダサイ!! ナント ヒラタ ガ ", "translation": "快看！那不是平田吗！", "status": "draft"}
+{"id": "PORT:5300:29", "file": "PORT", "line": 5300, "raw_hex": "20202020b8cbdea620c2afc3b2cfbd2121", "source": "    クビヲ ツッテイマス!!", "translation": "他上吊了！", "status": "draft"}
+{"id": "PORT:5310:3", "file": "PORT", "line": 5310, "raw_hex": "d4bd20a2c0ccdedd20bab3bfdeb3a620badbbcc320bcdeccdeddd3", "source": "ヤス 「タブン コウゾウヲ コロシテ ジブンモ", "translation": "阿安：“大概是杀了耕造，", "status": "draft"}
+{"id": "PORT:5310:35", "file": "PORT", "line": 5310, "raw_hex": "20202020bcdebbc2a6a5a5a5a5", "source": "    ジサツヲ・・・・", "translation": "然后自己也自杀了……”", "status": "draft"}
+{"id": "PORT:5330:3", "file": "PORT", "line": 5330, "raw_hex": "20202020c4b8d2b2bfb3bbb620c920bbb8d7b2b9b2bcde20b6d720c3dedddcc3debda1", "source": "    トクメイソウサカ ノ サクライケイジ カラ デンワデス。", "translation": "特命搜查科的樱井警官来电。", "status": "draft"}
+{"id": "PORT:5340:7", "file": "PORT", "line": 5340, "raw_hex": "202020202020202020202068697420616e79206b6579", "source": "           hit any key", "translation": "按任意键", "status": "draft"}
+{"id": "PORT:5420:15", "file": "PORT", "line": 5420, "raw_hex": "20b2db20c1aaddbcde204f4b202121", "source": " イロ チェンジ OK !!", "translation": "已切换画面配色。", "status": "draft"}
+{"id": "PORT:5460:12", "file": "PORT", "line": 5460, "raw_hex": "d4bd20a2bcaeb3badeb320bdd9cddeb720bcd3ddd320c5b2c9c6", "source": "ヤス 「ショウゴウ スルベキ シモンモ ナイノニ", "translation": "阿安：“手头没有可供比对的指纹。”", "status": "draft"}
+{"id": "PORT:5470:3", "file": "PORT", "line": 5470, "raw_hex": "d4bd20a2bcd3dd20a620c9babdd6b3c520caddc6dd20c0deafc0d7", "source": "ヤス 「シモン ヲ ノコスヨウナ ハンニン ダッタラ", "translation": "阿安：“凶手要是肯留下指纹，", "status": "draft"}
+{"id": "PORT:5470:41", "file": "PORT", "line": 5470, "raw_hex": "20202020cedeb8d320d7b8c5c9c3debdb6dea5a5a5", "source": "    ボクモ ラクナノデスガ・・・", "translation": "我就轻松多了……”", "status": "draft"}
+{"id": "PORT:5480:3", "file": "PORT", "line": 5480, "raw_hex": "d4bd20a2", "source": "ヤス 「", "translation": "阿安：“", "status": "draft"}
+{"id": "PORT:5500:3", "file": "PORT", "line": 5500, "raw_hex": "205bcadfd9203632322d333134395d20c420b6b2c3b1d8cfbda1", "source": " [パル 622-3149] ト カイテアリマス。", "translation": "上面写着“帕尔 622-3149”。", "status": "draft"}
+{"id": "PORT:5500:34", "file": "PORT", "line": 5500, "raw_hex": "20202020b7afbbc3dd20c920cfafc1c3debdb6c8a5a5a5", "source": "    キッサテン ノ マッチデスカネ・・・", "translation": "像是咖啡馆的火柴……", "status": "draft"}
+{"id": "PORT:5510:3", "file": "PORT", "line": 5510, "raw_hex": "bab3bfdeb320b6de20b3c2afc3b2d920bcacbcddc3debda1", "source": "コウゾウ ガ ウツッテイル シャシンデス。", "translation": "照片上是耕造。", "status": "draft"}
+{"id": "PORT:5510:32", "file": "PORT", "line": 5510, "raw_hex": "20202020b2c1d6b320d3afc3b5b7cfbda1a3", "source": "    イチヨウ モッテオキマス。」", "translation": "我先把它带上。”", "status": "draft"}
+{"id": "PORT:5520:3", "file": "PORT", "line": 5520, "raw_hex": "20cfafc120b6de20b1d8cfbda1", "source": " マッチ ガ アリマス。", "translation": "发现火柴。", "status": "draft"}
+{"id": "PORT:5530:3", "file": "PORT", "line": 5530, "raw_hex": "20bcacbcdd20b6de20b1d8cfbda1", "source": " シャシン ガ アリマス。", "translation": "发现照片。", "status": "draft"}
+{"id": "PORT:5540:3", "file": "PORT", "line": 5540, "raw_hex": "20bfc4dcb820b6de20badcdac3b2cfbdb6de20badaca", "source": " ソトワク ガ コワレテイマスガ コレハ", "translation": "门框坏了，应该是", "status": "draft"}
+{"id": "PORT:5540:30", "file": "PORT", "line": 5540, "raw_hex": "202020c0c0b7b1b9c0c0d220c3debcaeb3a1", "source": "   タタキアケタタメ デショウ。", "translation": "撞门的时候弄坏的。", "status": "draft"}
+{"id": "PORT:5550:3", "file": "PORT", "line": 5550, "raw_hex": "20cad2bad0bcb7c920cfc4dec3de20b6b2cdb220c3deb7cfbedda1", "source": " ハメコミシキノ マドデ カイヘイ デキマセン。", "translation": "这是固定窗，打不开。", "status": "draft"}
+{"id": "PORT:5560:15", "file": "PORT", "line": 5560, "raw_hex": "d4bd20a2b6b7dec920bab3bfdeb3ca20b3b4c920c4b5d8c3debda1", "source": "ヤス 「カギノ コウゾウハ ウエノ トオリデス。", "translation": "阿安：“上图就是这种锁的构造。”", "status": "draft"}
+{"id": "PORT:5570:3", "file": "PORT", "line": 5570, "raw_hex": "5bb7b220b6deb1dacade20bfc4b6d7c3ded320dbafb8c3deb7cfbdb6de", "source": "[キイ ガアレバ ソトカラデモ ロックデキマスガ", "translation": "[有钥匙就能从外面上锁，", "status": "draft"}
+{"id": "PORT:5570:37", "file": "PORT", "line": 5570, "raw_hex": "20c5b6b6d720b7b2b6de20bbbcbacfdac3b2d9c420bfc4b6d7ca", "source": " ナカカラ キイガ サシコマレテイルト ソトカラハ", "translation": "但如果里面已经插了钥匙，", "status": "draft"}
+{"id": "PORT:5580:3", "file": "PORT", "line": 5580, "raw_hex": "20dbafb8c3deb7c5b2d6b3c620c2b8d7dac3b2cfbda15d", "source": " ロックデキナイヨウニ ツクラレテイマス。]", "translation": "从外面就锁不上。]", "status": "draft"}
+{"id": "PORT:5590:3", "file": "PORT", "line": 5590, "raw_hex": "20c5c6d320bbb2b8a620bcc0d6b3bdca20b1d8cfbeddc8a1", "source": " ナニモ サイクヲ シタヨウスハ アリマセンネ。", "translation": "没看到有人动过手脚。", "status": "draft"}
+{"id": "PORT:5600:3", "file": "PORT", "line": 5600, "raw_hex": "d4bd20a2", "source": "ヤス 「", "translation": "阿安：“", "status": "draft"}
+{"id": "PORT:5620:3", "file": "PORT", "line": 5620, "raw_hex": "20cfd4b820c3debdd6af21", "source": " マヤク デスヨッ!", "translation": "是毒品！", "status": "draft"}
+{"id": "PORT:5630:12", "file": "PORT", "line": 5630, "raw_hex": "cedebd2020b1bfddc3ded920cbcf20ca20b1d8cfcdddd6", "source": "ボス  アソンデル ヒマ ハ アリマヘンヨ", "translation": "长官，现在可没空闹着玩。", "status": "draft"}
+{"id": "PORT:5650:3", "file": "PORT", "line": 5650, "raw_hex": "3137f420babade37bcde20badb20b5c4ba20b6de20c6b9dec3", "source": "17\udcf4 コゴ7ジ コロ オトコ ガ ニゲテ", "translation": "17日晚上七点左右，", "status": "draft"}
+{"id": "PORT:5650:33", "file": "PORT", "line": 5650, "raw_hex": "20202020b2b8c9a620d0c020c4b2b320cbc4b6de20b2cfbda1", "source": "    イクノヲ ミタ トイウ ヒトガ イマス。", "translation": "有人看见一个男人跑走。", "status": "draft"}
+{"id": "PORT:5660:21", "file": "PORT", "line": 5660, "raw_hex": "d4bd20a220", "source": "ヤス 「 ", "translation": "阿安：“", "status": "draft"}
+{"id": "PORT:5670:3", "file": "PORT", "line": 5670, "raw_hex": "c0c0de20b8d7b8c320c4bcb6afbab320cfc3deca", "source": "タダ クラクテ トシカッコウ マデハ", "translation": "不过当时很暗，", "status": "draft"}
+{"id": "PORT:5670:28", "file": "PORT", "line": 5670, "raw_hex": "20202020dcb6d7c5b6afc020c4b2b320bac4c3debda1", "source": "    ワカラナカッタ トイウ コトデス。", "translation": "没看清他的年龄和长相。", "status": "draft"}
+{"id": "PORT:5680:3", "file": "PORT", "line": 5680, "raw_hex": "bcaeb3ba20ccbcdeadb3ccdedd20c3debda1", "source": "ショウコ フジュウブン デス。", "translation": "证据不足。", "status": "draft"}
+{"id": "PORT:5690:3", "file": "PORT", "line": 5690, "raw_hex": "d4bd20a2cedebd20c4c2bededdc3debdb6de20", "source": "ヤス 「ボス トツゼンデスガ ", "translation": "阿安：“长官，有个消息。”", "status": "draft"}
+{"id": "PORT:5710:3", "file": "PORT", "line": 5710, "raw_hex": "beddc0b8d4b6de20cbd7c0c9", "source": "センタクヤガ ヒラタノ", "translation": "洗衣店在平田", "status": "draft"}
+{"id": "PORT:5710:20", "file": "PORT", "line": 5710, "raw_hex": "20202020ccb8c9cedfb9afc4b6d720baddc520d2d3a620d0c2b9cfbcc0a1", "source": "    フクノポケットカラ コンナ メモヲ ミツケマシタ。", "translation": "的衣服口袋里找到一张便笺。", "status": "draft"}
+{"id": "PORT:5720:3", "file": "PORT", "line": 5720, "raw_hex": "4d454d4f202d2d2d205b3937362d323439335d", "source": "MEMO --- [976-2493]", "translation": "便笺：976-2493", "status": "draft"}
+{"id": "PORT:5730:3", "file": "PORT", "line": 5730, "raw_hex": "b6dcd1d7b6de20bdd0dabfb3", "source": "カワムラガ スミレソウ", "translation": "川村在紫罗兰公寓。", "status": "draft"}
+{"id": "PORT:5730:20", "file": "PORT", "line": 5730, "raw_hex": "20202020c6b2d9c420b2cf20b5bab2b6d720c0dabad0b6de20b1d8cfbcc0a1", "source": "    ニイルト イマ オコイカラ タレコミガ アリマシタ。", "translation": "这是小恋刚报告的消息。", "status": "draft"}
+{"id": "PORT:5750:9", "file": "PORT", "line": 5750, "raw_hex": "202aa2c1aeafc420b7b2c0d3ddc3de20b2afc4bab3c420b5d3afc3c8a5a5", "source": " *「チョット キイタモンデ イットコウト オモッテネ・・", "translation": "“打听到一点消息，就跟你说一声……", "status": "draft"}
+{"id": "PORT:5760:3", "file": "PORT", "line": 5760, "raw_hex": "202020bbdcb7bbddb7deaeb320c920bbb7deb6de20b6dcd1d7c0c120c9", "source": "   サワキサンギョウ ノ サギガ カワムラタチ ノ", "translation": "泽木产业的诈骗案，是川村他们", "status": "draft"}
+{"id": "PORT:5760:37", "file": "PORT", "line": 5760, "raw_hex": "20202031cadedd20b5b5b7c520bcbadec420c0deafc0", "source": "   1バン オオキナ シゴト ダッタ", "translation": "干过的最大一票，", "status": "draft"}
+{"id": "PORT:5770:3", "file": "PORT", "line": 5770, "raw_hex": "d7bcb2d6a1a3", "source": "ラシイヨ。」", "translation": "大概就是这么回事。”", "status": "draft"}
+{"id": "PORT:5780:9", "file": "PORT", "line": 5780, "raw_hex": "202aa2b2d4b020b6deddcadeafc4d9b6c83f20c4badbc3de20ccd0b4bbdd", "source": " *「イヤー ガンバットルカネ? トコロデ フミエサン", "translation": "“查得还顺利吗？文江小姐还好吗？", "status": "draft"}
+{"id": "PORT:5790:3", "file": "PORT", "line": 5790, "raw_hex": "202020ca20b9deddb73f2020bac9cfb420bfbac3de20d0c0c4b7", "source": "   ハ ゲンキ?  コノマエ ソコデ ミタトキ", "translation": "我前几天在那儿见着她，", "status": "draft"}
+{"id": "PORT:5790:34", "file": "PORT", "line": 5790, "raw_hex": "202020cbc4d2cededa20bcc1acafc3c8b0", "source": "   ヒトメボレ シチャッテネー", "translation": "可是一见钟情啊。", "status": "draft"}
+{"id": "PORT:5800:3", "file": "PORT", "line": 5800, "raw_hex": "202aa2c5ddc3ded320b6c9bcdeae20bdd3c4c920bcadafbcdd20c0deafc3c8", "source": " *「ナンデモ カノジョ スモトノ シュッシン ダッテネ", "translation": "听说她是洲本出身，", "status": "draft"}
+{"id": "PORT:5800:39", "file": "PORT", "line": 5800, "raw_hex": "202020dccacacacaa5a5a5a5a3", "source": "   ワハハハハ・・・・」", "translation": "哈哈哈哈……”", "status": "draft"}
+{"id": "PORT:5810:3", "file": "PORT", "line": 5810, "raw_hex": "cbd7c0b6de20beddc0b8d4c6", "source": "ヒラタガ センタクヤニ", "translation": "平田曾对洗衣店的人", "status": "draft"}
+{"id": "PORT:5810:20", "file": "PORT", "line": 5810, "raw_hex": "20202020b7aeb3c420cd20b2b8c420d3d7bcc3b2c0bac4b6de", "source": "    キョウト ヘ イクト モラシテイタコトガ", "translation": "说自己准备去京都。", "status": "draft"}
+{"id": "PORT:5820:3", "file": "PORT", "line": 5820, "raw_hex": "20202020dcb6d8cfbcc0a1", "source": "    ワカリマシタ。", "translation": "已经证实了。", "status": "draft"}
+{"id": "PORT:5830:2", "file": "PORT", "line": 5830, "raw_hex": "d4bd20a2b1afb9c5b220d7bdc4c3debcc0c8a5a5a5a5a5a5a1", "source": "ヤス 「アッケナイ ラストデシタネ・・・・・・。", "translation": "阿安：“这就结束了，真没意思……”", "status": "draft"}
+{"id": "PORT:5840:3", "file": "PORT", "line": 5840, "raw_hex": "d4bd20a2c3deca20b4cbdfdbb0b8dea62020d1b6b420cfbdc9c3de", "source": "ヤス 「デハ エピローグヲ  ムカエ マスノデ", "translation": "阿安：“接下来就是尾声了，", "status": "draft"}
+{"id": "PORT:5840:60", "file": "PORT", "line": 5840, "raw_hex": "2029c420c6adb3d8aeb820bcc3b8c0debbb2a1", "source": " )ト ニュウリョク シテクダサイ。", "translation": "），即可继续。”", "status": "draft"}
+{"id": "PORT:5850:3", "file": "PORT", "line": 5850, "raw_hex": "cedebd3f202020", "source": "ボス?   ", "translation": "长官？", "status": "draft"}
+{"id": "PORT:5860:3", "file": "PORT", "line": 5860, "raw_hex": "d4bda220b4af20cfc0de20d6b8c5b6afc03f", "source": "ヤス「 エッ マダ ヨクナカッタ?", "translation": "阿安：“什么？您还想继续？”", "status": "draft"}
+{"id": "PORT:5860:26", "file": "PORT", "line": 5860, "raw_hex": "202020c3deca20bfb3bba620bfdeafbab320bccfbda1", "source": "   デハ ソウサヲ ゾッコウ シマス。", "translation": "那就继续搜查吧。", "status": "draft"}
+{"id": "PORT:6120:3", "file": "PORT", "line": 6120, "raw_hex": "c5b5205b46355d20c3de20bac9ccdfdbb8ded7d120c920cabcded2b6d7", "source": "ナオ [F5] デ コノプログラム ノ ハジメカラ", "translation": "此外，按[F5]可以", "status": "draft"}
+{"id": "PORT:6120:37", "file": "PORT", "line": 6120, "raw_hex": "d3c9b6dec0d820b6de20cabcdecfd8cfbda1", "source": "モノガタリ ガ ハジマリマス。", "translation": "从头开始故事。", "status": "draft"}
+{"id": "PORT:7060:13", "file": "PORT", "line": 7060, "raw_hex": "20202020b9afb7aeb820b6dcd1d7b6de20badbbcc32020bcdeccdeddd3", "source": "    ケッキョク カワムラガ コロシテ  ジブンモ", "translation": "结果是川村杀人后，", "status": "draft"}
+{"id": "PORT:7070:3", "file": "PORT", "line": 7070, "raw_hex": "20202020c6b9ded7dac5b2c420bcdebbc2bcc0dcb9c0deafc0ddc3debdc8a1", "source": "    ニゲラレナイト ジサツシタワケダッタンデスネ。", "translation": "觉得逃不掉，便自杀了。", "status": "draft"}
+{"id": "PORT:7080:3", "file": "PORT", "line": 7080, "raw_hex": "bbb8d7b220a2c4badbc3de20b5daca20b5d3b3c9c0deb6de", "source": "サクライ 「トコロデ オレハ オモウノダガ", "translation": "樱井：“不过我在想，", "status": "draft"}
+{"id": "PORT:7090:3", "file": "PORT", "line": 7090, "raw_hex": "202020202020b6dcd1d7ca2020bcdebbc2a620bdd9d6b3c520d4dcc5", "source": "      カワムラハ  ジサツヲ スルヨウナ ヤワナ", "translation": "川村应该不是那种", "status": "draft"}
+{"id": "PORT:7100:3", "file": "PORT", "line": 7100, "raw_hex": "202020202020b5c4babcdeac20c5b2ddc3deca20c5b2b6c5203f", "source": "      オトコジャ ナインデハ ナイカナ ?", "translation": "会自杀的人吧？", "status": "draft"}
+{"id": "PORT:7110:3", "file": "PORT", "line": 7110, "raw_hex": "202020202020b6dac9bac4a620c1acddc420bcd7cddec0dbb3c83f20", "source": "      カレノコトヲ チャント シラベタロウネ? ", "translation": "你好好查过他了吗？”", "status": "draft"}
+{"id": "PORT:7120:6", "file": "PORT", "line": 7120, "raw_hex": "bbb8d7b220a2", "source": "サクライ 「", "translation": "樱井：“", "status": "draft"}
+{"id": "PORT:7120:21", "file": "PORT", "line": 7120, "raw_hex": "b2cfcfc3de20c2b6cfafc0bac4ca20c5ddc4ded320b1d9c9c6", "source": "イママデ ツカマッタコトハ ナンドモ アルノニ", "translation": "之前被抓过好几次，", "status": "draft"}
+{"id": "PORT:7130:3", "file": "PORT", "line": 7130, "raw_hex": "202020202020baddb6b2c0deb920bcdebbc2a620bcc0c4ca20cdddc0ded6a1", "source": "      コンカイダケ ジサツヲ シタトハ ヘンダヨ。", "translation": "偏偏这回自杀，太反常了。”", "status": "draft"}
+{"id": "PORT:7140:13", "file": "PORT", "line": 7140, "raw_hex": "20202020b9afb7aeb820cbd7c0b6de20c0b6deb8c920bcacafb7ddc920c0d2", "source": "    ケッキョク ヒラタガ タガクノ シャッキンノ タメ", "translation": "结果是平田因为欠债太多，", "status": "draft"}
+{"id": "PORT:7150:3", "file": "PORT", "line": 7150, "raw_hex": "20202020b5d3b2b1cfafc320badbbcc0dcb9c0deafc0ddc3debdc8a5a5a5", "source": "    オモイアマッテ コロシタワケダッタンデスネ・・・", "translation": "一时想不开就杀了人……", "status": "draft"}
+{"id": "PORT:7160:3", "file": "PORT", "line": 7160, "raw_hex": "bbb8d7b220a2c4badbc3de20c1aeafc420b7c620c5afc0ddc0deb6de", "source": "サクライ 「トコロデ チョット キニ ナッタンダガ", "translation": "樱井：“不过有一点我在意，", "status": "draft"}
+{"id": "PORT:7170:3", "file": "PORT", "line": 7170, "raw_hex": "202020202020cbd7c0c920bccedeb3bcdeb6dda620b7d0ca20c1acddc4", "source": "      ヒラタノ シボウジカンヲ キミハ チャント", "translation": "平田的死亡时间，", "status": "draft"}
+{"id": "PORT:7170:36", "file": "PORT", "line": 7170, "raw_hex": "202020202020bcd7cddec0dbb3c83f", "source": "      シラベタロウネ?", "translation": "你好好查过吧？”", "status": "draft"}
+{"id": "PORT:7180:6", "file": "PORT", "line": 7180, "raw_hex": "bbb8d7b220a2", "source": "サクライ 「", "translation": "樱井：“", "status": "draft"}
+{"id": "PORT:7180:22", "file": "PORT", "line": 7180, "raw_hex": "cfbbb620bab3bfdeb3d6d820bbb7c620cbd7c0b6de", "source": "マサカ コウゾウヨリ サキニ ヒラタガ", "translation": "难道平田比耕造", "status": "draft"}
+{"id": "PORT:7190:3", "file": "PORT", "line": 7190, "raw_hex": "202020202020bcddc3deb2d9c4b6a5a5a5a5a5a5a5", "source": "      シンデイルトカ・・・・・・・", "translation": "死得还早……”", "status": "draft"}
+{"id": "PORT:7200:3", "file": "PORT", "line": 7200, "raw_hex": "d4bd20a2cedebd2020c4deb3d320b5c2b6dabbcf20c3debcc0a1", "source": "ヤス 「ボス  ドウモ オツカレサマ デシタ。", "translation": "阿安：“长官，辛苦您了。”", "status": "draft"}
+{"id": "PORT:7210:3", "file": "PORT", "line": 7210, "raw_hex": "d4bd20a2cbbbddc520bcdeb9dd20c3debcc0b6de20bcb6bc20c4d3b6b8", "source": "ヤス 「ヒサンナ ジケン デシタガ シカシ トモカク", "translation": "阿安：“这真是桩惨案，", "status": "draft"}
+{"id": "PORT:7220:3", "file": "PORT", "line": 7220, "raw_hex": "20202020b6b2b9c2bcc320cadeddcadeddbbdeb220c3debda5a5a5", "source": "    カイケツシテ バンバンザイ デス・・・", "translation": "不过总算结案了。万岁……”", "status": "draft"}
+{"id": "PORT:7230:3", "file": "PORT", "line": 7230, "raw_hex": "20202020c3deca20b6b4afc320c8d9bac4c6bccfbcaeb3a120b1b0b1a5a5a5", "source": "    デハ カエッテ ネルコトニシマショウ。 アーア・・・", "translation": "“还是回家睡觉吧。唉……”", "status": "draft"}
+{"id": "PORT:7240:14", "file": "PORT", "line": 7240, "raw_hex": "bfdab6d720bdb3bcdec2badea5a5a5", "source": "ソレカラ スウジツゴ・・・", "translation": "几天以后……", "status": "draft"}
+{"id": "PORT:7250:3", "file": "PORT", "line": 7250, "raw_hex": "d4bd20a2c4b8d2b2bfb3bbb620c920bbb8d7b220b9b2bcde20b6de20b5d0b4c3debda1", "source": "ヤス 「トクメイソウサカ ノ サクライ ケイジ ガ オミエデス。", "translation": "阿安：“特命搜查科的樱井警官到了。”", "status": "draft"}
+{"id": "PORT:7260:6", "file": "PORT", "line": 7260, "raw_hex": "bbb8d7b220a2d4b0d4b020bcdeb9dd20b6b2b9c220b5d2c3dec4b32121", "source": "サクライ 「ヤーヤー ジケン カイケツ オメデトウ!!", "translation": "樱井：“哟，恭喜你破案！”", "status": "draft"}
+{"id": "PORT:7270:3", "file": "PORT", "line": 7270, "raw_hex": "d4bd20a2cedebd20d0badec4c520bfb3bb20c3debcc0a1", "source": "ヤス 「ボス ミゴトナ ソウサ デシタ。", "translation": "阿安：“长官，查得真漂亮。”", "status": "draft"}
+{"id": "PORT:7280:3", "file": "PORT", "line": 7280, "raw_hex": "d4bd20a2cedeb8b6de20bcddbeb7c620d3d7dcdac3b2afc020", "source": "ヤス 「ボクガ シンセキニ モラワレテイッタ ", "translation": "“当年被亲戚收养的", "status": "draft"}
+{"id": "PORT:7280:33", "file": "PORT", "line": 7280, "raw_hex": "20202020ccd0b420c920b1c620c3de2020bfbcc3a5a5a5", "source": "    フミエ ノ アニ デ  ソシテ・・・", "translation": "文江的哥哥，就是我。而且……”", "status": "draft"}
+{"id": "PORT:7300:3", "file": "PORT", "line": 7300, "raw_hex": "d4bd20a2", "source": "ヤス 「", "translation": "阿安：“", "status": "draft"}
+{"id": "PORT:7300:16", "file": "PORT", "line": 7300, "raw_hex": "bab3bfdeb320c420b6dcd1d720a620badbbcc0c9d320c0bcb6c6", "source": "コウゾウ ト カワムラ ヲ コロシタノモ タシカニ", "translation": "杀害耕造和川村的，", "status": "draft"}
+{"id": "PORT:7300:53", "file": "PORT", "line": 7300, "raw_hex": "20202020bac920cedeb820c3debda1", "source": "    コノ ボク デス。", "translation": "也确实是我。”", "status": "draft"}
+{"id": "PORT:7320:3", "file": "PORT", "line": 7320, "raw_hex": "d4bd20a2d8aeb3bcdda620bcdebbc2c620b5b2baddc0de", "source": "ヤス 「リョウシンヲ ジサツニ オイコンダ", "translation": "“是他们逼得我父母自杀，", "status": "draft"}
+{"id": "PORT:7320:37", "file": "PORT", "line": 7320, "raw_hex": "20202020b1c920ccc0d8a620d5d9bec5b6afc0c9c3debda1", "source": "    アノ フタリヲ ユルセナカッタノデス。", "translation": "我永远不能原谅他们。”", "status": "draft"}
+{"id": "PORT:7330:26", "file": "PORT", "line": 7330, "raw_hex": "d4bd20a2b1c9cadedd20ccd0b420b6d720b6b7dea620b6d8c320cdd4c620bcddc6adb3a1", "source": "ヤス 「アノバン フミエ カラ カギヲ カリテ ヘヤニ シンニュウ。", "translation": "阿安：“那晚我向文江借来钥匙，溜进屋。", "status": "draft"}
+{"id": "PORT:7340:3", "file": "PORT", "line": 7340, "raw_hex": "20202020bab3bfdeb3a620badbbcc0b1c420bfbac620b1afc020b6b7dec3de", "source": "    コウゾウヲ コロシタアト ソコニ アッタ カギデ", "translation": "杀了耕造以后，我拿书房里的钥匙", "status": "draft"}
+{"id": "PORT:7350:7", "file": "PORT", "line": 7350, "raw_hex": "20202020bcaebbb2c620bfc4b6d720b6b7dea620b6b9cfbcc0a1", "source": "    ショサイニ ソトカラ カギヲ カケマシタ。", "translation": "从外面锁上了门。”", "status": "draft"}
+{"id": "PORT:7360:5", "file": "PORT", "line": 7360, "raw_hex": "d4bd20a2b4af3f20b6deb7deca20b3c1b6dedcc620bbbcbacfdac3c0afc33f", "source": "ヤス 「エッ? ガギハ ウチガワニ サシコマレテタッテ?", "translation": "阿安：“您说钥匙是从里面插着的？”", "status": "draft"}
+{"id": "PORT:7370:3", "file": "PORT", "line": 7370, "raw_hex": "d4bd20a2cedebd20cfc0de20dcb6d7c5b2ddc3debdb63f", "source": "ヤス 「ボス マダ ワカラナインデスカ?", "translation": "阿安：“长官，您还没想明白吗？”", "status": "draft"}
+{"id": "PORT:7380:15", "file": "PORT", "line": 7380, "raw_hex": "ccd0b420a2bfdaca20dcc0bcb6d7", "source": "フミエ 「ソレハ ワタシカラ", "translation": "文江：“这件事，", "status": "draft"}
+{"id": "PORT:7380:40", "file": "PORT", "line": 7380, "raw_hex": "2020202020cac5bccfbcaeb3", "source": "     ハナシマショウ", "translation": "还是由我来说吧。”", "status": "draft"}
+{"id": "PORT:7390:15", "file": "PORT", "line": 7390, "raw_hex": "d4bd20a2ccd0b4af212120b5cfb4ca20c6b9dedbafc3a5a5a5", "source": "ヤス 「フミエッ!! オマエハ ニゲロッテ・・・", "translation": "阿安：“文江！我不是叫你逃吗……”", "status": "draft"}
+{"id": "PORT:7400:6", "file": "PORT", "line": 7400, "raw_hex": "ccd0b420a2b5c6b2c1acddca20", "source": "フミエ 「オニイチャンハ ", "translation": "文江：“哥哥，", "status": "draft"}
+{"id": "PORT:7400:30", "file": "PORT", "line": 7400, "raw_hex": "2020202020c0decfafc3c321", "source": "     ダマッテテ!", "translation": "你别说话！”", "status": "draft"}
+{"id": "PORT:7420:3", "file": "PORT", "line": 7420, "raw_hex": "ccd0b420a2b5c6b2c1acddb6d720bcaebbb2c920b6b7dea620b1bddeb6afc0", "source": "フミエ 「オニイチャンカラ ショサイノ カギヲ アズカッタ", "translation": "文江：“哥哥把书房钥匙交给了我。", "status": "draft"}
+{"id": "PORT:7430:3", "file": "PORT", "line": 7430, "raw_hex": "2020202020dcc0bcca20c2b7dec920b1bba420bad0d4bbdda620d6cbde", "source": "     ワタシハ ツギノ アサ、 コミヤサンヲ ヨビ", "translation": "次日早上我叫来小宫先生，", "status": "draft"}
+{"id": "PORT:7430:37", "file": "PORT", "line": 7430, "raw_hex": "2020202020c4deb1a620c0c0b7b1b9c3d3d7b2cfbcc0a1", "source": "     ドアヲ タタキアケテモライマシタ。", "translation": "请他撞开房门。", "status": "draft"}
+{"id": "PORT:7440:3", "file": "PORT", "line": 7440, "raw_hex": "2020202020bfbcc320bad0d4bbddb6de20bcc0b2a620d0c2b920caafc4", "source": "     ソシテ コミヤサンガ シタイヲ ミツケ ハット", "translation": "小宫先生看见尸体，大吃一惊。", "status": "draft"}
+{"id": "PORT:7450:3", "file": "PORT", "line": 7450, "raw_hex": "2020202020b5c4dedbb2c3b2d9bdb7c620dcc0bcb6de", "source": "     オドロイテイルスキニ ワタシガ", "translation": "我趁他惊愕不已的时候，", "status": "draft"}
+{"id": "PORT:7450:34", "file": "PORT", "line": 7450, "raw_hex": "2020202020d3afc3c020b6b7dea620c4deb1c920b3c1b6dedcc620", "source": "     モッテタ カギヲ ドアノ ウチガワニ ", "translation": "把手里的钥匙", "status": "draft"}
+{"id": "PORT:7460:3", "file": "PORT", "line": 7460, "raw_hex": "2020202020bbbcc0c9c3debda1", "source": "     サシタノデス。", "translation": "插到门的里侧。”", "status": "draft"}
+{"id": "PORT:7470:7", "file": "PORT", "line": 7470, "raw_hex": "ccd0b420a2d3c1dbdd20d0afbcc2c3dec920bcdebbc2c420b5d3dcbed9c0d2c6a5a5a5a5", "source": "フミエ 「モチロン ミッシツデノ ジサツト オモワセルタメニ・・・・", "translation": "文江：“就是要让人以为，他在密室里自杀了……”", "status": "draft"}
+{"id": "PORT:7480:9", "file": "PORT", "line": 7480, "raw_hex": "d4bd20a2cedebd2020badac3de20bdcddec320b5bccfb2c3debda1a3", "source": "ヤス 「ボス  コレデ スベテ オシマイデス。」", "translation": "阿安：“长官，这就是全部经过。”", "status": "draft"}
+{"id": "PORT:7495:11", "file": "PORT", "line": 7495, "raw_hex": "ccd0b420a2b5c6b2c1acddaf2121", "source": "フミエ 「オニイチャンッ!!", "translation": "文江：“哥哥！”", "status": "draft"}
+{"id": "PORT:7500:14", "file": "PORT", "line": 7500, "raw_hex": "d4bd2020a2ccd0b4af2121", "source": "ヤス  「フミエッ!!", "translation": "阿安：“文江！”", "status": "draft"}
+{"id": "PORT:7520:7", "file": "PORT", "line": 7520, "raw_hex": "2020cedfb0c4a5cbdfb120daddbfdeb820bbc2bcdedd20bcdeb9dd21", "source": "  ポート・ピア レンゾク サツジン ジケン!", "translation": "港口镇连续杀人事件", "status": "draft"}
+{"id": "PORT:7560:13", "file": "PORT", "line": 7560, "raw_hex": "68697420616e79206b6579", "source": "hit any key", "translation": "按任意键", "status": "draft"}
+{"id": "PORT:7610:3", "file": "PORT", "line": 7610, "raw_hex": "bbb8d7b220a2a5a5c420b2b3dcb9c3de20dcd9b2b9c4de", "source": "サクライ 「・・ト イウワケデ ワルイケド", "translation": "樱井：“……就是这样。抱歉，", "status": "draft"}
+{"id": "PORT:7620:3", "file": "PORT", "line": 7620, "raw_hex": "202020202020b9deb0d120b5b0cadeb0c0dea1", "source": "      ゲーム オーバーダ。", "translation": "游戏结束了。", "status": "draft"}
+{"id": "PORT:7630:3", "file": "PORT", "line": 7630, "raw_hex": "bbb8d7b220a2d3b320b2c1c4de20c1aeb3beddbdd9c5d7", "source": "サクライ 「モウ イチド チョウセンスルナラ", "translation": "你想再挑战一次的话，", "status": "draft"}
+{"id": "PORT:7640:7", "file": "PORT", "line": 7640, "raw_hex": "2020202020205b20462035205d20a62020b5bcc3b8dac0cfb4a1", "source": "      [ F 5 ] ヲ  オシテクレタマエ。", "translation": "请按[F5]。", "status": "draft"}
+{"id": "PORT:7640:38", "file": "PORT", "line": 7640, "raw_hex": "202020202020c3decaa5a5a5", "source": "      デハ・・・", "translation": "那么……”", "status": "draft"}
