@@ -2,6 +2,19 @@
 
 本项目收录了我借助 AI 完成的 PC-88 文字冒险游戏汉化作品。简易通关视频可在我的[B站个人主页](https://space.bilibili.com/345050673)查看。
 
+## 汉化游戏列表
+
+按 PC-88 版发行年份排列。
+
+| 年份 | 游戏 | 厂商 | 简介 |
+| --- | --- | --- | --- |
+| 1984 | [时之秘密（Time Secret）](Time_Secret%5BPC88%5D/) | Bond Soft | 穿越地球的不同时代，寻找外星入侵者的弱点；以时空旅行和谜题探索为主，并融入回合制战斗。[资料](https://www.gamepres.org/pc88/library/1984/1984_1.html) |
+| 1984 | [四次元少女莉迪亚](Yojigen_Shoujo_Lydia%5BPC88%5D/) | Champion Soft | 从调查百慕大之谜出发，进入未知的四次元空间展开科幻冒险，原作还附有用于观看立体画面的 3D 眼镜。[资料](https://gamepres.org/pc88/library/1984/1984_2.htm) |
+| 1986 | [Alpha](Alpha%5BPC88%5D/) | Square | 以星际移民飞船为舞台，跟随失忆少女克莉丝探索船内世界，逐步揭开自己的身份与飞船的秘密。[资料](https://gyusyabu.ddo.jp/MP3/1986/ALPHA1.html) |
+| 1987 | [JESUS](Jesus%5BPC88%5D/) | Enix | 围绕哈雷彗星探测任务展开的科幻悬疑冒险。探测船突然失联，玩家前往调查，在封闭的太空环境中追查真相。[资料](https://akiba-pc.watch.impress.co.jp/docs/column/retrosoft/2040439.html) |
+
+
+
 ## 使用说明
 
 本内容仅供个人学习、研究与交流参考，不用于任何商业用途。相关版权归原权利人所有；如有侵权，请联系删除。
