@@ -32,5 +32,4 @@
 | 1984 | [Zarth（扎斯）](1984/Zarth%5BPC88%5D/) | Enix | 以终极武器系统“奥利恩”引发大战后的地球为舞台，跟随扎斯与同伴探索废墟、追查线索，前往月球阻止世界再次毁灭。[资料](https://www.8-bits.info/gamelist/PC88/info/info_kkqGsuZiAW3I97Ns.php) |
 | 1986 | [Alpha](1986/Alpha%5BPC88%5D/) | Square | 以星际移民飞船为舞台，跟随失忆少女克莉丝探索船内世界，逐步揭开自己的身份与飞船的秘密。[资料](https://gyusyabu.ddo.jp/MP3/1986/ALPHA1.html) |
 | 1987 | [JESUS](1987/Jesus%5BPC88%5D/) | Enix | 围绕哈雷彗星探测任务展开的科幻悬疑冒险。探测船突然失联，玩家前往调查，在封闭的太空环境中追查真相。[资料](https://akiba-pc.watch.impress.co.jp/docs/column/retrosoft/2040439.html) |
-
-
+| 1988 | [Lipstick Adventure](1988/Lipstick_Adventure%5BPC88%5D/) | FairyTale | 以侦探事务所为舞台，调查失踪事件，走访各处并追查线索的成人向冒险游戏。[资料](https://www.gamepres.org/catalog/?cat=1&id=8811004040006&nav=brand) |
