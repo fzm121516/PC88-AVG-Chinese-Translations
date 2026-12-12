@@ -1,0 +1,5 @@
+-v1s
+-window
+-romdir ROM
+-nosaveconfig
+-disk1 Karuizawa_zh.d88
