@@ -36,3 +36,4 @@
 | 1986 | [献给卡萨布兰卡的爱 ～凶手穿越时空～](1986/Casablanca_ni_Ai_o%5BPC88%5D/) | Thinking Rabbit | 从研究所门前出发，输入指令调查现场、询问人物，追查一桩跨越时空的命案。[资料](https://www.gamepres.org/catalog/?id=8811002735003) |
 | 1987 | [JESUS](1987/Jesus%5BPC88%5D/) | Enix | 围绕哈雷彗星探测任务展开的科幻悬疑冒险。探测船突然失联，玩家前往调查，在封闭的太空环境中追查真相。[资料](https://akiba-pc.watch.impress.co.jp/docs/column/retrosoft/2040439.html) |
 | 1988 | [Lipstick Adventure](1988/Lipstick_Adventure%5BPC88%5D/) | FairyTale | 以侦探事务所为舞台，调查失踪事件，走访各处并追查线索的成人向冒险游戏。[资料](https://www.gamepres.org/catalog/?cat=1&id=8811004040006&nav=brand) |
+| 1989 | [白与黑传说系列 · 毁灭（上卷）](1989/Destruction_Joukan%5BPC88%5D/) | Soft Studio Wing | 追查线索，在道场修行，走访超能力调查室，随后闯入朱罗组大楼。[资料](https://www.8-bits.info/gamelist/PC88/info/info_DPhwPjjEIn9pmPG8.php) |
