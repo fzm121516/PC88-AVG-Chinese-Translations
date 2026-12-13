@@ -33,5 +33,6 @@
 | 1984 | [北海道连锁杀人事件 · 消失在鄂霍次克（Okhotsk）](1984/Okhotsk%5BPC88%5D/) | ASCII | 从东京晴海码头发现的一具无名男尸查起，循着线索前往北海道，走访各地，查明多起命案之间的联系。[资料](https://www.gamepres.org/pc88/library/1984/ohotsuku.htm) |
 | 1985 | [轻井泽诱拐案内（Karuizawa）](1985/Karuizawa%5BPC88%5D/) | Enix | 调查轻井泽别墅发生的绑架案，走访当地居民，追查失踪者的下落。第六章还融入了角色扮演玩法。[资料](https://www.gamepres.org/pc88/library/1985/1985_5.htm) |
 | 1986 | [Alpha](1986/Alpha%5BPC88%5D/) | Square | 以星际移民飞船为舞台，跟随失忆少女克莉丝探索船内世界，逐步揭开自己的身份与飞船的秘密。[资料](https://gyusyabu.ddo.jp/MP3/1986/ALPHA1.html) |
+| 1986 | [献给卡萨布兰卡的爱 ～凶手穿越时空～](1986/Casablanca_ni_Ai_o%5BPC88%5D/) | Thinking Rabbit | 从研究所门前出发，输入指令调查现场、询问人物，追查一桩跨越时空的命案。[资料](https://www.gamepres.org/catalog/?id=8811002735003) |
 | 1987 | [JESUS](1987/Jesus%5BPC88%5D/) | Enix | 围绕哈雷彗星探测任务展开的科幻悬疑冒险。探测船突然失联，玩家前往调查，在封闭的太空环境中追查真相。[资料](https://akiba-pc.watch.impress.co.jp/docs/column/retrosoft/2040439.html) |
 | 1988 | [Lipstick Adventure](1988/Lipstick_Adventure%5BPC88%5D/) | FairyTale | 以侦探事务所为舞台，调查失踪事件，走访各处并追查线索的成人向冒险游戏。[资料](https://www.gamepres.org/catalog/?cat=1&id=8811004040006&nav=brand) |
