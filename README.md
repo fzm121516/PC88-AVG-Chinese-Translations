@@ -8,7 +8,6 @@
 本内容仅供个人学习、研究与交流参考，不用于任何商业用途。相关版权归原权利人所有；如有侵权，请联系删除。
 
 部分中文字体采用[寒蝉点阵体](https://github.com/Warren2060/ChillBitmap)。
-
 模拟器采用 [QUASI88](https://www.eonet.ne.jp/~showtime/quasi88/)。
 
 各游戏均经过简单测试，已确认可以通关，但未经测试的支线仍可能存在 bug 或未汉化文本。
