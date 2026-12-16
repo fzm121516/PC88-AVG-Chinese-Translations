@@ -31,12 +31,12 @@
 |---:|---|---|---|---|---|
 | 1 | 尤格森林 | 北 | `bei` | `north` | 抵达房屋外 |
 | 2 | 房屋外 | 进入 | `jinru` | `enter` | 进入屋内 |
-| 3 | 屋内 | 步枪 拿取 | `buqiang na` | `rifle take` | 拿到步枪 |
-| 4 | 屋内 | 绳子 拿取 | `shengzi na` | `rope take` | 拿到绳索；上山所需 |
+| 3 | 屋内 | 步枪 拿 | `buqiang na` | `rifle take` | 拿到步枪 |
+| 4 | 屋内 | 绳子 拿 | `shengzi na` | `rope take` | 拿到绳索；上山所需 |
 | 5 | 屋内 | 出去 | `chuqu` | `exit` | 回到房屋外 |
 | 6 | 房屋外 | 南 | `nan` | `south` | 回到森林，男孩已出现 |
-| 7 | 男孩面前 | 名字 询问 | `mingzi wen` | `name ask` | 得知男孩叫利姆（线索步骤） |
-| 8 | 男孩面前 | 过去 询问 | `guoqu wen` | `past ask` | 得知父亲与冯斯的关系（线索步骤） |
+| 7 | 男孩面前 | 名字 问 | `mingzi wen` | `name ask` | 得知男孩叫利姆（线索步骤） |
+| 8 | 男孩面前 | 过去 问 | `guoqu wen` | `past ask` | 得知父亲与冯斯的关系（线索步骤） |
 | 9 | 男孩面前 | 孩子 交谈 | `haizi jiaotan` | `child talk` | 请求同行；对白中按空格继续 |
 | 10 | 男孩面前 | 带走 | `daizou` | `bring` | 利姆正式加入 |
 
@@ -47,13 +47,13 @@
 | 步骤 | 当前场景 | 对应中文 | 拼音输入 | 英文输入 | 执行后检查 |
 |---:|---|---|---|---|---|
 | 11 | 森林 | 阿德拉 去 | `adela qu` | `adra go` | 携带绳索抵达阿德拉山顶 |
-| 12 | 山顶 | 墓 查看 | `mu kan` | `grave look` | 看到碑文 |
+| 12 | 山顶 | 墓 看 | `mu kan` | `grave look` | 看到碑文 |
 | 13 | 山顶 | 文字 阅读 | `wenzi yuedu` | `letters read` | 读出冯斯墓碑的线索 |
 | 14 | 山顶 | 墓 挖掘 | `mu wajue` | `grave dig` | 墓中露出灯 |
-| 15 | 山顶 | 灯 拿取 | `deng na` | `lamp take` | 取得无电池的灯 |
+| 15 | 山顶 | 灯 拿 | `deng na` | `lamp take` | 取得无电池的灯 |
 | 16 | 山顶 | 鬼城 去 | `guicheng qu` | `ghosttown go` | 抵达鬼城；若夜间被拒绝，按本章夜间规则处理 |
-| 17 | 鬼城老人面前 | 名字 询问 | `mingzi wen` | `name ask` | 得知老人叫加蒙 |
-| 18 | 鬼城老人面前 | 过去 询问 | `guoqu wen` | `past ask` | 得知孙女遇害；置入协助前置条件 |
+| 17 | 鬼城老人面前 | 名字 问 | `mingzi wen` | `name ask` | 得知老人叫加蒙 |
+| 18 | 鬼城老人面前 | 过去 问 | `guoqu wen` | `past ask` | 得知孙女遇害；置入协助前置条件 |
 | 19 | 鬼城老人面前 | 帮助 | `bangzhu` | `help` | 触发猎人怪袭击；利姆救人；按空格看完对白 |
 | 20 | 是否让加蒙加入 | 按 Y（是） | `Y` | `Y` | 直接按 Y 接纳加蒙；不要输入 yes |
 
@@ -64,23 +64,23 @@
 | 步骤 | 当前场景 | 对应中文 | 拼音输入 | 英文输入 | 执行后检查 |
 |---:|---|---|---|---|---|
 | 21 | 鬼城 | 马克斯顿 去 | `makesidun qu` | `makiston go` | 抵达海岬 |
-| 22 | 海岬 | 纳巴 查看 | `naba kan` | `naba look` | 首条命令触发守卫独白；等待结束 |
+| 22 | 海岬 | 纳巴 看 | `naba kan` | `naba look` | 首条命令触发守卫独白；等待结束 |
 | 23 | 海岬 | 纳巴 推 | `naba tui` | `naba push` | 将守卫推落海中，别正面攻击 |
 | 24 | 海岬 | 阿斯塔 去 | `asita qu` | `asta go` | 进入阿斯塔；等待纳巴坠落与遗言 |
-| 25 | 阿斯塔入口 | 纳巴 查看 | `naba kan` | `naba look` | 发现头盔及喷气背包 |
+| 25 | 阿斯塔入口 | 纳巴 看 | `naba kan` | `naba look` | 发现头盔及喷气背包 |
 | 26 | 阿斯塔入口 | 头盔 转动 | `toukui zhuandong` | `helmet turn` | 旋下头盔 |
 | 27 | 阿斯塔入口 | 头盔 戴上 | `toukui daishang` | `helmet don` | 戴上头盔；后面地下强光区必需 |
 | 28 | 阿斯塔入口 | 喷气背包 打开 | `penqibeibao dakai` | `jetpack open` | 打开喷气背包 |
-| 29 | 阿斯塔入口 | 喷气背包 查看 | `penqibeibao kan` | `jetpack look` | 查看内部；若天黑看不见，安全处睡到白天 |
-| 30 | 喷气背包 | 电池 拿取 | `dianchi na` | `battery take` | 拿到正常电池（不是森林屋内腐烂电池） |
+| 29 | 阿斯塔入口 | 喷气背包 看 | `penqibeibao kan` | `jetpack look` | 查看内部；若天黑看不见，安全处睡到白天 |
+| 30 | 喷气背包 | 电池 拿 | `dianchi na` | `battery take` | 拿到正常电池（不是森林屋内腐烂电池） |
 | 31 | 喷气背包 | 电池 放入 | `dianchi fangru` | `battery insert` | 出现“装入什么”的追问 |
 | 32 | 电池用途追问 | 灯 | `deng` | `lamp` | 将电池装入灯；是上一条命令的回答 |
-| 33 | 阿斯塔入口 | 光缆 拿取 | `guanglan na` | `optical-cable take` | 取得后续修复计算机所需光缆 |
+| 33 | 阿斯塔入口 | 光缆 拿 | `guanglan na` | `optical-cable take` | 取得后续修复计算机所需光缆 |
 | 34 | 阿斯塔入口 | 北 | `bei` | `north` | 抵达终端 |
-| 35 | 阿斯塔终端 | 计算机 查看 | `jisuanji kan` | `computer look` | 加蒙交出薄片；这条命令首先触发交物事件 |
-| 36 | 阿斯塔终端 | 薄片 查看 | `baopian kan` | `sheet look` | 查看已拿到的薄片 |
+| 35 | 阿斯塔终端 | 计算机 看 | `jisuanji kan` | `computer look` | 加蒙交出薄片；这条命令首先触发交物事件 |
+| 36 | 阿斯塔终端 | 薄片 看 | `baopian kan` | `sheet look` | 查看已拿到的薄片 |
 | 37 | 阿斯塔终端 | 薄片 放入 | `baopian fangru` | `sheet insert` | 薄片插入终端，卡片弹出 |
-| 38 | 阿斯塔终端 | 卡片 拿取 | `kapian na` | `card take` | 拿到卡片；月面修复必需 |
+| 38 | 阿斯塔终端 | 卡片 拿 | `kapian na` | `card take` | 拿到卡片；月面修复必需 |
 | 39 | 阿斯塔终端 | 南 | `nan` | `south` | 回到入口 |
 
 检查点：已戴头盔，灯装好电池，持有新光缆和卡片。取卡片后再离开终端。
@@ -92,10 +92,10 @@
 | 40 | 阿斯塔入口 | 灯 安装 | `deng anzhuang` | `lamp attach` | 灯触发光传感器，自动进入地下 |
 | 41 | 地下通路 | 南 | `nan` | `south` | 抵达墙上有盖子的通路 |
 | 42 | 地下通路 | 盖子 打开 | `gaizi dakai` | `lid open` | 打开盖子，发现计算机 |
-| 43 | 地下通路 | 计算机 拿取 | `jisuanji na` | `computer take` | 拿到手持计算机 |
+| 43 | 地下通路 | 计算机 拿 | `jisuanji na` | `computer take` | 拿到手持计算机 |
 | 44 | 地下通路 | 马克斯顿 去 | `makesidun qu` | `makiston go` | 返回海岬；若夜间被拒绝，先睡到白天 |
 | 45 | 海岬 | 乘坐 | `chengzuo` | `ride` | 登上步行机甲 |
-| 46 | 机甲驾驶舱 | 计算机 查看 | `jisuanji kan` | `computer look` | 确认手持计算机及其开关 |
+| 46 | 机甲驾驶舱 | 计算机 看 | `jisuanji kan` | `computer look` | 确认手持计算机及其开关 |
 | 47 | 机甲驾驶舱 | 开关 放入 | `kaiguan fangru` | `switch insert` | 打开手持计算机 |
 | 48 | 机甲驾驶舱 | 文字 阅读 | `wenzi yuedu` | `letters read` | 学会机甲操作；必须实际阅读 |
 | 49 | 机甲驾驶舱 | 等待天黑；反复查看海 | `见夜间规则` | `见夜间规则` | 留在海岬，按本章规则等到夜间再继续 |
@@ -118,9 +118,9 @@
 | 59 | 利马农入口 | 东 | `dong` | `east` | 抵达带光传感器的柱子 |
 | 60 | 柱子旁 | 灯 安装 | `deng anzhuang` | `lamp attach` | 打开地下入口，进入阿尔赛因终端 |
 | 61 | 阿尔赛因终端 | 计算机 使用 | `jisuanji shiyong` | `computer use` | 确认计算机故障 |
-| 62 | 阿尔赛因终端 | 桌子 查看 | `zhuozi kan` | `table look` | 查看控制桌，发现光缆 |
-| 63 | 阿尔赛因终端 | 电缆 查看 | `dianlan kan` | `cable look` | 确认有一根腐坏的光缆 |
-| 64 | 阿尔赛因终端 | 电缆 拿取 | `dianlan na` | `cable take` | 拔掉并丢弃腐坏光缆 |
+| 62 | 阿尔赛因终端 | 桌子 看 | `zhuozi kan` | `table look` | 查看控制桌，发现光缆 |
+| 63 | 阿尔赛因终端 | 电缆 看 | `dianlan kan` | `cable look` | 确认有一根腐坏的光缆 |
+| 64 | 阿尔赛因终端 | 电缆 拿 | `dianlan na` | `cable take` | 拔掉并丢弃腐坏光缆 |
 | 65 | 阿尔赛因终端 | 电缆 放入 | `dianlan fangru` | `cable insert` | 装入从喷气背包取得的新光缆，系统恢复 |
 | 66 | 阿尔赛因终端 | 计算机 使用 | `jisuanji shiyong` | `computer use` | 出现姓名追问 |
 | 67 | 姓名追问 | 扎斯 | `zhasi` | `zarth` | 回答扎斯，获得月球任务提示 |
@@ -133,7 +133,7 @@
 | 步骤 | 当前场景 | 对应中文 | 拼音输入 | 英文输入 | 执行后检查 |
 |---:|---|---|---|---|---|
 | 69 | 柱子旁 | 太空港 去 | `taikonggang qu` | `spaceport go` | 抵达太空港 |
-| 70 | 太空港 | 飞马号 查看 | `feimahao kan` | `pegasus look` | 首条命令触发兰德单独谈话；按空格继续 |
+| 70 | 太空港 | 飞马号 看 | `feimahao kan` | `pegasus look` | 首条命令触发兰德单独谈话；按空格继续 |
 | 71 | 太空港 | 乘坐 | `chengzuo` | `ride` | 进入飞马号驾驶舱 |
 | 72 | 驾驶舱 | 发射 | `fashe` | `launch` | 起飞；需已修复阿尔赛因并持有卡片 |
 
@@ -143,15 +143,15 @@
 
 | 步骤 | 当前场景 | 对应中文 | 拼音输入 | 英文输入 | 执行后检查 |
 |---:|---|---|---|---|---|
-| 73 | 月面 | 机器人 查看 | `jiqiren kan` | `robot look` | 发现机器人腹部异常 |
-| 74 | 月面 | 腹部 查看 | `fubu kan` | `belly look` | 看到盖子 |
+| 73 | 月面 | 机器人 看 | `jiqiren kan` | `robot look` | 发现机器人腹部异常 |
+| 74 | 月面 | 腹部 看 | `fubu kan` | `belly look` | 看到盖子 |
 | 75 | 月面 | 盖子 打开 | `gaizi dakai` | `lid open` | 确认盖子太紧打不开 |
 | 76 | 月面 | 爆能枪 使用 | `baonengqiang shiyong` | `blaster use` | 射开盖子；只能执行一次，再射会死亡 |
-| 77 | 月面 | 腹部 查看 | `fubu kan` | `belly look` | 看到破洞 |
-| 78 | 月面 | 洞 查看 | `dongxue kan` | `hole look` | 发现识别装置 |
-| 79 | 月面 | 识别装置 拿取 | `shibiezhuangzhi na` | `identification-device take` | 取走识别装置 |
+| 77 | 月面 | 腹部 看 | `fubu kan` | `belly look` | 看到破洞 |
+| 78 | 月面 | 洞穴 看 | `dongxue kan` | `hole look` | 发现识别装置 |
+| 79 | 月面 | 识别装置 拿 | `shibiezhuangzhi na` | `identification-device take` | 取走识别装置 |
 | 80 | 月面 | 东 | `dong` | `east` | 抵达基地门前；必须已取识别装置 |
-| 81 | 基地门前 | 机器人 查看 | `jiqiren kan` | `robot look` | 首条动作触发求救通信，原动作被打断 |
+| 81 | 基地门前 | 机器人 看 | `jiqiren kan` | `robot look` | 首条动作触发求救通信，原动作被打断 |
 | 82 | 基地门前 | 东 | `dong` | `east` | 通过识别进入基地；剧情中按空格，随后醒在存储库 |
 
 检查点：已取识别装置，进入基地后剧情转到存储库。机器人盖子只需射开一次，不要因无线电而未检查反馈就重射。
@@ -162,7 +162,7 @@
 |---:|---|---|---|---|---|
 | 83 | 存储库西段 | 东 | `dong` | `east` | 抵达三岔路口 |
 | 84 | 三岔路口 | 南 | `nan` | `south` | 抵达倒着人的通路 |
-| 85 | 尸体旁 | 记事本 拿取 | `jishiben na` | `notebook take` | 拿到记事本 |
+| 85 | 尸体旁 | 记事本 拿 | `jishiben na` | `notebook take` | 拿到记事本 |
 | 86 | 尸体旁 | 记事本 阅读 | `jishiben yuedu` | `notebook read` | 读出密码 4251 |
 | 87 | 尸体旁 | 北 | `bei` | `north` | 返回三岔路口 |
 | 88 | 三岔路口 | 东 | `dong` | `east` | 来到有屏障的奥利恩终端 |
@@ -193,21 +193,21 @@
 | 南 | nan | south | ミナミ |
 | 东 | dong | east | ヒガシ |
 | 西 | xi | west | ニシ |
-| 查看 | kan | look | ミル |
+| 看 | kan | look | ミル |
 | 调查 | diaocha | inspect | シラベル |
 | 去 | qu | go | イク |
 | 移动 | yidong | move | イドウ |
 | 前进 | qianjin | forward | ススム |
-| 拿取 | na | take | トル |
+| 拿 | na | take | トル |
 | 拾取 | shiqu | pick | ヒロウ |
 | 索取 | suoqu | receive | モラウ |
-| 敲打 | qiao | hit | タタク |
+| 敲 | qiao | hit | タタク |
 | 殴打 | ouda | punch | ナグル |
 | 踢 | ti | kick | ケル |
 | 战斗 | zhandou | fight | タタカウ |
 | 投掷 | touzhi | throw | ナゲル |
 | 放下 | fangxia | put | オク |
-| 询问 | wen | ask | キク |
+| 问 | wen | ask | キク |
 | 交谈 | jiaotan | talk | ハナス |
 | 笑 | xiao | laugh | ワラウ |
 | 哭 | ku | cry | ナク |
@@ -276,7 +276,7 @@
 | 是 | shi | yes | ハイ |
 | 不行 | buxing | no | ダメ |
 | 一起 | yiqi | together | イッショニ |
-| 猎人怪 | lieren | hunter | マンハンター |
+| 猎人 | lieren | hunter | マンハンター |
 | 混凝土 | hunningtu | concrete | コンクリート |
 | 道路 | daolu | road | ミチ |
 | 裂缝 | liefeng | cracks | ヒビ |
@@ -436,10 +436,10 @@
 | 星星 | xingxing | star | ホシ |
 | R1 | r1 | r-one | アールワン |
 | 腹部 | fubu | belly | ハラ |
-| 洞 | dongxue | hole | アナ |
+| 洞穴 | dongxue | hole | アナ |
 | 装甲 | zhuangjia | armor | ソウコウ |
 | 薄膜 | bomo | film | ヒマク |
-| 洞穴 | shandong | cave | ホラアナ |
+| 山洞 | shandong | cave | ホラアナ |
 | 铁丝 | tiesi | wire | ハリガネ |
 | 爆裂弹 | baoliedan | burst-shell | サクレツダン |
 | 管道 | guandao | pipe | パイプ |
