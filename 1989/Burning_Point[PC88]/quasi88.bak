@@ -1,0 +1,6 @@
+-v2
+-window
+-romdir ROM
+-nosaveconfig
+-disk1 disk1.d88
+-disk2 disk2.d88
