@@ -2,6 +2,7 @@
 
 本项目收录了我借助 AI 完成的 PC-88 文字冒险游戏汉化作品。简易通关视频可在我的[B站个人主页](https://space.bilibili.com/345050673)查看。
 
+本项目免费开源，项目地址为 [https://github.com/fzm121516/PC88-AVG-Chinese-Translations](https://github.com/fzm121516/PC88-AVG-Chinese-Translations)。
 
 ## 使用说明
 
