@@ -1,0 +1,8 @@
+-v2
+-4mhz
+-window
+-f6 KEY88_KP_COMMA
+-romdir ROM
+-nosaveconfig
+-disk1 MISTY_CN_v0.91-Disk1.d88
+-disk2 MISTY_CN_v0.91-Disk2.d88

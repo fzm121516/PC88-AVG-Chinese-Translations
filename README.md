@@ -41,4 +41,5 @@
 | 1989 | [殺しのドレス２](1989/Koroshi_no_Dress_2%5BPC88%5D/) | 杀人礼服２ | FairyTale | 原&#8288;案&#8288;：<br>ス&#8288;タ&#8288;ジ&#8288;オ&#8288;M<br>监&#8288;修&#8288;：<br>石&#8288;川&#8288;洋&#8288;一 | 指&#8288;令<br>选&#8288;择 | 一场假婚礼引出命案。玩家从教堂开始调查，走访公寓和工地，追查惠美遇害的真相。含成人情节与暴力描写。[资料](https://www.8-bits.info/gamelist/PC88/info/info_g3Dxqhg2UmQ78M8S.php) |
 | 1989 | [白と黒の伝説 ～ディストラクション 上巻～](1989/Destruction_Joukan%5BPC88%5D/) | 白与黑传说系列 · 毁灭（上卷） | Soft Studio Wing | 待&#8288;考&#8288;证 | 指&#8288;令<br>选&#8288;择 | 追查线索，在道场修行，走访超能力调查室，随后闯入朱罗组大楼。[资料](https://www.8-bits.info/gamelist/PC88/info/info_DPhwPjjEIn9pmPG8.php) |
 | 1990 | [白と黒の伝説 ～ディストラクション 下巻～](1990/Destruction_Gekan%5BPC88%5D/) | 白与黑传说系列 · 毁灭（下卷） | Soft Studio Wing | 待&#8288;考&#8288;证 | 指&#8288;令<br>选&#8288;择 | 接续上卷的故事，穿越沙漠，探索塔内迷宫，前往电脑室和广场。[资料](https://www.8-bits.info/gamelist/PC88/info/info_tmBA2UAH0VLZMhW6.php) |
+| 1990 | [ミスティ・ブルー（Misty Blue）](1990/Misty_Blue%5BPC88%5D/) | 迷雾之蓝 | Enix | 星&#8288;川&#8288;泰&#8288;子<br>紀&#8288;伊&#8288;尾&#8288;浩&#8288;孝<br>Keiko Ito | 指&#8288;令<br>选&#8288;择 | 从鳄鱼吧的老友聚会开始，走访神户港、录音棚和舞厅，通过选择话题、询问知情人，追查音乐圈的一桩命案。[资料](https://www.mobygames.com/game/52377/misty-blue/credits/pc88/) |
  
