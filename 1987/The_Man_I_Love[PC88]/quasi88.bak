@@ -1,0 +1,8 @@
+-v2
+-8mhz
+-window
+-romdir ROM
+-nosaveconfig
+-disk1 TMIL_CN_v1.1-DiskA.d88
+-disk2 TMIL_CN_v1.1-DiskB.d88
+-statedir .
