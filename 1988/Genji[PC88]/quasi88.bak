@@ -1,0 +1,7 @@
+-v2
+-8mhz
+-window
+-romdir ROM
+-nosaveconfig
+-disk1 Genji_CN_A.d88
+-disk2 Genji_CN_B.d88
