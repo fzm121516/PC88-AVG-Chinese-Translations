@@ -1,0 +1,7 @@
+-v2
+-8mhz
+-window
+-romdir ROM
+-nosaveconfig
+-disk1 MAKAI_CN_v0.1-DiskA.d88
+-disk2 MAKAI_CN_v0.1-DiskB.d88
