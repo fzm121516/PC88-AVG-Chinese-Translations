@@ -1,4 +1,4 @@
-# 照魔镜传说｜PC-88 简体中文 v0.11 测试版
+# 照魔镜的传说｜PC-88 简体中文 v0.11 测试版
 
 Shoumakyou no Densetsu [FD] · 照魔鏡の伝説 · STARCRAFT · 1986
 
